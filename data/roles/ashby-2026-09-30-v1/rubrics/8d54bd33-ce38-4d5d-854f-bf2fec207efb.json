@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "role_id": "8d54bd33-ce38-4d5d-854f-bf2fec207efb",
+  "snapshot_sha256": "b05ef150f9cc3de60a78511cec63c790dc7a5b5892cfebeef90ab70007ec73ed",
+  "input_sha256": "f2541460b03dbb6ba5aad23aef93d4bf90907b3844ba636f0d0f3b2e1421eab2",
+  "rubric_sha256": "2c701217d7214cfabbf89c5a6d4647e73ffa53fc9f40b4821282aae9e00ed055",
+  "rubric": {
+    "role_summary": "Senior battery systems engineering role owning battery architecture and requirements for an electric mobility platform, including cell and pack modeling, operating strategy, and integration with BMS and controls teams.",
+    "search_query": "Find candidates for this role:\nSenior battery systems engineering role owning battery architecture and requirements for an electric mobility platform, including cell and pack modeling, operating strategy, and integration with BMS and controls teams.\nMandatory professional qualifications:\n- Experience in battery systems engineering on a shipped product.\n- Understanding of lithium-ion cell electrochemical behavior, thermal characteristics, and degradation mechanisms, and their implications for duty cycles and pack design.\n- Experience building battery simulation models (equivalent-circuit, thermal, degradation, or pack-level).\n- Experience with EV or electrified-powertrain battery systems.\n- Experience defining BMS hardware or firmware requirements.\n- BS or MS in electrical engineering, mechanical engineering, or a related field.\nPreferred, not mandatory:\n- Cell characterization experience and familiarity with BMS state-estimation algorithms and their controls interfaces.\n- Experience with advanced simulation tools and fast-charge protocol development and optimization.\n- Background in small EVs, two-wheelers, or light electric mobility platforms; familiarity with requirements-management tools; and business acumen in framing engineering tradeoffs.\n- Experience in battery systems engineering, with ownership of battery architecture and requirements on a shipped product rather than program support or analysis alone.\n- Hands-on expertise building equivalent-circuit, thermal-network, degradation, and pack-level simulation models from scratch, not merely running models.\n- Experience developing or validating EV or electrified-powertrain duty cycles and translating mission profiles into battery requirements and operating limits.\n- Experience working directly with embedded teams to translate cell and pack behavior into BMS hardware and firmware requirements, including protection thresholds, contactor and fuse sizing, parallel-cell current balance, and fault-detection logic.\n- Technical fluency in controls and embedded systems sufficient to participate in BMS and controls design reviews.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience in battery systems engineering on a shipped product.",
+        "source_quote": "8+ years in battery systems engineering with demonstrated ownership of battery architecture and requirements on a shipped product, not program support or analysis in isolation",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Understanding of lithium-ion cell electrochemical behavior, thermal characteristics, and degradation mechanisms, and their implications for duty cycles and pack design.",
+        "source_quote": "Deep understanding of lithium-ion cell behavior, including electrochemical operating principles, thermal characteristics, degradation mechanisms, and how these translate into real-world duty cycle and pack design constraints",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience building battery simulation models (equivalent-circuit, thermal, degradation, or pack-level).",
+        "source_quote": "Hands-on modeling expertise (Python, MATLAB, Simulink) building equivalent circuit models, thermal networks, degradation behavior, and pack-level simulation from scratch, not just running them",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with EV or electrified-powertrain battery systems.",
+        "source_quote": "Experience developing or validating duty cycles for EV or electrified powertrain applications and translating mission profiles into battery requirements and operating limits",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Experience defining BMS hardware or firmware requirements.",
+        "source_quote": "Proven ability to translate cell and pack behavior into BMS hardware and firmware requirements, including protection thresholds, contactor and fuse sizing, parallel cell current balance, and fault detection logic, working directly with embedded teams",
+        "verification": "profile"
+      },
+      {
+        "id": "M6",
+        "requirement": "BS or MS in electrical engineering, mechanical engineering, or a related field.",
+        "source_quote": "BS/MS in Electrical Engineering, Mechanical Engineering, or related field",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Cell characterization experience and familiarity with BMS state-estimation algorithms and their controls interfaces.",
+        "source_quote": "Bonus: Cell characterization experience (HPPC, OCV curves, degradation cycling) and familiarity with BMS state estimation algorithms (SOC, SOH, SOE) and how they interface with controls",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with advanced simulation tools and fast-charge protocol development and optimization.",
+        "source_quote": "Bonus: Experience with advanced simulation tools (Ansys Mechanical, Fluent, Icepak, or equivalent) and fast-charge protocol development and optimization",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Background in small EVs, two-wheelers, or light electric mobility platforms; familiarity with requirements-management tools; and business acumen in framing engineering tradeoffs.",
+        "source_quote": "Bonus: Background in small EVs, two-wheelers, or light electric mobility platforms, familiarity with requirements management tools, and strong business acumen in framing engineering tradeoffs around cost, program risk, and product impact",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience in battery systems engineering, with ownership of battery architecture and requirements on a shipped product rather than program support or analysis alone.",
+        "source_quote": "8+ years in battery systems engineering with demonstrated ownership of battery architecture and requirements on a shipped product, not program support or analysis in isolation",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Hands-on expertise building equivalent-circuit, thermal-network, degradation, and pack-level simulation models from scratch, not merely running models.",
+        "source_quote": "Hands-on modeling expertise (Python, MATLAB, Simulink) building equivalent circuit models, thermal networks, degradation behavior, and pack-level simulation from scratch, not just running them",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience developing or validating EV or electrified-powertrain duty cycles and translating mission profiles into battery requirements and operating limits.",
+        "source_quote": "Experience developing or validating duty cycles for EV or electrified powertrain applications and translating mission profiles into battery requirements and operating limits",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience working directly with embedded teams to translate cell and pack behavior into BMS hardware and firmware requirements, including protection thresholds, contactor and fuse sizing, parallel-cell current balance, and fault-detection logic.",
+        "source_quote": "Proven ability to translate cell and pack behavior into BMS hardware and firmware requirements, including protection thresholds, contactor and fuse sizing, parallel cell current balance, and fault detection logic, working directly with embedded teams",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Technical fluency in controls and embedded systems sufficient to participate in BMS and controls design reviews.",
+        "source_quote": "Fluent enough in controls and embedded systems to be technically credible and drive alignment at BMS and controls design reviews",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Palo Alto",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to be technically credible and drive alignment in BMS and controls design reviews."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "b05ef150f9cc3de60a78511cec63c790dc7a5b5892cfebeef90ab70007ec73ed",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:24.688360+00:00",
+    "response_id": "chatcmpl-ETyRiF76ZGmdHo7KFmGG6XFDpcwIO",
+    "usage": {
+      "prompt_tokens": 2466,
+      "completion_tokens": 1284,
+      "total_tokens": 3750,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1220,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 68,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience in battery systems engineering, with ownership of battery architecture and requirements on a shipped product rather than program support or analysis alone.",
+        "effective_requirement": "Experience in battery systems engineering on a shipped product.",
+        "reason": "Battery systems role is observable; ownership-vs-support distinction is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on expertise building equivalent-circuit, thermal-network, degradation, and pack-level simulation models from scratch, not merely running models.",
+        "effective_requirement": "Experience building battery simulation models (equivalent-circuit, thermal, degradation, or pack-level).",
+        "reason": "Battery modeling is observable; requiring all model types built from scratch is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience developing or validating EV or electrified-powertrain duty cycles and translating mission profiles into battery requirements and operating limits.",
+        "effective_requirement": "Experience with EV or electrified-powertrain battery systems.",
+        "reason": "EV battery domain is observable; duty-cycle development practice is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience working directly with embedded teams to translate cell and pack behavior into BMS hardware and firmware requirements, including protection thresholds, contactor and fuse sizing, parallel-cell current balance, and fault-detection logic.",
+        "effective_requirement": "Experience defining BMS hardware or firmware requirements.",
+        "reason": "BMS involvement is observable; the detailed list of items is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Technical fluency in controls and embedded systems sufficient to participate in BMS and controls design reviews.",
+        "source_quote": "Fluent enough in controls and embedded systems to be technically credible and drive alignment at BMS and controls design reviews",
+        "verification": "profile",
+        "reason": "Fluency sufficient for design reviews is unobservable."
+      }
+    ]
+  },
+  "experience_context": []
+}

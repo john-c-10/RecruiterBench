@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "role_id": "c64ff74d-af34-4c13-9a92-9cfd30b2bbb8",
+  "snapshot_sha256": "f2ccdb0696ed5d767a091f5ff47e6a857b4d773ecfd868c108ef7c35434476a6",
+  "input_sha256": "770ac7b9020fab1c8a3042d3277bdcbfc3e564f4ea95f7dfbeda7adb65d763c8",
+  "rubric_sha256": "31a63911aca80249b568b84d114719eeeb43119739b01195ffaf60bac1e1edc3",
+  "rubric": {
+    "role_summary": "Lead events and communications for a research institute, owning convenings, external communications, and related operations.",
+    "search_query": "Find candidates for this role:\nLead events and communications for a research institute, owning convenings, external communications, and related operations.\nMandatory professional qualifications:\n- Experience planning and executing events or convenings.\n- Experience in written communications or editorial work.\n- Experience directing communications work.\nPreferred, not mandatory:\n- Demonstrated ability to design and execute convenings end-to-end, including event logistics.\n- Ability to draft written communications and provide substantive editorial direction.\n- Experience directing communications work and managing external contracts end-to-end across writing, design, web, video, and social.\n- Experience building systems, playbooks, vendor relationships, and budgets that allow programming to scale.\n- Track record of working closely with technical or research-driven people.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience planning and executing events or convenings.",
+        "source_quote": "Demonstrated ability to design and execute high-quality convenings end-to-end, including the unglamorous logistics that determine whether they work",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience in written communications or editorial work.",
+        "source_quote": "Capable writer, able to draft as needed in a voice applicable to Astera, and to give substantive editorial direction on everything else.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience directing communications work.",
+        "source_quote": "Comfortable directing comms work and managing external contracts end-to-end across modalities (writing, design, web, video, social), including the judgment to know when to draft something yourself vs. bring in a specialist",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Demonstrated ability to design and execute convenings end-to-end, including event logistics.",
+        "source_quote": "Demonstrated ability to design and execute high-quality convenings end-to-end, including the unglamorous logistics that determine whether they work",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Ability to draft written communications and provide substantive editorial direction.",
+        "source_quote": "Capable writer, able to draft as needed in a voice applicable to Astera, and to give substantive editorial direction on everything else.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience directing communications work and managing external contracts end-to-end across writing, design, web, video, and social.",
+        "source_quote": "Comfortable directing comms work and managing external contracts end-to-end across modalities (writing, design, web, video, social), including the judgment to know when to draft something yourself vs. bring in a specialist",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience building systems, playbooks, vendor relationships, and budgets that allow programming to scale.",
+        "source_quote": "Experience building the systems, playbooks, vendor relationships, and budgets that let programming scale without losing quality",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Track record of working closely with technical or research-driven people.",
+        "source_quote": "Track record of working closely with technical or research-driven people in a way that earned their trust",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Emeryville HQ",
+        "OnSite",
+        "This role is based onsite in Emeryville, CA"
+      ]
+    },
+    "soft_requirements": [
+      "Judgment about when to draft communications personally versus bring in a specialist.",
+      "Ability to earn the trust of technical or research-driven colleagues.",
+      "Motivation to enable science and technology and help define a modern research institute.",
+      "Comfort with ambiguity and evolving responsibilities while staying aligned with leadership priorities.",
+      "Willingness to give and receive direct feedback, use AI tools, and collaborate beyond a narrowly defined remit."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "f2ccdb0696ed5d767a091f5ff47e6a857b4d773ecfd868c108ef7c35434476a6",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:39.353298+00:00",
+    "response_id": "chatcmpl-ETyUt45wPUyK1CPsTaiuBPeb610YG",
+    "usage": {
+      "prompt_tokens": 2272,
+      "completion_tokens": 768,
+      "total_tokens": 3040,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1026,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Demonstrated ability to design and execute convenings end-to-end, including event logistics.",
+        "effective_requirement": "Experience planning and executing events or convenings.",
+        "reason": "Event execution is observable from events titles; end-to-end design detail is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Ability to draft written communications and provide substantive editorial direction.",
+        "effective_requirement": "Experience in written communications or editorial work.",
+        "reason": "Writing/editorial work is implied by communications roles; editorial direction depth is not stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience directing communications work and managing external contracts end-to-end across writing, design, web, video, and social.",
+        "effective_requirement": "Experience directing communications work.",
+        "reason": "Communications leadership is observable; contract management across all channels is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience building systems, playbooks, vendor relationships, and budgets that allow programming to scale.",
+        "source_quote": "Experience building the systems, playbooks, vendor relationships, and budgets that let programming scale without losing quality",
+        "verification": "profile",
+        "reason": "Building playbooks, vendor relationships and budgets is a practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Track record of working closely with technical or research-driven people.",
+        "source_quote": "Track record of working closely with technical or research-driven people in a way that earned their trust",
+        "verification": "profile",
+        "reason": "Working style with research-driven people is largely unstated."
+      }
+    ]
+  },
+  "experience_context": []
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "role_id": "9cc54796-6ac9-4515-be23-5040d1f337b9",
+  "snapshot_sha256": "8f961204ea4491cf98d61315aa08d00cd23eb38ea4582ec64b53be0247d48d0c",
+  "input_sha256": "11e0f895514e3b7c8386257c2bf12c0f50b304ec30fd5da2de65ec1f60755467",
+  "rubric_sha256": "1d394e08906d78931389aee59f90f0f14a85aa58b357d61078abcc362d75ffcb",
+  "rubric": {
+    "role_summary": "First in-house legal counsel for a defence technology company, building its legal function across intellectual property, commercial and defence contracts, corporate law, and regulatory matters.",
+    "search_query": "Find candidates for this role:\nFirst in-house legal counsel for a defence technology company, building its legal function across intellectual property, commercial and defence contracts, corporate law, and regulatory matters.\nMandatory professional qualifications:\n- 3 years of legal experience combining in-house counsel experience and/or private practice.\n- Background in at least two of intellectual property law, commercial contracts, and corporate law.\nPreferred, not mandatory:\n- Exposure to technology, deeptech, defence, aerospace, or dual-use sectors.\n- Experience working with or within a startup or scale-up.\n- Prior exposure to multi-jurisdictional legal environments involving France and the UK or US.\n- Familiarity with French corporate law, including SAS governance, BSPCE, or equity documentation.\nWork location and geographic eligibility:\nLocation: Greater Paris area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3 years of legal experience combining in-house counsel experience and/or private practice.",
+        "source_quote": "3 years of experience in law combining in-house counsel experience and/or private practice in a top-tier firm",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Background in at least two of intellectual property law, commercial contracts, and corporate law.",
+        "source_quote": "Strong background in at least two of: intellectual property law, commercial contracts, corporate law",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Exposure to technology, deeptech, defence, aerospace, or dual-use sectors.",
+        "source_quote": "Exposure to technology, deeptech, defence, aerospace, or dual-use sectors is a strong plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience working with or within a startup or scale-up.",
+        "source_quote": "Experience working with or within a startup or scale-up is a significant advantage",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Prior exposure to multi-jurisdictional legal environments involving France and the UK or US.",
+        "source_quote": "Prior exposure to multi-jurisdictional legal environments (France + UK or US) is valued",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with French corporate law, including SAS governance, BSPCE, or equity documentation.",
+        "source_quote": "Familiarity with French corporate law (SAS governance, BSPCE, equity documentation) is a plus",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Paris area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Paris area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Paris",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Rigorous and detail-oriented.",
+      "Pragmatic and business-minded in giving actionable legal advice.",
+      "Fast and responsive; proactive about legal issues.",
+      "Discreet and trustworthy with sensitive information.",
+      "Comfortable working as a generalist in a lean environment."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "8f961204ea4491cf98d61315aa08d00cd23eb38ea4582ec64b53be0247d48d0c",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:11.418411+00:00",
+    "response_id": "chatcmpl-ETyRXaqb0fxOekDMX5kqVjc6lNJtY",
+    "usage": {
+      "prompt_tokens": 2563,
+      "completion_tokens": 869,
+      "total_tokens": 3432,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1317,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 28,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluency in French.",
+        "source_quote": "French fluency is mandatory: primary legal and corporate jurisdiction is France",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Fluency in English.",
+        "source_quote": "English fluency is mandatory: commercial agreements, international partnerships, and investor documentation are predominantly in English",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3 years of experience in law combining in-house counsel experience and/or private practice in a top-tier firm",
+      "effective_requirement": "3 years of legal experience combining in-house counsel experience and/or private practice.",
+      "kind": "mandatory"
+    }
+  ]
+}

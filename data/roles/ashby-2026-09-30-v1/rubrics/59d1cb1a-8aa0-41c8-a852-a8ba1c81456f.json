@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "role_id": "59d1cb1a-8aa0-41c8-a852-a8ba1c81456f",
+  "snapshot_sha256": "0b63ca57f9b3916b5cb948cb465574dd9612162af911584b48346abe7fa4908e",
+  "input_sha256": "da0876d627d75853f2cf69c7e5f60ca963de7e523116b73bd350d0df1b9f3c6f",
+  "rubric_sha256": "ee3f7c4019f45e90429d7758dbacdb7b0ab16a84323ac19ac702f4cb8364fe07",
+  "rubric": {
+    "role_summary": "Client-facing, pre-sales hospitality solutions consultant supporting mid-market and enterprise hotel sales opportunities in North America through discovery, demonstrations, and hotel operations, revenue, and distribution expertise.",
+    "search_query": "Find candidates for this role:\nClient-facing, pre-sales hospitality solutions consultant supporting mid-market and enterprise hotel sales opportunities in North America through discovery, demonstrations, and hotel operations, revenue, and distribution expertise.\nMandatory professional qualifications:\n- Extensive experience in one or more of hotel operations, revenue management, or hospitality technology.\n- Understanding of hotel systems such as PMS, channel managers, or booking engines.\n- Experience supporting or participating in complex B2B SaaS sales cycles in a pre-sales or consultative role.\n- Experience delivering product demonstrations or solution presentations in a client-facing environment.\nPreferred, not mandatory:\n- Strong understanding of hotel systems and the ecosystem, including PMS, channel managers, booking engines, CRS, and distribution platforms.\n- Strong understanding of hospitality distribution and revenue management concepts.\n- Familiarity with integration ecosystems across PMS, RMS, CRS, and booking engines.\n- Experience working cross-functionally with Sales, Product, and Marketing teams.\nWork location and geographic eligibility:\nLocation: Greater Irving, TX area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Extensive experience in one or more of hotel operations, revenue management, or hospitality technology.",
+        "source_quote": "Extensive experience in one or more of the following: hotel operations, revenue management, or hospitality technology (Solutions Consultant / Sales Engineer / Customer Success).",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Understanding of hotel systems such as PMS, channel managers, or booking engines.",
+        "source_quote": "Strong understanding of hotel systems and ecosystem including PMS, channel managers, booking engines, CRS, and distribution platforms.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience supporting or participating in complex B2B SaaS sales cycles in a pre-sales or consultative role.",
+        "source_quote": "Experience supporting or participating in complex B2B SaaS sales cycles in a pre-sales or consultative role.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience delivering product demonstrations or solution presentations in a client-facing environment.",
+        "source_quote": "Experience delivering product demonstrations or solution presentations in a client-facing environment.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Strong understanding of hotel systems and the ecosystem, including PMS, channel managers, booking engines, CRS, and distribution platforms.",
+        "source_quote": "Strong understanding of hotel systems and ecosystem including PMS, channel managers, booking engines, CRS, and distribution platforms.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Strong understanding of hospitality distribution and revenue management concepts.",
+        "source_quote": "Strong understanding of hospitality distribution and revenue management concepts (mandatory).",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Familiarity with integration ecosystems across PMS, RMS, CRS, and booking engines.",
+        "source_quote": "Familiarity with integration ecosystems across PMS, RMS, CRS, and booking engines (mandatory).",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience working cross-functionally with Sales, Product, and Marketing teams.",
+        "source_quote": "Experience working cross-functionally with Sales, Product, and Marketing teams.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Irving, TX area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Irving, TX area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Dallas",
+        "Hybrid",
+        "We are looking for a high-performing Hospitality Solutions Consultant to join our North America team in Irving, Texas.",
+        "Irving, TX (Dallas-Fort Worth) - Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to connect operational needs to measurable business outcomes and revenue impact.",
+      "Presentation and communication skills for engaging operational and executive-level stakeholders.",
+      "Organization and prioritization when managing multiple opportunities in parallel.",
+      "Commercial mindset and ability to contribute to deal strategy and revenue outcomes."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "0b63ca57f9b3916b5cb948cb465574dd9612162af911584b48346abe7fa4908e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:48.258100+00:00",
+    "response_id": "chatcmpl-ETyV2cjTvbmii20zxMEM7A2dWdDB4",
+    "usage": {
+      "prompt_tokens": 2335,
+      "completion_tokens": 928,
+      "total_tokens": 3263,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1089,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 49,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Strong understanding of hotel systems and the ecosystem, including PMS, channel managers, booking engines, CRS, and distribution platforms.",
+        "effective_requirement": "Understanding of hotel systems such as PMS, channel managers, or booking engines.",
+        "reason": "Hotel systems knowledge is implied by hospitality tech/ops roles; the full ecosystem list is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Strong understanding of hospitality distribution and revenue management concepts.",
+        "source_quote": "Strong understanding of hospitality distribution and revenue management concepts (mandatory).",
+        "verification": "profile",
+        "reason": "Conceptual knowledge largely overlapping M1 and rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with integration ecosystems across PMS, RMS, CRS, and booking engines.",
+        "source_quote": "Familiarity with integration ecosystems across PMS, RMS, CRS, and booking engines (mandatory).",
+        "verification": "profile",
+        "reason": "Integration ecosystem familiarity is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience working cross-functionally with Sales, Product, and Marketing teams.",
+        "source_quote": "Experience working cross-functionally with Sales, Product, and Marketing teams.",
+        "verification": "profile",
+        "reason": "Cross-functional collaboration is a soft skill."
+      }
+    ]
+  },
+  "experience_context": []
+}

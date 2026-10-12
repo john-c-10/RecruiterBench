@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "role_id": "50c0e4f2-f0f3-4027-9122-d35d6f41cfc8",
+  "snapshot_sha256": "1425051e0476e053f3f779c4be62c665936c37c08c2663a373056dd7ccd017cb",
+  "input_sha256": "98a043dd6d60d73e93eeee96b1b85aa7a0f55d3296eb51178b18b8462512b16c",
+  "rubric_sha256": "9415e363c747275269251fb7bf039bdf4a29fa46ccb0bee21ded5ffb393d273a",
+  "rubric": {
+    "role_summary": "City operations manager responsible for New Jersey robot-delivery fleet operations, merchant relationships, frontline staff, and operational performance.",
+    "search_query": "Find candidates for this role:\nCity operations manager responsible for New Jersey robot-delivery fleet operations, merchant relationships, frontline staff, and operational performance.\nMandatory professional qualifications:\n- 3+ years of experience managing a hands-on, physical-world operation.\n- Experience managing a direct labor workforce, in-house or contract.\nPreferred, not mandatory:\n- Experience in restaurants, food delivery, autonomous vehicles, micro-mobility, logistics, or adjacent industries.\n- Experience scaling a market from early-stage to mature operations.\n- Background in account management or B2B sales, particularly with restaurant or retail partners.\n- Familiarity with operational tooling such as Excel/Google Sheets, Notion, Slack, or data dashboards.\n- Track record managing a direct labor workforce, in-house or contract, including hiring, scheduling, performance management, and accountability to standards.\n- Experience setting and rigorously tracking KPIs.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years of experience managing a hands-on, physical-world operation.",
+        "source_quote": "3+ years of experience managing a hands-on, physical-world operation",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience managing a direct labor workforce, in-house or contract.",
+        "source_quote": "Proven track record managing a direct labor workforce—whether in-house or contract—including hiring, scheduling, performance management, and holding people accountable to standards.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in restaurants, food delivery, autonomous vehicles, micro-mobility, logistics, or adjacent industries.",
+        "source_quote": "Experience in restaurants, food delivery, autonomous vehicles, micro-mobility, logistics, or adjacent industries.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience scaling a market from early-stage to mature operations.",
+        "source_quote": "Experience scaling a market from early-stage to mature operations.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Background in account management or B2B sales, particularly with restaurant or retail partners.",
+        "source_quote": "Background in account management or B2B sales, particularly with restaurant or retail partners.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with operational tooling such as Excel/Google Sheets, Notion, Slack, or data dashboards.",
+        "source_quote": "Comfort with operational tooling (Excel/Google Sheets, Notion, Slack, data dashboards).",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Track record managing a direct labor workforce, in-house or contract, including hiring, scheduling, performance management, and accountability to standards.",
+        "source_quote": "Proven track record managing a direct labor workforce—whether in-house or contract—including hiring, scheduling, performance management, and holding people accountable to standards.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience setting and rigorously tracking KPIs.",
+        "source_quote": "you set KPIs, track them rigorously",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Jersey City",
+        "OnSite",
+        "City Manager, New Jersey"
+      ]
+    },
+    "soft_requirements": [
+      "Self-motivated, metrics-driven operating style.",
+      "Attention to detail and commitment to operational standards.",
+      "Relationship management and comfort working with restaurant operators, platform partners, and city officials.",
+      "Organization and ability to manage competing priorities."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "1425051e0476e053f3f779c4be62c665936c37c08c2663a373056dd7ccd017cb",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:30.816448+00:00",
+    "response_id": "chatcmpl-ETyTn2zcrjXolZGZrbr0ULG2VyvZi",
+    "usage": {
+      "prompt_tokens": 2090,
+      "completion_tokens": 884,
+      "total_tokens": 2974,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 844,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to work non-standard hours when operations require.",
+        "source_quote": "Willingness to work non-standard hours when the operation requires it",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Track record managing a direct labor workforce, in-house or contract, including hiring, scheduling, performance management, and accountability to standards.",
+        "effective_requirement": "Experience managing a direct labor workforce, in-house or contract.",
+        "reason": "Managing frontline workforces is visible from ops titles; specific hiring/scheduling practices are not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience setting and rigorously tracking KPIs.",
+        "source_quote": "you set KPIs, track them rigorously",
+        "verification": "profile",
+        "reason": "Rigorous KPI tracking is a practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3+ years of experience managing a hands-on, physical-world operation",
+      "effective_requirement": "3+ years of experience managing a hands-on, physical-world operation.",
+      "kind": "mandatory"
+    }
+  ]
+}

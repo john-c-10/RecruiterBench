@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "role_id": "b9bea31e-e403-4bab-a4d9-150468333bf0",
+  "snapshot_sha256": "0fd32ad7391ff2a8ac69382e07d0a88a6520bed677feac6ef303825ab19f2c27",
+  "input_sha256": "23f24ac17baf32fe10fea77dacb31d921b98b67e8aaf5f3214ba04ad9ec59df8",
+  "rubric_sha256": "16d8d27c319d7a38199a6aa200d30ea9768a4c9ee1a811b0f2b5d0fb1fc43496",
+  "rubric": {
+    "role_summary": "Senior flight software engineering role developing reliable autonomous aircraft software and the simulations and infrastructure used to validate it, with ownership across design, testing, and operations.",
+    "search_query": "Find candidates for this role:\nSenior flight software engineering role developing reliable autonomous aircraft software and the simulations and infrastructure used to validate it, with ownership across design, testing, and operations.\nMandatory professional qualifications:\n- Bachelor’s degree in Computer Science, Engineering, Math, or a Science discipline and 4+ years of software development experience; or 6+ years of professional software development experience.\n- Experience in C++, Rust, or another systems programming language.\n- Experience building or working with real-time systems or distributed computing systems.\n- Experience working on embedded systems or the Linux kernel.\nPreferred, not mandatory:\n- Proven skills in debugging, performance optimization, and unit testing.\n- Basic knowledge in controls, fluid systems, motors, or other physical mechanics.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s degree in Computer Science, Engineering, Math, or a Science discipline and 4+ years of software development experience; or 6+ years of professional software development experience.",
+        "source_quote": "Bachelor’s degree in Computer Science, Engineering, Math, or a Science discipline and 4+ years of software development experience; or 6+ years of professional software development experience",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience in C++, Rust, or another systems programming language.",
+        "source_quote": "Experience in C++, Rust, or other systems programming language",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience building or working with real-time systems or distributed computing systems.",
+        "source_quote": "Experience building or working with real-time systems or distributed computing systems",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience working on embedded systems or the Linux kernel.",
+        "source_quote": "Experience working on embedded systems or the Linux kernel",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Proven skills in debugging, performance optimization, and unit testing.",
+        "source_quote": "Proven skills in debugging, performance optimization, and unit testing",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Basic knowledge in controls, fluid systems, motors, or other physical mechanics.",
+        "source_quote": "Basic knowledge in controls, fluid systems, motors, or other physical mechanics",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco",
+        "We consider working in the office five days a week an essential part of the employee's role."
+      ]
+    },
+    "soft_requirements": [
+      "Excitement about developing software used to control and fly the company's products."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "0fd32ad7391ff2a8ac69382e07d0a88a6520bed677feac6ef303825ab19f2c27",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:02.173381+00:00",
+    "response_id": "chatcmpl-ETyRQ3uJOgYKcKXSeDvhdqdvHxiN5",
+    "usage": {
+      "prompt_tokens": 1943,
+      "completion_tokens": 612,
+      "total_tokens": 2555,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 697,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 35,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Proven skills in debugging, performance optimization, and unit testing.",
+        "source_quote": "Proven skills in debugging, performance optimization, and unit testing",
+        "verification": "profile",
+        "reason": "Generic \"proven skills\" claim is unobservable."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Basic knowledge in controls, fluid systems, motors, or other physical mechanics.",
+        "source_quote": "Basic knowledge in controls, fluid systems, motors, or other physical mechanics",
+        "verification": "profile",
+        "reason": "Physical-systems knowledge is rarely stated for software engineers."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Bachelor’s degree in Computer Science, Engineering, Math, or a Science discipline and 4+ years of software development experience; or 6+ years of professional software development experience",
+      "effective_requirement": "Bachelor’s degree in Computer Science, Engineering, Math, or a Science discipline and 4+ years of software development experience; or 6+ years of professional software development experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

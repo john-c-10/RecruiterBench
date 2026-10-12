@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "role_id": "6466c2e0-a644-4cba-8773-b33295080a1c",
+  "snapshot_sha256": "9558ceabf550d34b88575a60d91547266dd81a0bdc42db23fdb15bac449bc3ae",
+  "input_sha256": "773b1781e3cac0efa621fa2d3886759f1c8ceb445e7c8092aa1486e774bd85fa",
+  "rubric_sha256": "3803d64fd01c5e62de84ba8f9c6b12bba3c85692f248fc10a3718fac47f926fe",
+  "rubric": {
+    "role_summary": "Founder and CEO to build a US senior-living robotics venture, taking a night-patrol robot from concept through operator pilots, commercialization, fundraising, and company formation.",
+    "search_query": "Find candidates for this role:\nFounder and CEO to build a US senior-living robotics venture, taking a night-patrol robot from concept through operator pilots, commercialization, fundraising, and company formation.\nExplicit disqualifiers:\n- A profile limited to traditional senior-living executive experience or pure robotics research is not sought.\nPreferred, not mandatory:\n- Deep familiarity with at least one of US senior-living or CCRC operators, eldercare, or enterprise facilities operations.\n- Experience navigating multi-site operator sales cycles and turning pilots into fleet rollouts.\n- Experience integrating hardware or robotics products into healthcare and/or medical care.\nWork location and geographic eligibility:\nLocation: United States. This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [],
+    "red_flags": [
+      {
+        "id": "D1",
+        "requirement": "A profile limited to traditional senior-living executive experience or pure robotics research is not sought.",
+        "source_quote": "We are not looking for a traditional senior-living executive or a pure robotics researcher. The ideal candidate sits at the intersection.",
+        "verification": "profile"
+      }
+    ],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Deep familiarity with at least one of US senior-living or CCRC operators, eldercare, or enterprise facilities operations.",
+        "source_quote": "Deep familiarity with at least one buyer segment: US senior living / CCRC operators, eldercare, or enterprise facilities operations.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience navigating multi-site operator sales cycles and turning pilots into fleet rollouts.",
+        "source_quote": "Enterprise commercial instinct: you can navigate multi-site operator sales cycles and turn a pilot into a fleet rollout.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience integrating hardware or robotics products into healthcare and/or medical care.",
+        "source_quote": "Experience integrating hardware / robotics products into healthcare and/or medical care is considered highly advantageous",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States. This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Location: United States",
+        "New York",
+        "Chicago",
+        "Austin",
+        "Houston",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Comfort operating in ambiguity and making decisions with incomplete data.",
+      "Credibility with conservative care operators and venture investors.",
+      "Willingness to be on the ground in the US.",
+      "Motivation to create a new category in senior-living operations."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "9558ceabf550d34b88575a60d91547266dd81a0bdc42db23fdb15bac449bc3ae",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:53.660279+00:00",
+    "response_id": "chatcmpl-ETyV6FFRnPvZvopK6vdtWcL7upM80",
+    "usage": {
+      "prompt_tokens": 2754,
+      "completion_tokens": 793,
+      "total_tokens": 3547,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1508,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Location: United States; the cities are hubs inside it."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

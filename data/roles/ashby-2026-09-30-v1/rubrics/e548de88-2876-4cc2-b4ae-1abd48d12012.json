@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "role_id": "e548de88-2876-4cc2-b4ae-1abd48d12012",
+  "snapshot_sha256": "bbfa251bffc455964881ffaf2e0821d415a12ba589284824cbe3cb9024fb67dd",
+  "input_sha256": "20c8c533ff2d3b9623cc5d84572d4f92b30b1ed6945413897323224b7073a003",
+  "rubric_sha256": "f6186691dbebc00571343e04e09e8fd09eff8912b0c8066e40a22f898a76b712",
+  "rubric": {
+    "role_summary": "Quantum algorithm engineering role developing hardware-ready quantum circuits and software tooling for compilation, transpilation, deployment, and performance benchmarking in collaboration with research and hardware teams.",
+    "search_query": "Find candidates for this role:\nQuantum algorithm engineering role developing hardware-ready quantum circuits and software tooling for compilation, transpilation, deployment, and performance benchmarking in collaboration with research and hardware teams.\nMandatory professional qualifications:\n- MS in physics, computer science, mathematics, or a related field.\n- Software engineering experience in scientific computing environments using Python, C++, or similar.\n- Hands-on experience with quantum circuit design and quantum software frameworks such as Qiskit, PennyLane, Cirq, or equivalent.\nPreferred, not mandatory:\n- Knowledge of quantum error correction codes and fault-tolerant circuit synthesis.\n- Experience with noise modeling, error mitigation techniques, or hardware-aware compilation.\n- Familiarity with classical HPC or distributed computing as applied to quantum simulation.\n- Contributions to open-source quantum software projects.\n- Understanding of quantum gate sets, circuit compilation, and hardware constraints.\n- Experience delivering maintainable code in a collaborative team environment.\nWork location and geographic eligibility:\nLocation: United States. The role is onsite in Ann Arbor, Michigan, and relocation is provided, so candidates anywhere in the United States qualify; current residence near the office is not required. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "MS in physics, computer science, mathematics, or a related field.",
+        "source_quote": "An MS in physics, computer science, mathematics or a related field",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Software engineering experience in scientific computing environments using Python, C++, or similar.",
+        "source_quote": "Strong software engineering skills, with experience in scientific computing environments (Python, C++, or similar)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Hands-on experience with quantum circuit design and quantum software frameworks such as Qiskit, PennyLane, Cirq, or equivalent.",
+        "source_quote": "Hands-on experience with quantum circuit design and quantum software frameworks (e.g. Qiskit, PennyLane, Cirq, or equivalent)",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Knowledge of quantum error correction codes and fault-tolerant circuit synthesis.",
+        "source_quote": "Knowledge of quantum error correction codes and fault-tolerant circuit synthesis",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with noise modeling, error mitigation techniques, or hardware-aware compilation.",
+        "source_quote": "Experience with noise modeling, error mitigation techniques, or hardware-aware compilation",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Familiarity with classical HPC or distributed computing as applied to quantum simulation.",
+        "source_quote": "Familiarity with classical HPC or distributed computing as applied to quantum simulation",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Contributions to open-source quantum software projects.",
+        "source_quote": "Track record of contributions to open-source quantum software projects",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Understanding of quantum gate sets, circuit compilation, and hardware constraints.",
+        "source_quote": "Understanding of quantum gate sets, circuit compilation, and hardware constraints",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience delivering maintainable code in a collaborative team environment.",
+        "source_quote": "Proven ability to deliver robust, maintainable code in a collaborative team environment",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States. The role is onsite in Ann Arbor, Michigan, and relocation is provided, so candidates anywhere in the United States qualify; current residence near the office is not required. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": null,
+      "relocation": "offered",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Location: Ann Arbor, MI (On-Site)",
+        "Compensation: Salary + equity (relocation assistance also available)"
+      ]
+    },
+    "soft_requirements": [
+      "Excellent written and verbal communication skills.",
+      "Quality of code, including robustness, to assess beyond documented delivery experience."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "bbfa251bffc455964881ffaf2e0821d415a12ba589284824cbe3cb9024fb67dd",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:58.123090+00:00",
+    "response_id": "chatcmpl-ETyRLCRvPAyTi4uoPbLxa6dDzxnrR",
+    "usage": {
+      "prompt_tokens": 2122,
+      "completion_tokens": 754,
+      "total_tokens": 2876,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 876,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 65,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "country",
+      "reason": "Relocation to the office is offered, so a hire from anywhere in the country is realistic."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Understanding of quantum gate sets, circuit compilation, and hardware constraints.",
+        "source_quote": "Understanding of quantum gate sets, circuit compilation, and hardware constraints",
+        "verification": "profile",
+        "reason": "Detailed knowledge beyond M3 rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience delivering maintainable code in a collaborative team environment.",
+        "source_quote": "Proven ability to deliver robust, maintainable code in a collaborative team environment",
+        "verification": "profile",
+        "reason": "Code quality/collaboration is unobservable."
+      }
+    ]
+  },
+  "experience_context": []
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "role_id": "07f9cd4e-02b2-4bfc-947d-bdb75f6825f8",
+  "snapshot_sha256": "0c58e5313a2487d24127bd3a9471f9f3b6bd68d81d696965e306553ec21b0b20",
+  "input_sha256": "f25807c4ef312e5645ebb80bd13085c9e1220493cef72519bd15dbc51597342b",
+  "rubric_sha256": "b9f0bdc352f6c06b4a9a94327a48f5c7505efa791ccde06e59e168a637b244ed",
+  "rubric": {
+    "role_summary": "Senior property-management operations role based in Berlin, integrating newly acquired German property-management offices into operating processes and software workflows through on-site work across Germany.",
+    "search_query": "Find candidates for this role:\nSenior property-management operations role based in Berlin, integrating newly acquired German property-management offices into operating processes and software workflows through on-site work across Germany.\nMandatory professional qualifications:\n- Multiple years of practical property-management experience, with independent command of day-to-day operations.\nWork location and geographic eligibility:\nLocation: Greater Berlin, Germany area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Multiple years of practical property-management experience, with independent command of day-to-day operations.",
+        "source_quote": "Mehrjährige praktische Erfahrung in der Immobilienverwaltung mitbringst und das Tagesgeschäft eigenständig beherrschst.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Berlin, Germany area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Berlin, Germany area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Berlin",
+        "OnSite",
+        "Deine Basis ist unser Büro in Berlin, deine Einsätze finden in unseren Verwaltungen in ganz Deutschland statt.",
+        "Bereit bist, regelmäßig bei unseren Verwaltungen in ganz Deutschland vor Ort zu arbeiten, je nach Einsatz auch mehrere Tage am Stück."
+      ]
+    },
+    "soft_requirements": [
+      "Recognizes problems quickly, prioritizes, and takes a hands-on approach.",
+      "Communicates clearly, builds trust quickly, and helps people adopt new ways of working.",
+      "Is comfortable with technology, learns new software quickly, and explains it effectively to others."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "0c58e5313a2487d24127bd3a9471f9f3b6bd68d81d696965e306553ec21b0b20",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:08.664847+00:00",
+    "response_id": "chatcmpl-ETyTSDYfube8hq9boHtCPadew9tlT",
+    "usage": {
+      "prompt_tokens": 2067,
+      "completion_tokens": 611,
+      "total_tokens": 2678,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 821,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 40,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "The Berlin office is the base; site visits across Germany are travel, not residence."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to work regularly on-site at the company's property-management offices throughout Germany, potentially for several consecutive days per assignment.",
+        "source_quote": "Bereit bist, regelmäßig bei unseren Verwaltungen in ganz Deutschland vor Ort zu arbeiten, je nach Einsatz auch mehrere Tage am Stück.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Fluent German.",
+        "source_quote": "Fließend Deutsch sprichst.",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Mehrjährige praktische Erfahrung in der Immobilienverwaltung mitbringst und das Tagesgeschäft eigenständig beherrschst.",
+      "effective_requirement": "Multiple years of practical property-management experience, with independent command of day-to-day operations.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "role_id": "42ed092e-ef8f-4df2-ba05-3993a1183937",
+  "snapshot_sha256": "4564c0177d068122b982a60b3aa50a91d5e0a30d246451078e30be2b6c116e8d",
+  "input_sha256": "bdef99cee628829b1c3225a96c7bc036fa090d159384e3f50fab2e5a164e0d8c",
+  "rubric_sha256": "163cfd9ebd8e30b823c07712f00b06f34d8dced946ef4f5bdc71cc376cff5b2d",
+  "rubric": {
+    "role_summary": "Mid-career M&A investment banker focused on lower-middle-market, founder-led businesses, with responsibility for transaction execution, sector coverage, and deal origination.",
+    "search_query": "Find candidates for this role:\nMid-career M&A investment banker focused on lower-middle-market, founder-led businesses, with responsibility for transaction execution, sector coverage, and deal origination.\nMandatory professional qualifications:\n- 5+ years of experience.\n- Experience in deal execution.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of experience.",
+        "source_quote": "5–8 years of experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience in deal execution.",
+        "source_quote": "Execution has been the job, but you're ready to originate.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Excited to use AI and technology as leverage in banking.",
+      "Interested in moving from execution into deal origination.",
+      "Able to organize messy situations and drive them to resolution independently."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "4564c0177d068122b982a60b3aa50a91d5e0a30d246451078e30be2b6c116e8d",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:27.296435+00:00",
+    "response_id": "chatcmpl-ETySnYr88b79kIpbiaKRcxHEcDTk2",
+    "usage": {
+      "prompt_tokens": 2301,
+      "completion_tokens": 412,
+      "total_tokens": 2713,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1055,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 129,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5–8 years of experience.",
+      "effective_requirement": "5+ years of experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

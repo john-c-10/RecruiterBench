@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "role_id": "c67aab21-fc72-44fb-aded-90c7d7f116ec",
+  "snapshot_sha256": "f5f99c7c59377811fb2a6d6c304c166feadcec58587cb3d707a20cf7cf6d9d08",
+  "input_sha256": "f697d431517a04e5eac104f28e0113ed37737662fd562ea176206d9b7dd4ee0e",
+  "rubric_sha256": "3198530729a8db900eaed4733887ace6ba0540720af18291fcc45d84a29e1b6e",
+  "rubric": {
+    "role_summary": "Senior medical-device system verification engineer responsible for verification strategy, test methods, requirements traceability, and regulatory evidence for instruments and applicable medical electrical systems through release and controlled updates.",
+    "search_query": "Find candidates for this role:\nSenior medical-device system verification engineer responsible for verification strategy, test methods, requirements traceability, and regulatory evidence for instruments and applicable medical electrical systems through release and controlled updates.\nMandatory professional qualifications:\n- 5+ years in system verification of medical devices.\n- Work experience testing and verifying complex embedded systems involving electronics, firmware, software, or integrated sensors.\n- Bachelor's or Master's degree in engineering or a related technical field.\n- Ability to produce verification protocols and reports.\nPreferred, not mandatory:\n- Familiarity with regulatory frameworks such as FDA and MDR.\n- Experience developing automated tests.\n- Experience designing test rigs for reliable and repeatable testing.\n- 5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series.\n- Experience designing verification test methods from scratch and defining test setups and acceptance criteria, especially when no standard method covers the requirement.\n- Experience contributing to risk assessment under ISO 14971 throughout product development.\nWork location and geographic eligibility:\nLocation: Greater Stockholm area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years in system verification of medical devices.",
+        "source_quote": "5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series (for example IEC 60601-1-2 EMC)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Work experience testing and verifying complex embedded systems involving electronics, firmware, software, or integrated sensors.",
+        "source_quote": "Proven work experience with testing and verification of complex embedded systems (electronics, firmware, software, integrated sensors...)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Bachelor's or Master's degree in engineering or a related technical field.",
+        "source_quote": "Bachelor's or Master's degree in engineering or a related technical field",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Ability to produce verification protocols and reports.",
+        "source_quote": "Documentation another engineer can follow: protocols and reports that hold up without you in the room. Professional English.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Familiarity with regulatory frameworks such as FDA and MDR.",
+        "source_quote": "Familiarity with regulatory frameworks such as FDA and MDR",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience developing automated tests.",
+        "source_quote": "Experience developing automated tests",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience designing test rigs for reliable and repeatable testing.",
+        "source_quote": "Experience designing test rigs for reliable and repeatable testing",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series.",
+        "source_quote": "5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series (for example IEC 60601-1-2 EMC)",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience designing verification test methods from scratch and defining test setups and acceptance criteria, especially when no standard method covers the requirement.",
+        "source_quote": "Track record designing verification test methods from scratch, defining test setups and acceptance criteria, especially where no existing standard method covers the requirement",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience contributing to risk assessment under ISO 14971 throughout product development.",
+        "source_quote": "Experience contributing to risk assessment under ISO 14971 as a continuous part of product development",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Stockholm area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Stockholm area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Stockholm",
+        "Hybrid",
+        "in one Stockholm office"
+      ]
+    },
+    "soft_requirements": [
+      "Comfort working across hardware, firmware, software, quality, regulatory, manufacturing, and external partner teams.",
+      "Documentation clear enough for another engineer to follow without its author present."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "f5f99c7c59377811fb2a6d6c304c166feadcec58587cb3d707a20cf7cf6d9d08",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:10.471245+00:00",
+    "response_id": "chatcmpl-ETySUY3xNnxSlugEAHLDcldA1X4op",
+    "usage": {
+      "prompt_tokens": 2168,
+      "completion_tokens": 948,
+      "total_tokens": 3116,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 922,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 40,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Ability to produce verification protocols and reports, and professional English.",
+        "effective_requirement": "Ability to produce verification protocols and reports.",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series.",
+        "effective_requirement": "5+ years in system verification of medical devices.",
+        "reason": "Medical device verification years are visible; specific IEC 60601 coverage is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience designing verification test methods from scratch and defining test setups and acceptance criteria, especially when no standard method covers the requirement.",
+        "source_quote": "Track record designing verification test methods from scratch, defining test setups and acceptance criteria, especially where no existing standard method covers the requirement",
+        "verification": "profile",
+        "reason": "Designing test methods from scratch is a specific practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience contributing to risk assessment under ISO 14971 throughout product development.",
+        "source_quote": "Experience contributing to risk assessment under ISO 14971 as a continuous part of product development",
+        "verification": "profile",
+        "reason": "ISO 14971 risk-assessment contribution is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series (for example IEC 60601-1-2 EMC)",
+      "effective_requirement": "5+ years in system verification of medical devices.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P4",
+      "source_quote": "5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series (for example IEC 60601-1-2 EMC)",
+      "effective_requirement": "5+ years in system verification of medical devices, including devices governed by the IEC 60601-1 series.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

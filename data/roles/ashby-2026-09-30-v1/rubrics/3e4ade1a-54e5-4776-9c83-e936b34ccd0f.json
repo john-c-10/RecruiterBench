@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "role_id": "3e4ade1a-54e5-4776-9c83-e936b34ccd0f",
+  "snapshot_sha256": "ef1536a4ba9fc04e775f999044108a3b2355291511d08367e191cfdc8c70cdfb",
+  "input_sha256": "b7aa645226195c79b2a7987531da3ded9efef62ef154bbad246ed62ab2658cde",
+  "rubric_sha256": "d3bfabcde1234386abd3c2168837c1052da75066e0ff246a2b544dc14309a697",
+  "rubric": {
+    "role_summary": "Senior individual contributor in live-game product marketing, responsible for go-to-market campaigns for Brawl Stars updates, seasons, and IP collaborations, coordinating creative production and cross-functional launches.",
+    "search_query": "Find candidates for this role:\nSenior individual contributor in live-game product marketing, responsible for go-to-market campaigns for Brawl Stars updates, seasons, and IP collaborations, coordinating creative production and cross-functional launches.\nMandatory professional qualifications:\n- 5+ years of product marketing experience.\nPreferred, not mandatory:\n- Product marketing experience in gaming and/or entertainment.\n- Understanding of social platforms and content culture, especially among younger audiences.\n- Understanding of the game/product development process and lifecycle management.\n- Experience working across a broad range of marketing functions and understanding how they work together to deliver growth; brand, performance, influencers, and esports are examples.\n- Analytical skills to assess market data, campaign performance, and product-specific performance.\n- Experience giving detailed feedback and communicating direction between internal teams and external partners while respecting schedules.\n- Project management skills for multiple parallel launches and stakeholder coordination.\n- Experience using AI in day-to-day work.\nWork location and geographic eligibility:\nNo geographic filter: the role is onsite in Helsinki, Finland, and relocation is provided for hires from any location.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of product marketing experience.",
+        "source_quote": "5+ years of experience in product marketing",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Product marketing experience in gaming and/or entertainment.",
+        "source_quote": "ideally in the gaming industry and/or entertainment",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Understanding of social platforms and content culture, especially among younger audiences.",
+        "source_quote": "A solid understanding of social platforms and content culture, especially among younger audiences.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Understanding of the game/product development process and lifecycle management.",
+        "source_quote": "A deep understanding of the game/product development process and lifecycle management.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience working across a broad range of marketing functions and understanding how they work together to deliver growth; brand, performance, influencers, and esports are examples.",
+        "source_quote": "Experience working with a broad range of marketing functions (e.g. brand, performance, influencers, and esports) with a good understanding of how they can work together to deliver growth.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Analytical skills to assess market data, campaign performance, and product-specific performance.",
+        "source_quote": "Strong analytical skills to assess market data and product-specific performance.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience giving detailed feedback and communicating direction between internal teams and external partners while respecting schedules.",
+        "source_quote": "Experience giving detailed feedback and communicating direction between both internal teams and external partners while respecting schedules.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Project management skills for multiple parallel launches and stakeholder coordination.",
+        "source_quote": "Excellent project management skills – you can run multiple launches in parallel, keep stakeholders aligned, and still care about the details.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience using AI in day-to-day work.",
+        "source_quote": "You've found ways to use it in your day-to-day work",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": false,
+      "requirement_text": "No geographic filter: the role is onsite in Helsinki, Finland, and relocation is provided for hires from any location.",
+      "workplace_type": "onsite",
+      "allowed_locations": [],
+      "remote_scope": null,
+      "relocation": "offered",
+      "current_residence_required": false,
+      "source_quotes": [
+        "Helsinki",
+        "OnSite",
+        "Located in or willing to relocate to Helsinki",
+        "This role is based in our Helsinki Studio.",
+        "No matter where you’re moving from, our dedicated mobility team and partners will support you throughout your move."
+      ]
+    },
+    "soft_requirements": [
+      "Creative instincts and ability to give clear, actionable creative feedback.",
+      "Self-starter approach, experimentation, and eagerness to learn.",
+      "Growth mindset, passion for marketing, innovation, and risk-taking.",
+      "Teamwork and excellent communication style."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "ef1536a4ba9fc04e775f999044108a3b2355291511d08367e191cfdc8c70cdfb",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:03.848862+00:00",
+    "response_id": "chatcmpl-ETyUIEPb2qkSxWEX1gfYVDNm8FLZb",
+    "usage": {
+      "prompt_tokens": 3769,
+      "completion_tokens": 835,
+      "total_tokens": 4604,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 2523,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "global",
+      "reason": "Relocation is offered to international hires, so the role realistically hires from any location."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to communicate in English.",
+        "source_quote": "You are a team player and communicate excellently in English.",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Understanding of social platforms and content culture, especially among younger audiences.",
+        "source_quote": "A solid understanding of social platforms and content culture, especially among younger audiences.",
+        "verification": "profile",
+        "reason": "Cultural understanding is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Understanding of the game/product development process and lifecycle management.",
+        "source_quote": "A deep understanding of the game/product development process and lifecycle management.",
+        "verification": "profile",
+        "reason": "Process understanding is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience working across a broad range of marketing functions and understanding how they work together to deliver growth; brand, performance, influencers, and esports are examples.",
+        "source_quote": "Experience working with a broad range of marketing functions (e.g. brand, performance, influencers, and esports) with a good understanding of how they can work together to deliver growth.",
+        "verification": "profile",
+        "reason": "Breadth across marketing functions is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Analytical skills to assess market data, campaign performance, and product-specific performance.",
+        "source_quote": "Strong analytical skills to assess market data and product-specific performance.",
+        "verification": "profile",
+        "reason": "Analytical ability is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience giving detailed feedback and communicating direction between internal teams and external partners while respecting schedules.",
+        "source_quote": "Experience giving detailed feedback and communicating direction between both internal teams and external partners while respecting schedules.",
+        "verification": "profile",
+        "reason": "Communication/feedback practice is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Project management skills for multiple parallel launches and stakeholder coordination.",
+        "source_quote": "Excellent project management skills – you can run multiple launches in parallel, keep stakeholders aligned, and still care about the details.",
+        "verification": "profile",
+        "reason": "Generic project-management skill is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using AI in day-to-day work.",
+        "source_quote": "You've found ways to use it in your day-to-day work",
+        "verification": "profile",
+        "reason": "Day-to-day AI use is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years of experience in product marketing",
+      "effective_requirement": "5+ years of product marketing experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

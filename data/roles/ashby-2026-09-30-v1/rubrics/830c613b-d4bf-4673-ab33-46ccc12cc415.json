@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "role_id": "830c613b-d4bf-4673-ab33-46ccc12cc415",
+  "snapshot_sha256": "1b561f60dfb73f2bcdea37bec18ab70769f86acc8e9ea4b8f931605240d02082",
+  "input_sha256": "9e002c8cebb226e9f17164d4eb12ca14e4aedb9aaa2e3a2ae825215e26c038c3",
+  "rubric_sha256": "29448fd22c4df0b56c77eb739d69c7aab26744dc4640c5294b87677efdf3ee32",
+  "rubric": {
+    "role_summary": "Senior research scientist developing benchmarks, evaluation methods, and infrastructure to measure large language model capabilities and performance.",
+    "search_query": "Find candidates for this role:\nSenior research scientist developing benchmarks, evaluation methods, and infrastructure to measure large language model capabilities and performance.\nMandatory professional qualifications:\n- Developed resources to measure LLM capabilities.\n- Software engineering experience.\nPreferred, not mandatory:\n- Spent dozens of hours reviewing complex data and LLM outputs to ensure high data quality.\n- Strong software engineering skills.\nWork location and geographic eligibility:\nLocation: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Developed resources to measure LLM capabilities.",
+        "source_quote": "you have developed resources to measure those capabilities.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Software engineering experience.",
+        "source_quote": "You have strong software engineering skills.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Spent dozens of hours reviewing complex data and LLM outputs to ensure high data quality.",
+        "source_quote": "You have spent dozens of hours reviewing complex data and LLM outputs to ensure high data quality.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Strong software engineering skills.",
+        "source_quote": "You have strong software engineering skills.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States",
+        "Canada"
+      ],
+      "remote_scope": "United States OR Canada",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Toronto",
+        "San Francisco",
+        "Canada",
+        "Seattle",
+        "London",
+        "United States",
+        "New York",
+        "Hybrid",
+        "This role can be based remotely or from one of our office locations listed on the job description - there is no minimum in-office qualification requirement. We care most about hiring exceptional people regardless of locations, though please check the location listed on the posting for guidance around the core time zone or working hours alignment expected for the role.",
+        "We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul."
+      ]
+    },
+    "soft_requirements": [
+      "Enjoys rapidly building prototypes that demonstrate the boundaries of LLM capabilities.",
+      "Is motivated to rigorously measure AI capabilities and ensure measurements align with the capabilities of interest."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "1b561f60dfb73f2bcdea37bec18ab70769f86acc8e9ea4b8f931605240d02082",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:54:59.725966+00:00",
+    "response_id": "chatcmpl-ETyQNx1kRRnFoqtg7o8l97ulD7IbV",
+    "usage": {
+      "prompt_tokens": 2635,
+      "completion_tokens": 877,
+      "total_tokens": 3512,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1389,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 178,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote or any office with no in-office minimum; the listed remote countries are the United States and Canada."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Strong software engineering skills.",
+        "effective_requirement": "Software engineering experience.",
+        "reason": "Software engineering experience is observable; the strength qualifier is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Spent dozens of hours reviewing complex data and LLM outputs to ensure high data quality.",
+        "source_quote": "You have spent dozens of hours reviewing complex data and LLM outputs to ensure high data quality.",
+        "verification": "profile",
+        "reason": "Hours spent reviewing data is a specific practice profiles never state."
+      }
+    ]
+  },
+  "experience_context": []
+}

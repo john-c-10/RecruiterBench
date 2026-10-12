@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "role_id": "f6e96bdf-5535-4d92-8ee0-593364cf2baf",
+  "snapshot_sha256": "b6a5d19901fcd3833f86249b0e59ffff47d1b7430fd62456a15b310e757fcf20",
+  "input_sha256": "d024388d2f7c24df12b19970a5d4a135b6f4b232b52ae81dd51d89bbaf8a68c1",
+  "rubric_sha256": "a3995f7f9bfb1a18f17dc3f46fbcc45ca43b1627ca21956ac055d795c57eeeae",
+  "rubric": {
+    "role_summary": "Senior individual-contributor analyst investigating ransomware through blockchain tracing, cyber threat intelligence, and cryptocurrency attribution; produces intelligence and leads for investigations and asset recovery.",
+    "search_query": "Find candidates for this role:\nSenior individual-contributor analyst investigating ransomware through blockchain tracing, cyber threat intelligence, and cryptocurrency attribution; produces intelligence and leads for investigations and asset recovery.\nMandatory professional qualifications:\n- 5+ years of professional experience in blockchain intelligence, crypto investigations, cybercrime analysis, threat intelligence, financial crime investigations, or a comparable senior analytical role.\n- Hands-on experience tracing cryptocurrency funds across blockchains.\n- Ransomware domain expertise.\nPreferred, not mandatory:\n- Experience in government, national security, law enforcement, incident response, or mature private-sector investigative or threat intelligence programs.\n- Familiarity with OSINT, cybercrime infrastructure research, and cross-domain analysis combining on-chain and off-chain signals.\n- Comfort with modern investigative tooling, including AI and structured-data platforms.\n- Experience conducting HUMINT collection and engaging threat actors through dark web forums and encrypted messaging platforms.\n- Experience mentoring peers, shaping analytical standards, or improving investigative workflows without formal people management.\n- Advanced practitioner-level knowledge of crypto forensics concepts.\n- Subject-matter depth and a track record of shaping investigative methodology or strategy beyond individual cases.\n- Deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation techniques.\n- Demonstrated ability to independently run complex investigations and synthesize findings into written intelligence products.\n- Ransomware domain expertise, including understanding of the broader cybercrime ecosystem and relationships among its participants.\n- Experience using AI tools and LLMs to support research and analytical workflows, including critically evaluating their outputs.\nWork location and geographic eligibility:\nLocation: United States or United Kingdom (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of professional experience in blockchain intelligence, crypto investigations, cybercrime analysis, threat intelligence, financial crime investigations, or a comparable senior analytical role.",
+        "source_quote": "5-8+ years of professional experience in blockchain intelligence, crypto investigations, cybercrime analysis, threat intelligence, financial crime investigations, or a comparable senior analytical role.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience tracing cryptocurrency funds across blockchains.",
+        "source_quote": "Deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation techniques such as mixers, chain-hopping, bridges, peel chains, and layered cash-out behavior.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Ransomware domain expertise.",
+        "source_quote": "Ransomware domain expertise — including a deep understanding of the broader cybercrime ecosystem and the relationships among ransomware operators, affiliates, initial access brokers, malware developers, laundering networks, and cash-out services.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in government, national security, law enforcement, incident response, or mature private-sector investigative or threat intelligence programs.",
+        "source_quote": "Experience in government, national security, law enforcement, incident response, or mature private-sector investigative or threat intelligence programs.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with OSINT, cybercrime infrastructure research, and cross-domain analysis combining on-chain and off-chain signals.",
+        "source_quote": "Familiarity with OSINT, cybercrime infrastructure research, and cross-domain analytical methods that combine blockchain activity with off-chain signals and adversary behavior.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Comfort with modern investigative tooling, including AI and structured-data platforms.",
+        "source_quote": "Comfort with modern investigative tooling, including AI and structured data environments such as TRM, Maltego, Palantir, or similar platforms.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience conducting HUMINT collection and engaging threat actors through dark web forums and encrypted messaging platforms.",
+        "source_quote": "Experience conducting HUMINT collection and engaging threat actors via dark web forums and encrypted messaging platforms.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience mentoring peers, shaping analytical standards, or improving investigative workflows without formal people management.",
+        "source_quote": "Experience mentoring peers, shaping analytical standards, or improving investigative workflows without formal people management.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Advanced practitioner-level knowledge of crypto forensics concepts.",
+        "source_quote": "Advanced practitioner-level knowledge of crypto forensics concepts such as manual demixing, smart contracts, bridges, Ethereum- and TRON-based investigations, and OSINT-based data extraction.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Subject-matter depth and a track record of shaping investigative methodology or strategy beyond individual cases.",
+        "source_quote": "Recognized subject matter depth, broader organizational influence, and a track record of shaping methodology or high-priority investigative strategy beyond individual case execution.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation techniques.",
+        "source_quote": "Deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation techniques such as mixers, chain-hopping, bridges, peel chains, and layered cash-out behavior.",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Demonstrated ability to independently run complex investigations and synthesize findings into written intelligence products.",
+        "source_quote": "Demonstrated ability to independently run complex investigations and synthesize findings into clear written intelligence products, including investigative assessments, lead packages, fund-flow analysis, and attribution reporting.",
+        "verification": "profile"
+      },
+      {
+        "id": "P10",
+        "requirement": "Ransomware domain expertise, including understanding of the broader cybercrime ecosystem and relationships among its participants.",
+        "source_quote": "Ransomware domain expertise — including a deep understanding of the broader cybercrime ecosystem and the relationships among ransomware operators, affiliates, initial access brokers, malware developers, laundering networks, and cash-out services.",
+        "verification": "profile"
+      },
+      {
+        "id": "P11",
+        "requirement": "Experience using AI tools and LLMs to support research and analytical workflows, including critically evaluating their outputs.",
+        "source_quote": "Experience leveraging AI tools and large language models (LLMs) to accelerate research, surface insights, and augment analytical workflows, with the ability to critically evaluate AI-generated outputs for accuracy and relevance.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States or United Kingdom (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States",
+        "United Kingdom"
+      ],
+      "remote_scope": "United States OR United Kingdom",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "United States",
+        "United Kingdom",
+        "Remote",
+        "Primary time zone overlap: US Eastern / Central"
+      ]
+    },
+    "soft_requirements": [
+      "Clear written and verbal communication of complex findings to government and private-sector audiences.",
+      "Judgment, curiosity, and effectiveness in a fast-moving, high-stakes environment.",
+      "Ability to work with ambiguity, adapt to changing priorities, collaborate, and take ownership."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "b6a5d19901fcd3833f86249b0e59ffff47d1b7430fd62456a15b310e757fcf20",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:13.351974+00:00",
+    "response_id": "chatcmpl-ETyTRWx0o1SMOlCUCHOfBvwROrVoa",
+    "usage": {
+      "prompt_tokens": 4650,
+      "completion_tokens": 1479,
+      "total_tokens": 6129,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 3404,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 87,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote in the United States or the United Kingdom."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Availability during time-sensitive disruption windows.",
+        "source_quote": "Surge availability expected during time-sensitive disruption windows",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Deep hands-on experience tracing funds across multiple blockchains and through laundering or obfuscation techniques.",
+        "effective_requirement": "Hands-on experience tracing cryptocurrency funds across blockchains.",
+        "reason": "Fund tracing is implied by crypto-investigation roles; laundering-technique depth is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Ransomware domain expertise, including understanding of the broader cybercrime ecosystem and relationships among its participants.",
+        "effective_requirement": "Ransomware domain expertise.",
+        "reason": "Ransomware focus is often visible in threat-intel roles; ecosystem-relationship understanding is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Demonstrated ability to independently run complex investigations and synthesize findings into written intelligence products.",
+        "source_quote": "Demonstrated ability to independently run complex investigations and synthesize findings into clear written intelligence products, including investigative assessments, lead packages, fund-flow analysis, and attribution reporting.",
+        "verification": "profile",
+        "reason": "Independent investigation and writing quality are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using AI tools and LLMs to support research and analytical workflows, including critically evaluating their outputs.",
+        "source_quote": "Experience leveraging AI tools and large language models (LLMs) to accelerate research, surface insights, and augment analytical workflows, with the ability to critically evaluate AI-generated outputs for accuracy and relevance.",
+        "verification": "profile",
+        "reason": "AI-tool usage in research is largely unstated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5-8+ years of professional experience in blockchain intelligence, crypto investigations, cybercrime analysis, threat intelligence, financial crime investigations, or a comparable senior analytical role.",
+      "effective_requirement": "5+ years of professional experience in blockchain intelligence, crypto investigations, cybercrime analysis, threat intelligence, financial crime investigations, or a comparable senior analytical role.",
+      "kind": "mandatory"
+    }
+  ]
+}

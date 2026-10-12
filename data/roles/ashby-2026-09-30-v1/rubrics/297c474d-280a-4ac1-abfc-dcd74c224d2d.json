@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "role_id": "297c474d-280a-4ac1-abfc-dcd74c224d2d",
+  "snapshot_sha256": "8b407afb0862fdd3746ad56535a5fc4586ab2cffe1abaa99c29ec9836abb1198",
+  "input_sha256": "45717ec5cd24bb1e7bc8b47fa5d22c4f5ea72aac36b99dd19a29582919132fde",
+  "rubric_sha256": "0ac4e0b1c32b7eacc0c1586830066d6a99a50e8833f811b67da8b4619642bd8a",
+  "rubric": {
+    "role_summary": "Content marketing and editorial lead responsible for publishing and distributing thought leadership, customer stories, social content, and original research for a government technology company.",
+    "search_query": "Find candidates for this role:\nContent marketing and editorial lead responsible for publishing and distributing thought leadership, customer stories, social content, and original research for a government technology company.\nMandatory professional qualifications:\n- 1+ years in content marketing, journalism, editorial, or a related role.\n- Hands-on content writing and publishing experience.\n- Experience managing social media channels.\nPreferred, not mandatory:\n- B2B experience.\n- End-to-end publishing experience covering research, writing, distribution, SEO, and performance analysis.\n- Experience owning social channels and ghostwriting for executives.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "1+ years in content marketing, journalism, editorial, or a related role.",
+        "source_quote": "1–3+ years in content marketing, journalism, editorial, or a related role with a portfolio of published work you personally wrote, ideally in a B2B environment",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on content writing and publishing experience.",
+        "source_quote": "End-to-end publisher who can take an idea from research and writing through distribution, SEO, and performance analysis",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience managing social media channels.",
+        "source_quote": "Comfortable owning social channels and ghostwriting for executives, with an ability to adapt voice and format to different audiences",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "B2B experience.",
+        "source_quote": "ideally in a B2B environment",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "End-to-end publishing experience covering research, writing, distribution, SEO, and performance analysis.",
+        "source_quote": "End-to-end publisher who can take an idea from research and writing through distribution, SEO, and performance analysis",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience owning social channels and ghostwriting for executives.",
+        "source_quote": "Comfortable owning social channels and ghostwriting for executives, with an ability to adapt voice and format to different audiences",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York, NY",
+        "Hybrid",
+        "We have a hybrid work culture that combines regular in-person collaboration at our New York City office (3+ days per week) with flexibility to work remotely."
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional writing and storytelling; ability to make complex topics clear and compelling.",
+      "Creativity, curiosity, editorial taste, and instinct for engaging stories.",
+      "Ability to adapt voice and format to different audiences.",
+      "Revenue-minded understanding of content’s contribution to pipeline, deals, brand, and customer engagement.",
+      "AI-forward approach to research and execution while maintaining originality, judgment, and quality.",
+      "Alignment with the employer’s core values."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "8b407afb0862fdd3746ad56535a5fc4586ab2cffe1abaa99c29ec9836abb1198",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:35.841914+00:00",
+    "response_id": "chatcmpl-ETyUqALSnn0aEUNdxaZ12TCkopFUa",
+    "usage": {
+      "prompt_tokens": 2432,
+      "completion_tokens": 838,
+      "total_tokens": 3270,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1186,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "A portfolio of published work the candidate personally wrote.",
+        "source_quote": "a portfolio of published work you personally wrote",
+        "verification": "profile",
+        "reason": "Requires a portfolio, which is not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "End-to-end publishing experience covering research, writing, distribution, SEO, and performance analysis.",
+        "effective_requirement": "Hands-on content writing and publishing experience.",
+        "reason": "Publishing is implied by content roles; the full research/SEO/analysis list is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience owning social channels and ghostwriting for executives.",
+        "effective_requirement": "Experience managing social media channels.",
+        "reason": "Social channel ownership is observable; executive ghostwriting rarely is."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "1–3+ years in content marketing, journalism, editorial, or a related role with a portfolio of published work you personally wrote, ideally in a B2B environment",
+      "effective_requirement": "1+ years in content marketing, journalism, editorial, or a related role.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "role_id": "cbb8f47d-b787-4f28-908a-20cda4d1530d",
+  "snapshot_sha256": "ea74a5e74e22fec6b59ad485d45e9a09dd5f4069abc8b3f95dd7794a49dffc78",
+  "input_sha256": "e26b66c37de7edbcfef115bf7d1e8bba9c0e6b1cca50f601cd7abb4132bc646e",
+  "rubric_sha256": "b90d67223ab6257ee2c71f8d85d656e0cf017c58f379f1697d0c8bbcbaae4f1b",
+  "rubric": {
+    "role_summary": "Senior fund accounting role supporting the accounting and financial reporting of a private equity firm’s investment funds and related entities, including review of fund administrator reporting, investment transactions, cash activity, and investor reporting.",
+    "search_query": "Find candidates for this role:\nSenior fund accounting role supporting the accounting and financial reporting of a private equity firm’s investment funds and related entities, including review of fund administrator reporting, investment transactions, cash activity, and investor reporting.\nMandatory professional qualifications:\n- 3+ years of public and/or private accounting experience.\n- Exposure to fund accounting within private equity, venture capital, hedge funds, or similar investment vehicles.\n- Bachelors degree.\nPreferred, not mandatory:\n- CPA, active or inactive, is a plus.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years of public and/or private accounting experience.",
+        "source_quote": "3-4+ years of experience of public and/or private accounting experience",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Exposure to fund accounting within private equity, venture capital, hedge funds, or similar investment vehicles.",
+        "source_quote": "Exposure to fund accounting within private equity, venture capital, hedge funds, or similar investment vehicles",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Bachelors degree.",
+        "source_quote": "Bachelors degree",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "CPA, active or inactive, is a plus.",
+        "source_quote": "CPA (active or inactive) a plus",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco, CA",
+        "San Francisco, hybrid work model.",
+        "Work from home Monday & Friday"
+      ]
+    },
+    "soft_requirements": [
+      "Strong and demonstrated interest in accounting.",
+      "Highly organized with exceptional attention to detail.",
+      "Ability to manage and prioritize multiple workstreams in a deadline-driven environment.",
+      "Proactive, adaptable, and hands-on, team-first mentality.",
+      "Strong work ethic and commitment to quality.",
+      "Thinks ahead, anticipates needs, and proactively identifies opportunities for improvement."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "ea74a5e74e22fec6b59ad485d45e9a09dd5f4069abc8b3f95dd7794a49dffc78",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:31.606513+00:00",
+    "response_id": "chatcmpl-ETySreCGs2Z8K0ktgNT4grPVCi4VJ",
+    "usage": {
+      "prompt_tokens": 2244,
+      "completion_tokens": 638,
+      "total_tokens": 2882,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 998,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3-4+ years of experience of public and/or private accounting experience",
+      "effective_requirement": "3+ years of public and/or private accounting experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

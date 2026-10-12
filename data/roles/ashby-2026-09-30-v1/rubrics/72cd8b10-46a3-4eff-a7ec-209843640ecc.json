@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "role_id": "72cd8b10-46a3-4eff-a7ec-209843640ecc",
+  "snapshot_sha256": "0a7b36b7e6c7c1cf09dd896c5512c366a2932bf1f6576535dfabce8941d0bd9e",
+  "input_sha256": "55a0402b8baf858c3e22458d8e7012378c870809a59b59d050c365cc32124d51",
+  "rubric_sha256": "5feab5a04d010e3626a976193dd656e18a373a79dd484c2c829360d1ddaabac0",
+  "rubric": {
+    "role_summary": "Protocol engineer leading development of core components of a high-performance Layer 1 blockchain, including consensus and state management.",
+    "search_query": "Find candidates for this role:\nProtocol engineer leading development of core components of a high-performance Layer 1 blockchain, including consensus and state management.\nMandatory professional qualifications:\n- 5+ years of infrastructure engineering experience.\n- Experience building or scaling Layer 1 blockchain systems.\n- Tech lead experience.\nPreferred, not mandatory:\n- Proven results in building or scaling Layer 1 blockchain performance.\n- Tech lead experience planning and leading large projects with long-term impact on a single system or team.\n- History of creating and applying processes and tooling to increase engineering efficiency.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of infrastructure engineering experience.",
+        "source_quote": "5+ years of infrastructure engineering experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience building or scaling Layer 1 blockchain systems.",
+        "source_quote": "Proven results in building or scaling Layer 1 blockchains performance.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Tech lead experience.",
+        "source_quote": "A proven tech lead with experience planning and leading large projects with long-term impact on a single system or team.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Proven results in building or scaling Layer 1 blockchain performance.",
+        "source_quote": "Proven results in building or scaling Layer 1 blockchains performance.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Tech lead experience planning and leading large projects with long-term impact on a single system or team.",
+        "source_quote": "A proven tech lead with experience planning and leading large projects with long-term impact on a single system or team.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "History of creating and applying processes and tooling to increase engineering efficiency.",
+        "source_quote": "History of creating and applying new processes and tooling to increase engineering efficiency.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York City",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Strong technical grasp and excellent judgment on task prioritizations.",
+      "Able to tackle complex engineering problems that deliver results."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "0a7b36b7e6c7c1cf09dd896c5512c366a2932bf1f6576535dfabce8941d0bd9e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:03.474448+00:00",
+    "response_id": "chatcmpl-ETyTOPUjUAkcG505n2RDDriBG2IMl",
+    "usage": {
+      "prompt_tokens": 1782,
+      "completion_tokens": 546,
+      "total_tokens": 2328,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 536,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Proven results in building or scaling Layer 1 blockchain performance.",
+        "effective_requirement": "Experience building or scaling Layer 1 blockchain systems.",
+        "reason": "L1 work is visible via employers/titles; proven performance results are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Tech lead experience planning and leading large projects with long-term impact on a single system or team.",
+        "effective_requirement": "Tech lead experience.",
+        "reason": "Tech lead/staff titles are visible; project scope and long-term impact are not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "History of creating and applying processes and tooling to increase engineering efficiency.",
+        "source_quote": "History of creating and applying new processes and tooling to increase engineering efficiency.",
+        "verification": "profile",
+        "reason": "Creating processes/tooling for engineering efficiency is a practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years of infrastructure engineering experience.",
+      "effective_requirement": "5+ years of infrastructure engineering experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

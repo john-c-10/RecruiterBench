@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "role_id": "67245683-9fcc-4ac3-851b-98f8e16161b6",
+  "snapshot_sha256": "908712df429d0b3209daacba9bd01f949d5642b85229936d05fa39ec04581542",
+  "input_sha256": "4774d7e0fc1f67173c77f6c5973afd306a8954e41d58656fecc7d85a2126ee35",
+  "rubric_sha256": "c69d355e7dc8e62255d65e7c2302bda87060c5b94d5ceabb55a0254d81ff1014",
+  "rubric": {
+    "role_summary": "Senior capital formation role at a venture capital firm, covering institutional investor relationships and fundraising while supporting co-investment syndication and deal execution.",
+    "search_query": "Find candidates for this role:\nSenior capital formation role at a venture capital firm, covering institutional investor relationships and fundraising while supporting co-investment syndication and deal execution.\nMandatory professional qualifications:\n- 5+ years of experience in investment banking, a placement agent firm, management consulting, or a dedicated investor relations/business development role within private equity.\n- Proficiency in Excel/Google Sheets for financial modeling and PowerPoint/Google Slides.\n- Bachelor’s degree in finance, economics, commerce, or a related field.\nPreferred, not mandatory:\n- High proficiency using AI productivity tools to streamline workflows and accelerate content development.\n- Experience with HubSpot, Deal Cloud, or similar CRM workflows for pipeline tracking.\n- High proficiency in Excel/Google Sheets for financial modeling and metrics and PowerPoint/Google Slides, supported by strong technical experience managing and interpreting large data sets, data analysis, data mining, and pattern recognition.\nWork location and geographic eligibility:\nLocation: Greater Toronto, Ontario, Canada area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of experience in investment banking, a placement agent firm, management consulting, or a dedicated investor relations/business development role within private equity.",
+        "source_quote": "5+ years of experience in investment banking, a top-tier placement agent firm, management consulting, or a dedicated investor relations/business development role within private equity.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Proficiency in Excel/Google Sheets for financial modeling and PowerPoint/Google Slides.",
+        "source_quote": "You must demonstrate high proficiency in Excel/Google Sheets (financial modeling/metrics) and PowerPoint/Google Slides, supported with strong technical experience managing and interpreting large data sets, data analysis, data mining, and pattern recognition.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Bachelor’s degree in finance, economics, commerce, or a related field.",
+        "source_quote": "Bachelor’s degree in finance, economics, commerce, or a related field.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "High proficiency using AI productivity tools to streamline workflows and accelerate content development.",
+        "source_quote": "High proficiency using AI productivity tools to streamline workflows and accelerate content development is a significant asset.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with HubSpot, Deal Cloud, or similar CRM workflows for pipeline tracking.",
+        "source_quote": "Experience withHubSpot, Deal Cloud, or similar CRM workflows for pipeline tracking is a nice-to-have asset.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "High proficiency in Excel/Google Sheets for financial modeling and metrics and PowerPoint/Google Slides, supported by strong technical experience managing and interpreting large data sets, data analysis, data mining, and pattern recognition.",
+        "source_quote": "You must demonstrate high proficiency in Excel/Google Sheets (financial modeling/metrics) and PowerPoint/Google Slides, supported with strong technical experience managing and interpreting large data sets, data analysis, data mining, and pattern recognition.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Toronto, Ontario, Canada area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Toronto, Ontario, Canada area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Toronto Headquarters",
+        "Hybrid",
+        "This role is hybrid, but the head office is based in Toronto. Georgian’s hybrid work model balances focused remote work with high-impact in-office collaboration."
+      ]
+    },
+    "soft_requirements": [
+      "Genuine passion for software and AI trends and eagerness to master complex technical concepts.",
+      "First-principles analytical approach and ability to synthesize diligence insights for discussions with colleagues and sophisticated LPs.",
+      "Professional polish, confidence, and credibility in senior-level engagements.",
+      "Attention to detail and ability to execute complex projects under tight deadlines.",
+      "The posting describes a placement agent firm as top-tier; subjective company prestige is not a profile gate."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "908712df429d0b3209daacba9bd01f949d5642b85229936d05fa39ec04581542",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:40.903314+00:00",
+    "response_id": "chatcmpl-ETySxaXpmP7LIXbOWgy2dRWkMINCs",
+    "usage": {
+      "prompt_tokens": 2909,
+      "completion_tokens": 988,
+      "total_tokens": 3897,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1663,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated_with_documented_correction"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to travel globally, estimated at up to 50–60% of the time.",
+        "source_quote": "This position requires a strong willingness to travel globally (estimated to be up to 50-60% time commitment) to support investor meetings and industry conferences.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "High proficiency in Excel/Google Sheets for financial modeling and metrics and PowerPoint/Google Slides, supported by strong technical experience managing and interpreting large data sets, data analysis, data mining, and pattern recognition.",
+        "effective_requirement": "Proficiency in Excel/Google Sheets for financial modeling and PowerPoint/Google Slides.",
+        "reason": "Spreadsheet modeling and slides are implied by the qualifying roles; data-mining specifics are rarely stated."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years of experience in investment banking, a top-tier placement agent firm, management consulting, or a dedicated investor relations/business development role within private equity.",
+      "effective_requirement": "5+ years of experience in investment banking, a placement agent firm, management consulting, or a dedicated investor relations/business development role within private equity.",
+      "kind": "mandatory"
+    }
+  ]
+}

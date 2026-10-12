@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "role_id": "4a7be83c-5d32-46b7-9d30-cf6759922237",
+  "snapshot_sha256": "e170e7ad7e1ee18b0d7aca6e2b814c0333cdaf0f6a4e4624c8efb70db733f24f",
+  "input_sha256": "ff2a98475a5254348eaa3dfe61a1119bafe258b95b65b1c1ad79480d46c716ae",
+  "rubric_sha256": "1dcaa622ade2b70dfe5742920e9d92a99064ce181827a33dbc2243f4a353209c",
+  "rubric": {
+    "role_summary": "Senior ASIC front-end design role developing and integrating high-performance RTL for AI hardware, from microarchitecture and synthesis through design closure and silicon bring-up.",
+    "search_query": "Find candidates for this role:\nSenior ASIC front-end design role developing and integrating high-performance RTL for AI hardware, from microarchitecture and synthesis through design closure and silicon bring-up.\nMandatory professional qualifications:\n- Master’s degree in Computer Science, Electrical Engineering, or equivalent.\n- 8+ years of RTL design experience.\n- Experience in high-performance computing, GPU/CPU designs, machine learning, or related fields.\n- Experience with networking protocols such as Ethernet, TCP/IP, or RDMA.\n- Knowledge of high-speed interfaces such as PCIe or SerDes.\nPreferred, not mandatory:\n- Experience with the FPGA development toolchain, including place and route, floor planning, and timing analysis.\n- Experience managing an external ASIC vendor through a product development cycle.\n- 8+ years of experience delivering complex, high-performance RTL designs.\n- Experience with front-end chip integration and third-party IP integration.\n- Track record of multiple successful silicon projects.\n- Experience collaborating with external vendors.\n- Networking stack experience including TCP/IP, RDMA, and Ethernet.\n- Knowledge of PCIe, CPU interfaces, and SerDes technology.\n- Working knowledge of Python and TCL scripting tools.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Master’s degree in Computer Science, Electrical Engineering, or equivalent.",
+        "source_quote": "Master’s degree in Computer Science, Electrical Engineering, or equivalent.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "8+ years of RTL design experience.",
+        "source_quote": "8+ years of experience in delivering complex, high performance high quality RTL designs.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience in high-performance computing, GPU/CPU designs, machine learning, or related fields.",
+        "source_quote": "Demonstrated experience in high-performance computing, GPU/CPU designs, machine learning or related fields.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with networking protocols such as Ethernet, TCP/IP, or RDMA.",
+        "source_quote": "Networking stack experience including TCP/IP, RDMA and Ethernet.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Knowledge of high-speed interfaces such as PCIe or SerDes.",
+        "source_quote": "Knowledge of PCIe, CPU interfaces and Serdes technology.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience with the FPGA development toolchain, including place and route, floor planning, and timing analysis.",
+        "source_quote": "Experience with FPGA development toolchain, including Place and Route, Floor planning and Timing Analysis is a plus.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience managing an external ASIC vendor through a product development cycle.",
+        "source_quote": "Experience managing external ASIC vendor through product development cycle.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "8+ years of experience delivering complex, high-performance RTL designs.",
+        "source_quote": "8+ years of experience in delivering complex, high performance high quality RTL designs.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience with front-end chip integration and third-party IP integration.",
+        "source_quote": "Experience with Front End Chip integration and third-party IP integration.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Track record of multiple successful silicon projects.",
+        "source_quote": "Proven track record of multiple silicon success.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience collaborating with external vendors.",
+        "source_quote": "Experience collaborating with external vendors.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Networking stack experience including TCP/IP, RDMA, and Ethernet.",
+        "source_quote": "Networking stack experience including TCP/IP, RDMA and Ethernet.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Knowledge of PCIe, CPU interfaces, and SerDes technology.",
+        "source_quote": "Knowledge of PCIe, CPU interfaces and Serdes technology.",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Working knowledge of Python and TCL scripting tools.",
+        "source_quote": "Working knowledge of scripting tools : Python, TCL.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Sunnyvale, CA",
+        "Hybrid",
+        "Can work in a hybrid work environment.",
+        "Location: Sunnyvale, CA (Open to Remote)"
+      ]
+    },
+    "soft_requirements": [],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "e170e7ad7e1ee18b0d7aca6e2b814c0333cdaf0f6a4e4624c8efb70db733f24f",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:52.326586+00:00",
+    "response_id": "chatcmpl-ETyRB1ANnsslA23lC2RKltmIDCzDk",
+    "usage": {
+      "prompt_tokens": 2256,
+      "completion_tokens": 1135,
+      "total_tokens": 3391,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1010,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "The location line says Sunnyvale, CA (Open to Remote)."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Can work in a hybrid work environment.",
+        "source_quote": "Can work in a hybrid work environment.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "8+ years of experience delivering complex, high-performance RTL designs.",
+        "effective_requirement": "8+ years of RTL design experience.",
+        "reason": "Years of RTL design is observable; complexity/performance qualifier is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Networking stack experience including TCP/IP, RDMA, and Ethernet.",
+        "effective_requirement": "Experience with networking protocols such as Ethernet, TCP/IP, or RDMA.",
+        "reason": "Networking-ASIC experience is observable but requiring all three protocols is unrealistic."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Knowledge of PCIe, CPU interfaces, and SerDes technology.",
+        "effective_requirement": "Knowledge of high-speed interfaces such as PCIe or SerDes.",
+        "reason": "Interface experience is observable but full conjunctive list is unrealistic."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience with front-end chip integration and third-party IP integration.",
+        "source_quote": "Experience with Front End Chip integration and third-party IP integration.",
+        "verification": "profile",
+        "reason": "Specific integration practice rarely stated and not inferable from title."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Track record of multiple successful silicon projects.",
+        "source_quote": "Proven track record of multiple silicon success.",
+        "verification": "profile",
+        "reason": "Outcome/track-record claim rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience collaborating with external vendors.",
+        "source_quote": "Experience collaborating with external vendors.",
+        "verification": "profile",
+        "reason": "Vendor collaboration is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Working knowledge of Python and TCL scripting tools.",
+        "source_quote": "Working knowledge of scripting tools : Python, TCL.",
+        "verification": "profile",
+        "reason": "Scripting languages are not central and often unlisted."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "8+ years of experience in delivering complex, high performance high quality RTL designs.",
+      "effective_requirement": "8+ years of RTL design experience.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P3",
+      "source_quote": "8+ years of experience in delivering complex, high performance high quality RTL designs.",
+      "effective_requirement": "8+ years of experience delivering complex, high-performance RTL designs.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

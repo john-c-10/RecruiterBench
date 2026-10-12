@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "role_id": "dc4d104d-4087-4c82-a330-70435cd3d101",
+  "snapshot_sha256": "edddca0fb49ad14b60e852f60eeba61223aa37ca82453510038ad88fb2f0899b",
+  "input_sha256": "c5628f1411113e0a3ff2b2892ef5fa60aad78e96fc151a5b32a1ea1d9c3dafa6",
+  "rubric_sha256": "8327e111a2722b09455631b69979494af10029ce47229938aa0cad73b15592cc",
+  "rubric": {
+    "role_summary": "Founding, hands-on B2B marketing lead for an AI robotics manufacturing company, owning brand and product marketing, the website, channels, events, and demand generation.",
+    "search_query": "Find candidates for this role:\nFounding, hands-on B2B marketing lead for an AI robotics manufacturing company, owning brand and product marketing, the website, channels, events, and demand generation.\nMandatory professional qualifications:\n- 6+ years in B2B marketing.\n- Brand and product marketing experience.\nPreferred, not mandatory:\n- Marketing experience in hardware, robotics, industrial automation, or deep tech.\n- Familiarity with defense or government-adjacent buyers.\n- Fluency with HubSpot, Marketo, or Salesforce.\n- Enough Figma proficiency to communicate a concept.\n- Experience managing a junior marketer or contractor.\n- 6+ years in B2B marketing, including hands-on execution rather than only directing work.\n- Owned brand and product marketing, including positioning and messaging for a sales team.\n- Managed external agencies in web, PR, creative, or events.\n- Ran a website project end to end with a design or development partner.\n- Hands-on events experience covering booth planning, working the show, and lead follow-up.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "6+ years in B2B marketing.",
+        "source_quote": "6+ years in B2B marketing, including time where you were doing the work, not directing it.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Brand and product marketing experience.",
+        "source_quote": "Owned brand and product marketing — positioning and messaging for a sales team.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Marketing experience in hardware, robotics, industrial automation, or deep tech.",
+        "source_quote": "Nice to have: hardware, robotics, industrial automation, or deep tech marketing",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with defense or government-adjacent buyers.",
+        "source_quote": "familiarity with defense or government-adjacent buyers",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Fluency with HubSpot, Marketo, or Salesforce.",
+        "source_quote": "HubSpot/Marketo/Salesforce fluency",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Enough Figma proficiency to communicate a concept.",
+        "source_quote": "enough Figma to get a concept across",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience managing a junior marketer or contractor.",
+        "source_quote": "experience managing a junior marketer or contractor.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "6+ years in B2B marketing, including hands-on execution rather than only directing work.",
+        "source_quote": "6+ years in B2B marketing, including time where you were doing the work, not directing it.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Owned brand and product marketing, including positioning and messaging for a sales team.",
+        "source_quote": "Owned brand and product marketing — positioning and messaging for a sales team.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Managed external agencies in web, PR, creative, or events.",
+        "source_quote": "Managed external agencies (web, PR, creative, or events) with strong outcomes.",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Ran a website project end to end with a design or development partner.",
+        "source_quote": "Run a website project end to end with a design or development partner.",
+        "verification": "profile"
+      },
+      {
+        "id": "P10",
+        "requirement": "Hands-on events experience covering booth planning, working the show, and lead follow-up.",
+        "source_quote": "Hands-on events experience: built the booth plan, worked the show, followed up on leads.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Emeryville, CA",
+        "This role is 100% in-person at our office in Emeryville, CA."
+      ]
+    },
+    "soft_requirements": [
+      "Strong writing.",
+      "Taste and a point of view, including ability to critique agency work and push back constructively.",
+      "Credibility with engineers and ability to earn their trust.",
+      "Strong outcomes from agency management."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "edddca0fb49ad14b60e852f60eeba61223aa37ca82453510038ad88fb2f0899b",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:59.259170+00:00",
+    "response_id": "chatcmpl-ETyVDBETGkULKofpJU3VtDxBbwpDi",
+    "usage": {
+      "prompt_tokens": 2523,
+      "completion_tokens": 987,
+      "total_tokens": 3510,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1277,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "6+ years in B2B marketing, including hands-on execution rather than only directing work.",
+        "effective_requirement": "6+ years in B2B marketing.",
+        "reason": "B2B marketing years are observable; hands-on vs directing distinction is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Owned brand and product marketing, including positioning and messaging for a sales team.",
+        "effective_requirement": "Brand and product marketing experience.",
+        "reason": "Brand/product marketing is observable; messaging-for-sales detail is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Managed external agencies in web, PR, creative, or events.",
+        "source_quote": "Managed external agencies (web, PR, creative, or events) with strong outcomes.",
+        "verification": "profile",
+        "reason": "Agency management is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ran a website project end to end with a design or development partner.",
+        "source_quote": "Run a website project end to end with a design or development partner.",
+        "verification": "profile",
+        "reason": "Specific website project is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Hands-on events experience covering booth planning, working the show, and lead follow-up.",
+        "source_quote": "Hands-on events experience: built the booth plan, worked the show, followed up on leads.",
+        "verification": "profile",
+        "reason": "Specific events practices are rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "6+ years in B2B marketing, including time where you were doing the work, not directing it.",
+      "effective_requirement": "6+ years in B2B marketing.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P6",
+      "source_quote": "6+ years in B2B marketing, including time where you were doing the work, not directing it.",
+      "effective_requirement": "6+ years in B2B marketing, including hands-on execution rather than only directing work.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

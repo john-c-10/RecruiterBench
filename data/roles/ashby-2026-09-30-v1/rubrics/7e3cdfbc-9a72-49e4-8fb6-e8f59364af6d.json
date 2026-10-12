@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "role_id": "7e3cdfbc-9a72-49e4-8fb6-e8f59364af6d",
+  "snapshot_sha256": "25101fdefaf566121d118c0237c1f2617662b3b2e87da68d463791e53b078135",
+  "input_sha256": "11617fbdb1a7deca162b7952fe3c67982dc97d266d72b7f5045d1f88c2ca0e1b",
+  "rubric_sha256": "f58e0061563fe63b93ccb969869a4e9a940c3afbc66fcd9a7d22085d54316700",
+  "rubric": {
+    "role_summary": "VP leading Customer Success and Support and building a Professional Services function for a SaaS compliance and security platform, with responsibility for services delivery, retention, support quality, and services financial performance.",
+    "search_query": "Find candidates for this role:\nVP leading Customer Success and Support and building a Professional Services function for a SaaS compliance and security platform, with responsibility for services delivery, retention, support quality, and services financial performance.\nMandatory professional qualifications:\n- 10+ years in SaaS Professional Services, Customer Success, and/or Support, including 5+ years in senior leadership at a high-growth software and/or AI company.\n- Experience leading a Professional Services or consulting organization.\nPreferred, not mandatory:\n- Experience hiring, structuring, and developing a Professional Services or consulting organization from scratch.\n- Experience taking over an established Customer Success and/or Support organization and driving measurable improvements in retention, efficiency, or quality.\n- Track record of owning services revenue and scoping, pricing, and selling professional services engagements, including SOWs, change orders, and renewals.\n- Experience using AI tools for team productivity and delivery quality, and experimenting with or building AI-enabled workflows in a services or customer-facing context.\n- Experience building processes, implementing tools, and using data to drive decisions.\n- Familiarity with compliance and security frameworks and ability to translate them into customer-facing delivery strategies; SOC 2, ISO 27001, and HIPAA are examples, not individually required.\n- Familiarity with key platforms in the compliance and security ecosystem; the named platforms are examples, not an all-platforms requirement.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "10+ years in SaaS Professional Services, Customer Success, and/or Support, including 5+ years in senior leadership at a high-growth software and/or AI company.",
+        "source_quote": "10+ years in SaaS Professional Services, Customer Success, and/or Support, with 5+ years in a senior leadership role at a high-growth software and/or AI company.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience leading a Professional Services or consulting organization.",
+        "source_quote": "you've hired, structured, and developed a Professional Services or consulting organization from scratch",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience hiring, structuring, and developing a Professional Services or consulting organization from scratch.",
+        "source_quote": "you've hired, structured, and developed a Professional Services or consulting organization from scratch",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience taking over an established Customer Success and/or Support organization and driving measurable improvements in retention, efficiency, or quality.",
+        "source_quote": "experience taking over an existing team and driving measurable improvements in retention, efficiency, or quality.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Track record of owning services revenue and scoping, pricing, and selling professional services engagements, including SOWs, change orders, and renewals.",
+        "source_quote": "Track record of owning services revenue, with experience scoping, pricing, and selling professional services engagements including SOWs, change orders, and renewals.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience using AI tools for team productivity and delivery quality, and experimenting with or building AI-enabled workflows in a services or customer-facing context.",
+        "source_quote": "you actively use AI tools to drive team productivity and delivery quality, and you've experimented with (or built) AI-enabled workflows in a services or customer-facing context.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience building processes, implementing tools, and using data to drive decisions.",
+        "source_quote": "you build processes, implement tools, and use data to drive decisions.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Familiarity with compliance and security frameworks and ability to translate them into customer-facing delivery strategies; SOC 2, ISO 27001, and HIPAA are examples, not individually required.",
+        "source_quote": "Familiarity with compliance and security frameworks (SOC 2, ISO 27001, HIPAA, etc.) and the ability to translate them into customer-facing delivery strategies.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Familiarity with key platforms in the compliance and security ecosystem; the named platforms are examples, not an all-platforms requirement.",
+        "source_quote": "Familiarity with key platforms in the compliance and security ecosystem (AWS, Okta, Azure/EntraID, GCP, Jira, etc.).",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote U.S.",
+        "Remote"
+      ]
+    },
+    "soft_requirements": [
+      "AI-forward mindset.",
+      "Knowing what great looks like at every level of a Professional Services or consulting organization.",
+      "Executive presence and ability to navigate complex enterprise customer relationships and serve as a credible partner to C-suite stakeholders."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "25101fdefaf566121d118c0237c1f2617662b3b2e87da68d463791e53b078135",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-10-01T00:00:07.141822+00:00",
+    "response_id": "chatcmpl-ETyVH41oPGevnxkOzhl7ue2tjGZDg",
+    "usage": {
+      "prompt_tokens": 2923,
+      "completion_tokens": 1147,
+      "total_tokens": 4070,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1677,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience hiring, structuring, and developing a Professional Services or consulting organization from scratch.",
+        "effective_requirement": "Experience leading a Professional Services or consulting organization.",
+        "reason": "PS leadership is observable; building from scratch is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience taking over an established Customer Success and/or Support organization and driving measurable improvements in retention, efficiency, or quality.",
+        "source_quote": "experience taking over an existing team and driving measurable improvements in retention, efficiency, or quality.",
+        "verification": "profile",
+        "reason": "Measurable improvement outcome is rarely stated; leadership covered by M1."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Track record of owning services revenue and scoping, pricing, and selling professional services engagements, including SOWs, change orders, and renewals.",
+        "source_quote": "Track record of owning services revenue, with experience scoping, pricing, and selling professional services engagements including SOWs, change orders, and renewals.",
+        "verification": "profile",
+        "reason": "Services revenue/SOW practices are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using AI tools for team productivity and delivery quality, and experimenting with or building AI-enabled workflows in a services or customer-facing context.",
+        "source_quote": "you actively use AI tools to drive team productivity and delivery quality, and you've experimented with (or built) AI-enabled workflows in a services or customer-facing context.",
+        "verification": "profile",
+        "reason": "AI tool usage practice is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience building processes, implementing tools, and using data to drive decisions.",
+        "source_quote": "you build processes, implement tools, and use data to drive decisions.",
+        "verification": "profile",
+        "reason": "Process/tooling/data practices are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with compliance and security frameworks and ability to translate them into customer-facing delivery strategies; SOC 2, ISO 27001, and HIPAA are examples, not individually required.",
+        "source_quote": "Familiarity with compliance and security frameworks (SOC 2, ISO 27001, HIPAA, etc.) and the ability to translate them into customer-facing delivery strategies.",
+        "verification": "profile",
+        "reason": "Compliance framework familiarity is rarely stated by CS/services leaders."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with key platforms in the compliance and security ecosystem; the named platforms are examples, not an all-platforms requirement.",
+        "source_quote": "Familiarity with key platforms in the compliance and security ecosystem (AWS, Okta, Azure/EntraID, GCP, Jira, etc.).",
+        "verification": "profile",
+        "reason": "Platform familiarity is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "10+ years in SaaS Professional Services, Customer Success, and/or Support, with 5+ years in a senior leadership role at a high-growth software and/or AI company.",
+      "effective_requirement": "10+ years in SaaS Professional Services, Customer Success, and/or Support, including 5+ years in senior leadership at a high-growth software and/or AI company.",
+      "kind": "mandatory"
+    }
+  ]
+}

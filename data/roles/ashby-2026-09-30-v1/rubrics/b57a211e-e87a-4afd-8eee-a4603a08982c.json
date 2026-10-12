@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "role_id": "b57a211e-e87a-4afd-8eee-a4603a08982c",
+  "snapshot_sha256": "e9e13fe3477d437d0e3cc40bdcf09abb2054264e06efa443f1076dae858b1313",
+  "input_sha256": "59a759ccba5c45c27cf2496aa67facd166e388cc9bd7aaa666a46dc49a4f31c7",
+  "rubric_sha256": "2756c0b166106c0ef55822f8e47e00ea0728b942a9d0262b6d5e4760d3254878",
+  "rubric": {
+    "role_summary": "Manager responsible for pricing and risk strategy for state-level homeowners, auto, and related insurance products, including P&L performance, rate and product changes, and regulatory filings.",
+    "search_query": "Find candidates for this role:\nManager responsible for pricing and risk strategy for state-level homeowners, auto, and related insurance products, including P&L performance, rate and product changes, and regulatory filings.\nMandatory professional qualifications:\n- 3+ years of insurance product experience AND 4+ years of relevant functional experience.\n- Bachelor’s degree in business management, mathematics, finance, actuarial science, accounting, economics, engineering, or another quantitative discipline.\n- Direct insurance product management experience.\n- Experience with rate-making, forecasting, or modeling.\nPreferred, not mandatory:\n- State management experience in hurricane-exposed states.\n- Comprehensive understanding of reinsurance structures and key concepts.\n- Advanced statistical and analytical expertise to optimize risk portfolios and maximize risk-adjusted returns.\n- Direct insurance product management experience with a strong understanding of state-level P&Ls, insurance regulations, and product requirements.\n- Experience with rate-making, forecasting, modeling, competitive analysis, and risk portfolio management.\n- Project management skills spanning strategy through execution.\nWork location and geographic eligibility:\nLocation: any of these: AL; AR; AZ; CA (exempt only); CO; CT; FL; GA; ID; IL; IN; IA; KS; KY; LA; MA; ME; MD; MI; MN; MO; MT; NC; NE; NJ; NM; NV; NY; OH; OK; OR; PA; SC; SD; TN; TX; UT; VT; VA; WA; WI (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years of insurance product experience AND 4+ years of relevant functional experience.",
+        "source_quote": "3+ years of insurance product experience and 4+ years of relevant functional experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Bachelor’s degree in business management, mathematics, finance, actuarial science, accounting, economics, engineering, or another quantitative discipline.",
+        "source_quote": "Bachelor’s degree in business management, mathematics, finance, actuarial science, accounting, economics, engineering, or another quantitative discipline.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Direct insurance product management experience.",
+        "source_quote": "Direct insurance product management experience with a strong understanding of state-level P&Ls, insurance regulations, and product requirements.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with rate-making, forecasting, or modeling.",
+        "source_quote": "Experience with rate-making, forecasting, modeling, competitive analysis, and risk portfolio management.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "State management experience in hurricane-exposed states.",
+        "source_quote": "State Management experience in hurricane-exposed states",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Comprehensive understanding of reinsurance structures and key concepts.",
+        "source_quote": "Comprehensive understanding of reinsurance structures and key concepts.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Advanced statistical and analytical expertise to optimize risk portfolios and maximize risk-adjusted returns.",
+        "source_quote": "Advanced statistical and analytical expertise to optimize risk portfolios and maximize risk-adjusted returns.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Direct insurance product management experience with a strong understanding of state-level P&Ls, insurance regulations, and product requirements.",
+        "source_quote": "Direct insurance product management experience with a strong understanding of state-level P&Ls, insurance regulations, and product requirements.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience with rate-making, forecasting, modeling, competitive analysis, and risk portfolio management.",
+        "source_quote": "Experience with rate-making, forecasting, modeling, competitive analysis, and risk portfolio management.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Project management skills spanning strategy through execution.",
+        "source_quote": "Strong project management skills with the ability to drive initiatives from strategy through execution.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: any of these: AL; AR; AZ; CA (exempt only); CO; CT; FL; GA; ID; IL; IN; IA; KS; KY; LA; MA; ME; MD; MI; MN; MO; MT; NC; NE; NJ; NM; NV; NY; OH; OK; OR; PA; SC; SD; TN; TX; UT; VT; VA; WA; WI (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "AL",
+        "AR",
+        "AZ",
+        "CA (exempt only)",
+        "CO",
+        "CT",
+        "FL",
+        "GA",
+        "ID",
+        "IL",
+        "IN",
+        "IA",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "ME",
+        "MD",
+        "MI",
+        "MN",
+        "MO",
+        "MT",
+        "NC",
+        "NE",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VT",
+        "VA",
+        "WA",
+        "WI"
+      ],
+      "remote_scope": "AL OR AR OR AZ OR CA (exempt only) OR CO OR CT OR FL OR GA OR ID OR IL OR IN OR IA OR KS OR KY OR LA OR MA OR ME OR MD OR MI OR MN OR MO OR MT OR NC OR NE OR NJ OR NM OR NV OR NY OR OH OR OK OR OR OR PA OR SC OR SD OR TN OR TX OR UT OR VT OR VA OR WA OR WI",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote (United States)",
+        "For all other positions, these roles can sit in any of the following 41 states: AL, AR, AZ, CA (exempt only), CO, CT, FL, GA, ID, IL, IN, IA, KS, KY, LA, MA, ME, MD, MI, MN, MO, MT, NC, NE, NJ, NM, NV, NY, OH, OK, OR, PA, SC, SD, TN, TX, UT, VT, VA, WA, and WI. Please only apply if you are able to live and work full-time in one of the states listed above."
+      ]
+    },
+    "soft_requirements": [
+      "Ability to operate effectively in fast-paced environments and quickly grasp new concepts and technologies.",
+      "Clear, persuasive communication and ability to influence cross-functional stakeholders."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "e9e13fe3477d437d0e3cc40bdcf09abb2054264e06efa443f1076dae858b1313",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:02.861365+00:00",
+    "response_id": "chatcmpl-ETyTINoAMS356RB6XEI5GdxjhDCST",
+    "usage": {
+      "prompt_tokens": 3735,
+      "completion_tokens": 1217,
+      "total_tokens": 4952,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 2489,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote within the 41 listed states."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Direct insurance product management experience with a strong understanding of state-level P&Ls, insurance regulations, and product requirements.",
+        "effective_requirement": "Direct insurance product management experience.",
+        "reason": "Insurance PM roles are visible; state-level P&L and regulatory depth are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience with rate-making, forecasting, modeling, competitive analysis, and risk portfolio management.",
+        "effective_requirement": "Experience with rate-making, forecasting, or modeling.",
+        "reason": "Requiring every listed activity is unrealistic; pricing/modeling work is commonly visible from titles."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Project management skills spanning strategy through execution.",
+        "source_quote": "Strong project management skills with the ability to drive initiatives from strategy through execution.",
+        "verification": "profile",
+        "reason": "Project management skill is largely unstated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3+ years of insurance product experience and 4+ years of relevant functional experience.",
+      "effective_requirement": "3+ years of insurance product experience AND 4+ years of relevant functional experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

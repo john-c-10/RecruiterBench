@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "role_id": "3fb3a425-b151-4ad6-be40-7049249f919a",
+  "snapshot_sha256": "020a643f15cfa489a90004e316be74e8c4c294e2222ee12b4f8c3f5d566a1dd0",
+  "input_sha256": "cb0c669baf8aab5031227849f466cc07ba108d7ce8b2f6a417d9f6d81b85f97f",
+  "rubric_sha256": "68d5e00c1fc7efb1ef1d8599ffeef5c7069e83536a06acce76a9e1391f8aa675",
+  "rubric": {
+    "role_summary": "AI scientist researching and training foundation models for physics simulation, including simulation datasets, model architectures, and evaluation against engineering validation standards.",
+    "search_query": "Find candidates for this role:\nAI scientist researching and training foundation models for physics simulation, including simulation datasets, model architectures, and evaluation against engineering validation standards.\nMandatory professional qualifications:\n- PhD or Master’s in CS/AI, an engineering science, or a related field.\n- Hands-on machine learning expertise.\n- Has developed ML methods for simulation or surrogate modelling.\n- Python coding skills.\nPreferred, not mandatory:\n- Industrial or academic experience with simulation solvers; listed solvers are examples, not individually required.\n- Experience automating large-scale simulation campaigns on HPC clusters.\n- Contributions to a large open-source or industry codebase.\n- Publications in engineering or ML venues.\n- Hands-on machine learning expertise encompassing model architectures, training dynamics, and evaluation methodology.\n- Python coding skills and comfort working in Linux/HPC environments.\n- Demonstrated success through industrial projects, academic work, or personal projects.\nWork location and geographic eligibility:\nLocation: Greater Paris, France area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "PhD or Master’s in CS/AI, an engineering science, or a related field.",
+        "source_quote": "PhD or Master's in CS/AI or an engineering science: Mechanical Engineering, Electrical Engineering, Computational Fluid Dynamics, Structural Mechanics, EDA, Semiconductor Engineering, or a related field",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on machine learning expertise.",
+        "source_quote": "Strong, hands-on machine learning expertise with a deep understanding of model architectures, training dynamics, and evaluation methodology is core to this role",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Has developed ML methods for simulation or surrogate modelling.",
+        "source_quote": "You have developed ML methods for simulation or surrogate modelling",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Python coding skills.",
+        "source_quote": "You write clean, readable Python code and are comfortable in Linux/HPC environments",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Industrial or academic experience with simulation solvers; listed solvers are examples, not individually required.",
+        "source_quote": "Have industrial or academic experience with simulation solvers (e.g. OpenFOAM, LS-DYNA, ANSYS, COMSOL, Abaqus, Fluent, STAR-CCM+, PowerFlow, NekRS, Tau/CODA, JAX-Fluids, or equivalent; Cadence/Synopsys/Siemens EDA or equivalent)",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience automating large-scale simulation campaigns on HPC clusters.",
+        "source_quote": "Have experience automating large-scale simulation campaigns on HPC clusters",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Contributions to a large open-source or industry codebase.",
+        "source_quote": "Have contributed to a large open-source or industry codebase",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Publications in engineering or ML venues.",
+        "source_quote": "Have publications in engineering or ML venues (AIAA, ASME, JFM, NeurIPS, ICLR, etc.)",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Hands-on machine learning expertise encompassing model architectures, training dynamics, and evaluation methodology.",
+        "source_quote": "Strong, hands-on machine learning expertise with a deep understanding of model architectures, training dynamics, and evaluation methodology is core to this role",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Python coding skills and comfort working in Linux/HPC environments.",
+        "source_quote": "You write clean, readable Python code and are comfortable in Linux/HPC environments",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Demonstrated success through industrial projects, academic work, or personal projects.",
+        "source_quote": "Demonstrated success through industrial projects, academic work, or personal projects",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Paris, France area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "unspecified",
+      "allowed_locations": [
+        "Greater Paris, France area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Paris",
+        "Amsterdam",
+        "Linz",
+        "Munich",
+        "London",
+        "Berlin"
+      ]
+    },
+    "soft_requirements": [
+      "Writes clean, readable code.",
+      "Communicates technical simulation and ML concepts to engineering and non-technical audiences.",
+      "Works independently without detailed roadmaps.",
+      "Collaborates with a low-ego approach and is eager to learn at the intersection of simulation and ML.",
+      "Assess the strength of demonstrated project success."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "020a643f15cfa489a90004e316be74e8c4c294e2222ee12b4f8c3f5d566a1dd0",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:16.318700+00:00",
+    "response_id": "chatcmpl-ETyQdmWWagVCAetAADEKf1Msx5ui9",
+    "usage": {
+      "prompt_tokens": 3669,
+      "completion_tokens": 1132,
+      "total_tokens": 4801,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 2423,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 86,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 2,
+    "review_status": "machine_extracted_source_quotes_validated_with_documented_correction"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluent English.",
+        "source_quote": "Fluent English with excellent communication skills, able to explain technical simulation and ML concepts to both engineering and non-technical audiences",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on machine learning expertise encompassing model architectures, training dynamics, and evaluation methodology.",
+        "effective_requirement": "Hands-on machine learning expertise.",
+        "reason": "ML expertise is implied by ML roles; the specific sub-areas are rarely enumerated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Python coding skills and comfort working in Linux/HPC environments.",
+        "effective_requirement": "Python coding skills.",
+        "reason": "Python is commonly listed; Linux/HPC comfort is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Demonstrated success through industrial projects, academic work, or personal projects.",
+        "source_quote": "Demonstrated success through industrial projects, academic work, or personal projects",
+        "verification": "profile",
+        "reason": "Generic demonstrated success is not an observable criterion."
+      }
+    ]
+  },
+  "experience_context": []
+}

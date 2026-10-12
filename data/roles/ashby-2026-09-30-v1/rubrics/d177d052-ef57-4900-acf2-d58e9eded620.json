@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "role_id": "d177d052-ef57-4900-acf2-d58e9eded620",
+  "snapshot_sha256": "928414fbbc0e66e0bcaf9bc28e9e64ce0e60efbd85c0d946f8afb4d0ad2c4cb8",
+  "input_sha256": "01519fbbbfb6bb9811c3fd565c616ac34960681176fed478b21b50a5a1b23c21",
+  "rubric_sha256": "085b98d8280d20c1997128848734588801467a8877df42130b565e0511c17e0d",
+  "rubric": {
+    "role_summary": "Product designer with 5+ years of experience, independently taking product design projects from concept through UX and interface execution. The role involves collaborating with engineers and other teams on a collaborative workspace product.",
+    "search_query": "Find candidates for this role:\nProduct designer with 5+ years of experience, independently taking product design projects from concept through UX and interface execution. The role involves collaborating with engineers and other teams on a collaborative workspace product.\nMandatory professional qualifications:\n- 5+ years of working experience.\n- Experience creating human interfaces.\nPreferred, not mandatory:\n- Experience designing and building tools with small teams.\n- Ability to code as a designer.\n- 5+ years of working experience and well-rounded skills and experience to run projects independently end to end.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of working experience.",
+        "source_quote": "You have well-rounded skills and experience to run projects independently end to end. 5+ years of working experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience creating human interfaces.",
+        "source_quote": "You create clear, intuitive, and visually appealing human interfaces.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience designing and building tools with small teams.",
+        "source_quote": "You've designed and built great tools with small teams in the past.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Ability to code as a designer.",
+        "source_quote": "You are a designer who can code!",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "5+ years of working experience and well-rounded skills and experience to run projects independently end to end.",
+        "source_quote": "You have well-rounded skills and experience to run projects independently end to end. 5+ years of working experience.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days.",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Seeks to understand customer needs and advocates for strong user experiences.",
+      "Comfortable untangling vague conceptual problems; has intuition for accessible mental models and flows.",
+      "Creates clear, intuitive, visually appealing interfaces and balances craft, speed, and business needs.",
+      "Listens and collaborates well with stakeholders and cross-functional partners.",
+      "Uses words and visuals to tell stories and drive alignment.",
+      "Intellectually curious and excited to use AI as a collaborator.",
+      "Interest in resolving fragmented tools and information silos; familiarity with influential computing thinkers and complementary perspectives are described as nice-to-haves."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "928414fbbc0e66e0bcaf9bc28e9e64ce0e60efbd85c0d946f8afb4d0ad2c4cb8",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:27.353001+00:00",
+    "response_id": "chatcmpl-ETyQqkoZVzIaAag5KjE3obUTYJj9s",
+    "usage": {
+      "prompt_tokens": 2867,
+      "completion_tokens": 608,
+      "total_tokens": 3475,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1621,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "5+ years of working experience and well-rounded skills and experience to run projects independently end to end.",
+        "effective_requirement": "5+ years of working experience.",
+        "reason": "Years are observable; well-rounded skills to run projects independently are not."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "You have well-rounded skills and experience to run projects independently end to end. 5+ years of working experience.",
+      "effective_requirement": "5+ years of working experience.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P3",
+      "source_quote": "You have well-rounded skills and experience to run projects independently end to end. 5+ years of working experience.",
+      "effective_requirement": "5+ years of working experience and well-rounded skills and experience to run projects independently end to end.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

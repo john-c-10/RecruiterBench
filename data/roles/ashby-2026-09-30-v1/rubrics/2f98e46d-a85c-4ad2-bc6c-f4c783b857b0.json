@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "role_id": "2f98e46d-a85c-4ad2-bc6c-f4c783b857b0",
+  "snapshot_sha256": "1c24891bbcf48d7e490fc2be030e9a3979c969589646763b1246d0ad630a9a77",
+  "input_sha256": "c196b110a3b91114c935300b2d5e73f64927fae11424bd262e429cad647a7cf1",
+  "rubric_sha256": "c8fd64f328d9a41bcf28f5dff9b7f41118b38b94df397a116fb9f5104d3e5b45",
+  "rubric": {
+    "role_summary": "Senior consumer product designer shaping end-to-end experiences for an AI-powered language-learning app, including speaking practice, onboarding, retention, and subscriptions.",
+    "search_query": "Find candidates for this role:\nSenior consumer product designer shaping end-to-end experiences for an AI-powered language-learning app, including speaking practice, onboarding, retention, and subscriptions.\nMandatory professional qualifications:\n- 6+ years of product design experience designing consumer products.\nPreferred, not mandatory:\n- Experience in language learning, education, or another domain with substantial cross-cultural product work.\n- Experience using prototypes to communicate ideas and test assumptions.\n- Portfolio demonstrating user-centric design and innovative interaction patterns.\n- Contributions to design systems that scale beyond a single team.\n- Ability to tinker directly in code.\n- Experience engaging with users and synthesizing user insights to inform product strategy and direction.\n- Experience using AI creatively in the design process.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "6+ years of product design experience designing consumer products.",
+        "source_quote": "6+ years of product design experience. You have experience designing high-quality consumer products.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in language learning, education, or another domain with substantial cross-cultural product work.",
+        "source_quote": "Experience in language learning, education, or another domain with deep cross-cultural product surface area",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience using prototypes to communicate ideas and test assumptions.",
+        "source_quote": "A bias toward prototypes to communicate ideas, test assumptions, and make your thinking tangible",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Portfolio demonstrating user-centric design and innovative interaction patterns.",
+        "source_quote": "A strong portfolio that demonstrates user-centric thinking, high craft, and innovative interaction patterns",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Contributions to design systems that scale beyond a single team.",
+        "source_quote": "Contributions to design systems that scale beyond a single team",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Ability to tinker directly in code.",
+        "source_quote": "ability to tinker directly in code",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience engaging with users and synthesizing user insights to inform product strategy and direction.",
+        "source_quote": "You actively seek out the humans using the product, not just data about them and are able to synthesize valuable insights about them that inform strategy and direction.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience using AI creatively in the design process.",
+        "source_quote": "You already use AI creatively in your process to unlock speed and quality",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Product thinking and structured judgment; ability to frame problems and communicate a clear narrative.",
+      "Taste, craft, and judgment about when to move quickly versus invest in polish.",
+      "Communication and stakeholder collaboration, including building trust and constructive pushback.",
+      "Motivation to stay close to users, test work early, and continue learning novel AI applications.",
+      "A point of view about agentic workflows."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "1c24891bbcf48d7e490fc2be030e9a3979c969589646763b1246d0ad630a9a77",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:13.255073+00:00",
+    "response_id": "chatcmpl-ETyUTTRVDFJNbJKNhugCTddg3PiG5",
+    "usage": {
+      "prompt_tokens": 2944,
+      "completion_tokens": 702,
+      "total_tokens": 3646,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1698,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 62,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience engaging with users and synthesizing user insights to inform product strategy and direction.",
+        "source_quote": "You actively seek out the humans using the product, not just data about them and are able to synthesize valuable insights about them that inform strategy and direction.",
+        "verification": "profile",
+        "reason": "User research practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using AI creatively in the design process.",
+        "source_quote": "You already use AI creatively in your process to unlock speed and quality",
+        "verification": "profile",
+        "reason": "Creative AI use is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "6+ years of product design experience. You have experience designing high-quality consumer products.",
+      "effective_requirement": "6+ years of product design experience designing consumer products.",
+      "kind": "mandatory"
+    }
+  ]
+}

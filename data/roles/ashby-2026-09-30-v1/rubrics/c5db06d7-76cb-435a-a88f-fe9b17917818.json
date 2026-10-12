@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "role_id": "c5db06d7-76cb-435a-a88f-fe9b17917818",
+  "snapshot_sha256": "b117fcb0c3b900887527211543a049edb4c8e12ec1a2cafca35478c4074d0fe8",
+  "input_sha256": "6796582169fc9443f44935b51a595f4e6e166ae3bc432721a291e13a6d480b19",
+  "rubric_sha256": "3047ab4e52bb419ecbc7c1b7a81507ca7b1d64cd7177d8d5db05e2a7e0be0e7b",
+  "rubric": {
+    "role_summary": "Senior engineering role developing, analyzing, and testing real-time state estimation algorithms for electric vehicles, including implementation on target hardware and validation through simulation and testing.",
+    "search_query": "Find candidates for this role:\nSenior engineering role developing, analyzing, and testing real-time state estimation algorithms for electric vehicles, including implementation on target hardware and validation through simulation and testing.\nMandatory professional qualifications:\n- Master’s or PhD in physics, electrical engineering, mechanical engineering, or a related field.\n- Understanding of state estimation techniques, such as Kalman filters or observers.\n- Experience with classical dynamics, modeling, and simulation.\n- Understanding of ground-vehicle dynamics.\n- Programming proficiency in C/C++ or Python.\nPreferred, not mandatory:\n- Hands-on engineering experience through internships, research, or personal projects.\n- Familiarity with software development processes and relevant tools.\n- Experience with real-time embedded systems, sensor fusion, or automotive applications.\n- PhD in physics, electrical engineering, mechanical engineering, or a related field is listed as a preferred degree; a master’s degree is separately required.\n- Understanding of ground-vehicle dynamics concepts, tire dynamics, and understeer/oversteer.\n- Proficiency in C/C++ and Python.\nWork location and geographic eligibility:\nLocation: Greater Irvine, California area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Master’s or PhD in physics, electrical engineering, mechanical engineering, or a related field.",
+        "source_quote": "Masters or PhD in physics, electrical engineering, mechanical engineering, or a related field.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Understanding of state estimation techniques, such as Kalman filters or observers.",
+        "source_quote": "Understanding of state estimation techniques (e.g., Kalman filters, observers).",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with classical dynamics, modeling, and simulation.",
+        "source_quote": "Experience with classical dynamics, modeling, and simulation.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Understanding of ground-vehicle dynamics.",
+        "source_quote": "Understanding of ground-vehicle dynamics concepts, tire dynamics, understeer/oversteer.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Programming proficiency in C/C++ or Python.",
+        "source_quote": "Proficiency in C/C++ and Python.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Hands-on engineering experience through internships, research, or personal projects.",
+        "source_quote": "Hands-on engineering experience through internships, research, or personal projects.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with software development processes and relevant tools.",
+        "source_quote": "Familiarity with software development processes and relevant tools.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with real-time embedded systems, sensor fusion, or automotive applications.",
+        "source_quote": "Experience with real-time embedded systems, sensor fusion, or automotive applications.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "PhD in physics, electrical engineering, mechanical engineering, or a related field is listed as a preferred degree; a master’s degree is separately required.",
+        "source_quote": "Masters or PhD in physics, electrical engineering, mechanical engineering, or a related field.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Understanding of ground-vehicle dynamics concepts, tire dynamics, and understeer/oversteer.",
+        "source_quote": "Understanding of ground-vehicle dynamics concepts, tire dynamics, understeer/oversteer.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Proficiency in C/C++ and Python.",
+        "source_quote": "Proficiency in C/C++ and Python.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Irvine, California area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Irvine, California area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Irvine, California",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Adapts quickly in a fast-paced environment and enjoys solving challenging engineering problems."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "b117fcb0c3b900887527211543a049edb4c8e12ec1a2cafca35478c4074d0fe8",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:22.575676+00:00",
+    "response_id": "chatcmpl-ETyRiLwrBLrA9jd4F4lgPR6lhZiFb",
+    "usage": {
+      "prompt_tokens": 2936,
+      "completion_tokens": 939,
+      "total_tokens": 3875,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1690,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Understanding of ground-vehicle dynamics concepts, tire dynamics, and understeer/oversteer.",
+        "effective_requirement": "Understanding of ground-vehicle dynamics.",
+        "reason": "Vehicle dynamics is implied by automotive controls roles; tire/understeer specifics are not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Proficiency in C/C++ and Python.",
+        "effective_requirement": "Programming proficiency in C/C++ or Python.",
+        "reason": "Programming is observable; requiring both is often unstated for controls engineers."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

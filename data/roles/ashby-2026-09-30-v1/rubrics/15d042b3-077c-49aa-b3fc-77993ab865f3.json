@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "role_id": "15d042b3-077c-49aa-b3fc-77993ab865f3",
+  "snapshot_sha256": "68e5faaa5281ae3f8073694df9f5986fc73166e7de3a0bcb88b3fc1b6a824e37",
+  "input_sha256": "74686bd47245813c0429835972e49f78bba93bd176d31d6798f230b8a7ce4b91",
+  "rubric_sha256": "fe3ede74254962a483d0cc2a9d38fd888344ccf40e6bfb55a83d42e51f22718b",
+  "rubric": {
+    "role_summary": "Onsite quantitative developer in Amsterdam building Python-based infrastructure to move research models into production crypto trading systems, including deployment, monitoring, and production reliability.",
+    "search_query": "Find candidates for this role:\nOnsite quantitative developer in Amsterdam building Python-based infrastructure to move research models into production crypto trading systems, including deployment, monitoring, and production reliability.\nMandatory professional qualifications:\n- 2+ years of software engineering experience with a track record of shipping production-grade systems.\n- Academic foundation in a STEM discipline such as computer science, mathematics, physics, engineering, or similar; no specific degree is stated.\n- Strong Python programming skills.\nPreferred, not mandatory:\n- Rust and/or C++ programming skills.\n- Experience building or maintaining trading, backtesting, or data infrastructure.\n- Familiarity with market microstructure or interest in learning how trading systems work end-to-end.\n- Software engineering fundamentals covering clean, testable, maintainable code, version control, testing, and CI/CD.\n- Ability to translate research code into production systems while collaborating with researchers and traders.\nWork location and geographic eligibility:\nNo geographic filter: the role is onsite in Amsterdam, Netherlands, and relocation is provided for hires from any location.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of software engineering experience with a track record of shipping production-grade systems.",
+        "source_quote": "2+ years of software engineering experience, with a track record of shipping production-grade systems",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Academic foundation in a STEM discipline such as computer science, mathematics, physics, engineering, or similar; no specific degree is stated.",
+        "source_quote": "A strong academic foundation in a STEM discipline (computer science, mathematics, physics, engineering, or similar)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Strong Python programming skills.",
+        "source_quote": "Strong programming skills in Python and ideally Rust and/or C++.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Rust and/or C++ programming skills.",
+        "source_quote": "Strong programming skills in Python and ideally Rust and/or C++.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience building or maintaining trading, backtesting, or data infrastructure.",
+        "source_quote": "Experience building or maintaining trading, backtesting, or data infrastructure",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Familiarity with market microstructure or interest in learning how trading systems work end-to-end.",
+        "source_quote": "Familiarity with market microstructure, or an interest in learning how trading systems work end-to-end",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Software engineering fundamentals covering clean, testable, maintainable code, version control, testing, and CI/CD.",
+        "source_quote": "Solid software engineering fundamentals: clean, testable, maintainable code, version control, testing, and CI/CD",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Ability to translate research code into production systems while collaborating with researchers and traders.",
+        "source_quote": "The ability to collaborate with researchers and traders and translate research code into production systems",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": false,
+      "requirement_text": "No geographic filter: the role is onsite in Amsterdam, Netherlands, and relocation is provided for hires from any location.",
+      "workplace_type": "onsite",
+      "allowed_locations": [],
+      "remote_scope": null,
+      "relocation": "offered",
+      "current_residence_required": false,
+      "source_quotes": [
+        "Amsterdam",
+        "OnSite",
+        "This is a hands-on  engineering seat on our trading floor.",
+        "For internationals: an all-in relocation package and Dutch classes"
+      ]
+    },
+    "soft_requirements": [
+      "Clear written and verbal communication in English.",
+      "Effective collaboration with researchers and traders.",
+      "Interest in learning how trading systems work end-to-end."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "68e5faaa5281ae3f8073694df9f5986fc73166e7de3a0bcb88b3fc1b6a824e37",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:46.665712+00:00",
+    "response_id": "chatcmpl-ETyT3EbsMZIvo3KEuv0FpAGGcozkB",
+    "usage": {
+      "prompt_tokens": 2201,
+      "completion_tokens": 756,
+      "total_tokens": 2957,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 955,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "global",
+      "reason": "Relocation is offered to international hires, so the role realistically hires from any location."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Written and spoken English.",
+        "source_quote": "Clear written and verbal English",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Software engineering fundamentals covering clean, testable, maintainable code, version control, testing, and CI/CD.",
+        "source_quote": "Solid software engineering fundamentals: clean, testable, maintainable code, version control, testing, and CI/CD",
+        "verification": "profile",
+        "reason": "Specific engineering practices (testing, CI/CD, clean code) are rarely stated and redundant with M1."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to translate research code into production systems while collaborating with researchers and traders.",
+        "source_quote": "The ability to collaborate with researchers and traders and translate research code into production systems",
+        "verification": "profile",
+        "reason": "Collaboration with researchers and translating research code is a practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2+ years of software engineering experience, with a track record of shipping production-grade systems",
+      "effective_requirement": "2+ years of software engineering experience with a track record of shipping production-grade systems.",
+      "kind": "mandatory"
+    }
+  ]
+}

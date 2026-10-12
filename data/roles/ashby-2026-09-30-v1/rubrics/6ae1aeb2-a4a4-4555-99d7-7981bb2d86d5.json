@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "role_id": "6ae1aeb2-a4a4-4555-99d7-7981bb2d86d5",
+  "snapshot_sha256": "ea2c876063b93500ebdb64a7f5b0d6c84d1aaa42d5993ac26f347acd77619aed",
+  "input_sha256": "341ccf492c9373d2ff4b83ecc86af8f5bd8ffa54658c729359a22cc1ab7df8d9",
+  "rubric_sha256": "11628b6f13f04cc340dfdd5b426c443af3d9378efeba0c4832e9f6df2a3e7d7e",
+  "rubric": {
+    "role_summary": "Senior electrical engineer owning the electrical system of a surgical robot, from PCB design and board bring-up through production handoff, including motor control, sensing, and system integration.",
+    "search_query": "Find candidates for this role:\nSenior electrical engineer owning the electrical system of a surgical robot, from PCB design and board bring-up through production handoff, including motor control, sensing, and system integration.\nMandatory professional qualifications:\n- ~5+ years of professional experience designing and bringing up PCBs\n- Fundamentals in schematic capture and circuit analysis.\n- Hands-on board bring-up and debugging skills\n- Experience with motor drive circuits\n- BS or MS in Electrical Engineering or equivalent\nPreferred, not mandatory:\n- BLDC motor drive experience\n- Medical device development experience\n- PCB layout skills or fluency reviewing and guiding layout\n- Soldering and rework ability for prototype iterations\n- Experience with flex or rigid-flex PCB design\n- Familiarity with EMC pre-compliance testing\n- Startup or small-team experience owning a subsystem end-to-end\n- Fundamentals in schematic capture, circuit analysis, EMI/EMC, and power design\n- Experience working across domains with mechanical, firmware, and software teams\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "~5+ years of professional experience designing and bringing up PCBs",
+        "source_quote": "~5+ years of experience designing and bringing up PCBs in a professional setting",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Fundamentals in schematic capture and circuit analysis.",
+        "source_quote": "Strong fundamentals in schematic capture, circuit analysis, EMI/EMC, and power design",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Hands-on board bring-up and debugging skills",
+        "source_quote": "Hands-on board bring-up and debugging skills (oscilloscope, logic analyzer, bench supply are second nature)",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with motor drive circuits",
+        "source_quote": "Experience with motor drive circuits (BLDC preferred)",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "BS or MS in Electrical Engineering or equivalent",
+        "source_quote": "BS or MS in Electrical Engineering or equivalent",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "BLDC motor drive experience",
+        "source_quote": "BLDC preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Medical device development experience",
+        "source_quote": "Experience in medical device development (IEC 60601, ISO 13485 environment)",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "PCB layout skills or fluency reviewing and guiding layout",
+        "source_quote": "PCB layout skills (or enough fluency to review and guide layout)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Soldering and rework ability for prototype iterations",
+        "source_quote": "Soldering and rework ability for prototype iterations",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience with flex or rigid-flex PCB design",
+        "source_quote": "Experience with flex or rigid-flex PCB design",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Familiarity with EMC pre-compliance testing",
+        "source_quote": "Familiarity with EMC pre-compliance testing",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Startup or small-team experience owning a subsystem end-to-end",
+        "source_quote": "Previous startup or small-team experience where you owned a subsystem end-to-end",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Fundamentals in schematic capture, circuit analysis, EMI/EMC, and power design",
+        "source_quote": "Strong fundamentals in schematic capture, circuit analysis, EMI/EMC, and power design",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Experience working across domains with mechanical, firmware, and software teams",
+        "source_quote": "Comfort working across domains with ME, FW, and SW teams in a fast-moving environment",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "unspecified",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco"
+      ]
+    },
+    "soft_requirements": [
+      "Comfort working in a fast-moving environment",
+      "Clear, proactive communication; closing loops and flagging risks early"
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "ea2c876063b93500ebdb64a7f5b0d6c84d1aaa42d5993ac26f347acd77619aed",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:16.020590+00:00",
+    "response_id": "chatcmpl-ETySZa4IG8faE2XicRFzdUubiWDbY",
+    "usage": {
+      "prompt_tokens": 1995,
+      "completion_tokens": 1041,
+      "total_tokens": 3036,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 749,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 43,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Fundamentals in schematic capture, circuit analysis, EMI/EMC, and power design",
+        "effective_requirement": "Fundamentals in schematic capture and circuit analysis.",
+        "reason": "Schematic/circuit fundamentals are implied by EE design roles; EMI/EMC and power design together are overly conjunctive."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience working across domains with mechanical, firmware, and software teams",
+        "source_quote": "Comfort working across domains with ME, FW, and SW teams in a fast-moving environment",
+        "verification": "profile",
+        "reason": "Cross-domain collaboration is a working practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "~5+ years of experience designing and bringing up PCBs in a professional setting",
+      "effective_requirement": "~5+ years of professional experience designing and bringing up PCBs",
+      "kind": "mandatory"
+    }
+  ]
+}

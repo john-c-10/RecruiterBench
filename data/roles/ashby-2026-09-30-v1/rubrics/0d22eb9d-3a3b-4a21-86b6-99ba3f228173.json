@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "role_id": "0d22eb9d-3a3b-4a21-86b6-99ba3f228173",
+  "snapshot_sha256": "56a191df3075ca5cce870994bdda61ed53dfa8e1987b09c66795016b5fd4e630",
+  "input_sha256": "9b43a0ab3aeeabe1f112b4850549a362e977496fe0c8b720e8c2439d3c51ecfd",
+  "rubric_sha256": "f1de725dd8c18c09e7883d55d17fc34dc9d38b7ecfaa3854713e903ec03a8a3f",
+  "rubric": {
+    "role_summary": "Product designer for AI applications and client projects, working across user research, product ideation, UX, and UI design. The role is the team's first full-time designer and includes independent design work on new products. The role starts as a three-month contract intended to convert to permanent full-time employment.",
+    "search_query": "Find candidates for this role:\nProduct designer for AI applications and client projects, working across user research, product ideation, UX, and UI design. The role is the team's first full-time designer and includes independent design work on new products. The role starts as a three-month contract intended to convert to permanent full-time employment.\nMandatory professional qualifications:\n- 3+ years of product design experience in a professional environment.\n- Experience designing AI applications.\nPreferred, not mandatory:\n- Previous consulting or contracting experience juggling multiple projects.\n- Startup experience.\n- Experience designing products and features independently.\n- Experience with Next.js apps in product design.\n- Ability to collaborate directly with engineers to get designs implemented and understand what is possible.\n- Experience using Cursor, Codex, or Claude Code to create mock-ups and interactive designs.\nWork location and geographic eligibility:\nLocation: Continental United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years of product design experience in a professional environment.",
+        "source_quote": "3+ years of product design experience in a professional environment",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience designing AI applications.",
+        "source_quote": "Experience designing AI applications",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Previous consulting or contracting experience juggling multiple projects.",
+        "source_quote": "Previous consulting / contracting experience juggling multiple projects",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Startup experience.",
+        "source_quote": "Startup experience",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience designing products and features independently.",
+        "source_quote": "Experience designing products and features independently",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience with Next.js apps in product design.",
+        "source_quote": "An AI-focused product designer with experience in Next.js apps and an interest in solving real business problems for our clients.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Ability to collaborate directly with engineers to get designs implemented and understand what is possible.",
+        "source_quote": "You can collaborate directly with engineers to get your designs implemented and understand what's possible",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience using Cursor, Codex, or Claude Code to create mock-ups and interactive designs.",
+        "source_quote": "Experience with AI coding tools. You use Cursor, Codex, or Claude Code to create mock-ups and interactive designs.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Continental United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "Continental United States"
+      ],
+      "remote_scope": "Continental United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "United States",
+        "Remote",
+        "Must be in a US timezone: PT/MT/CT/ET",
+        "The Lattice Partners team is primarily based in Los Angeles but operates remotely. We work PST hours."
+      ]
+    },
+    "soft_requirements": [
+      "Ability and curiosity to think through complex design problems and trade-offs.",
+      "Interest in solving real business problems for clients.",
+      "Curiosity about new industries and businesses and how technology can help them.",
+      "Pride in previous work.",
+      "Passion for becoming an excellent AI-first designer."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "56a191df3075ca5cce870994bdda61ed53dfa8e1987b09c66795016b5fd4e630",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:27.994796+00:00",
+    "response_id": "chatcmpl-ETyUflGgrxtT4mfRMU7npD4JkF3h9",
+    "usage": {
+      "prompt_tokens": 2229,
+      "completion_tokens": 1123,
+      "total_tokens": 3352,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 983,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 93,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote, in a US time zone from Pacific to Eastern."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Previous work available to share.",
+        "source_quote": "Previous work that you’re proud of and can share with us",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Availability to work PST hours.",
+        "source_quote": "We work PST hours.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience designing products and features independently.",
+        "source_quote": "Experience designing products and features independently",
+        "verification": "profile",
+        "reason": "Independence is a work-style trait rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience with Next.js apps in product design.",
+        "source_quote": "An AI-focused product designer with experience in Next.js apps and an interest in solving real business problems for our clients.",
+        "verification": "profile",
+        "reason": "Next.js experience is rarely listed for designers."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to collaborate directly with engineers to get designs implemented and understand what is possible.",
+        "source_quote": "You can collaborate directly with engineers to get your designs implemented and understand what's possible",
+        "verification": "profile",
+        "reason": "Collaboration ability is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using Cursor, Codex, or Claude Code to create mock-ups and interactive designs.",
+        "source_quote": "Experience with AI coding tools. You use Cursor, Codex, or Claude Code to create mock-ups and interactive designs.",
+        "verification": "profile",
+        "reason": "Specific AI coding tool use is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3+ years of product design experience in a professional environment",
+      "effective_requirement": "3+ years of product design experience in a professional environment.",
+      "kind": "mandatory"
+    }
+  ]
+}

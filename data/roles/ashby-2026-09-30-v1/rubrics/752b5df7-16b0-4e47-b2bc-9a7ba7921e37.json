@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "role_id": "752b5df7-16b0-4e47-b2bc-9a7ba7921e37",
+  "snapshot_sha256": "80be434215b3a5317d2fa76db085f173da495f45b6c9c3ef1bb51c75d50d9f5a",
+  "input_sha256": "12397eb553a729df0d78649251a0923accf75924666142681970e963d56f0432",
+  "rubric_sha256": "3006c8f27e16cb6414e48818c7a1074d29d350780e1e550af935d200347bb4b8",
+  "rubric": {
+    "role_summary": "Senior customer support role serving rental property owners and tenants throughout the lease lifecycle, handling high-volume, multichannel inquiries about payments, ledgers, lease changes, and platform issues.",
+    "search_query": "Find candidates for this role:\nSenior customer support role serving rental property owners and tenants throughout the lease lifecycle, handling high-volume, multichannel inquiries about payments, ledgers, lease changes, and platform issues.\nMandatory professional qualifications:\n- 2+ years of experience in customer service, customer support, onboarding, or real estate.\nPreferred, not mandatory:\n- 2+ years of experience in property management.\n- Experience with Hubspot and Appfolio.\n- Ability to handle high-volume customer interactions across phone (60%), email, SMS, and ticketing systems (40%).\n- Experience using AI to draft responses, identify patterns in customer data, and build efficient workflows.\n- Experience with CRMs and Google Suite.\nWork location and geographic eligibility:\nLocation: Greater Denver, Colorado area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of experience in customer service, customer support, onboarding, or real estate.",
+        "source_quote": "2+ years experience in customer service, customer support, onboarding, or real estate",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "2+ years of experience in property management.",
+        "source_quote": "2+ years of experience in Property Management",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with Hubspot and Appfolio.",
+        "source_quote": "Hubspot and Appfolio experience strongly preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Ability to handle high-volume customer interactions across phone (60%), email, SMS, and ticketing systems (40%).",
+        "source_quote": "Multi-channel communication skills: Strong phone presence and ability to handle high-volume customer interactions across phone (60%), email, SMS, and ticketing systems (40%)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience using AI to draft responses, identify patterns in customer data, and build efficient workflows.",
+        "source_quote": "AI proficiency: You leverage AI to draft responses, identify patterns in customer data, and build efficient workflows",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience with CRMs and Google Suite.",
+        "source_quote": "Experience with CRMs and Google Suite required",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Denver, Colorado area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Denver, Colorado area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "This is a hybrid role based in beautiful Denver, Colorado.",
+        "Support team members work from the office 3 days a week and enjoy flexibility to work from wherever they choose twice a week."
+      ]
+    },
+    "soft_requirements": [
+      "Takes ownership of problems through resolution.",
+      "Strong phone presence and clear communication.",
+      "Learns new tools and systems quickly.",
+      "Spots trends and intervenes before issues escalate.",
+      "Builds rapport and understands customer blockers."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "80be434215b3a5317d2fa76db085f173da495f45b6c9c3ef1bb51c75d50d9f5a",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:15.220684+00:00",
+    "response_id": "chatcmpl-ETyTX1CQUaG1KQW82r1ClijhcxA2y",
+    "usage": {
+      "prompt_tokens": 2605,
+      "completion_tokens": 669,
+      "total_tokens": 3274,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1359,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to handle high-volume customer interactions across phone (60%), email, SMS, and ticketing systems (40%).",
+        "source_quote": "Multi-channel communication skills: Strong phone presence and ability to handle high-volume customer interactions across phone (60%), email, SMS, and ticketing systems (40%)",
+        "verification": "profile",
+        "reason": "Channel-mix volume handling is rarely stated and redundant with M1."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using AI to draft responses, identify patterns in customer data, and build efficient workflows.",
+        "source_quote": "AI proficiency: You leverage AI to draft responses, identify patterns in customer data, and build efficient workflows",
+        "verification": "profile",
+        "reason": "AI use in support workflows is largely unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience with CRMs and Google Suite.",
+        "source_quote": "Experience with CRMs and Google Suite required",
+        "verification": "profile",
+        "reason": "Generic CRM/Google Suite proficiency is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2+ years experience in customer service, customer support, onboarding, or real estate",
+      "effective_requirement": "2+ years of experience in customer service, customer support, onboarding, or real estate.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P1",
+      "source_quote": "2+ years of experience in Property Management",
+      "effective_requirement": "2+ years of experience in property management.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

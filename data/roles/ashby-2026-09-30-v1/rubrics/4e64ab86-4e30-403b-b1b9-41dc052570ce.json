@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "role_id": "4e64ab86-4e30-403b-b1b9-41dc052570ce",
+  "snapshot_sha256": "8dbc61f9e437ba46c78349583f48adf8e5ea46a92e31634ce061bae0433b0b9e",
+  "input_sha256": "63183996a0296bb34e1c5d4dd5d8b1bbd975e75ef9bc5008c223562e3d719f5a",
+  "rubric_sha256": "bcf33327c5b34b9a0965428c71fd9520a5db5859c2341a9a654fc064ae2bad94",
+  "rubric": {
+    "role_summary": "Frontend software engineer building performant interfaces for finance and spend-management products, contributing to complex projects and mentoring less experienced engineers.",
+    "search_query": "Find candidates for this role:\nFrontend software engineer building performant interfaces for finance and spend-management products, contributing to complex projects and mentoring less experienced engineers.\nMandatory professional qualifications:\n- Proficiency in JavaScript and React.\nPreferred, not mandatory:\n- At least 2 years of frontend engineering experience.\n- Track record of shipping products and developing projects at scale.\n- Experience turning business and product ideas into engineering solutions.\nWork location and geographic eligibility:\nLocation: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Proficiency in JavaScript and React.",
+        "source_quote": "Proficiency in JavaScript and React",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "At least 2 years of frontend engineering experience.",
+        "source_quote": "Minimum of 2 years of frontend engineering experience preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Track record of shipping products and developing projects at scale.",
+        "source_quote": "Track record of shipping high-quality products and developing projects at scale",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience turning business and product ideas into engineering solutions.",
+        "source_quote": "Ability to turn business and product ideas into engineering solutions",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States",
+        "Canada"
+      ],
+      "remote_scope": "United States OR Canada",
+      "relocation": "offered",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York, NY (HQ)",
+        "Remote (Canada)",
+        "San Francisco, CA",
+        "Remote (US)",
+        "Miami, FL",
+        "Hybrid",
+        "Relocation expense coverage to NYC or SF (if needed)"
+      ]
+    },
+    "soft_requirements": [
+      "Knack for getting the visuals right.",
+      "Quality of shipped products.",
+      "Passion for web performance and creative problem-solving for customer needs.",
+      "Desire to work in a fast-paced environment, grow continuously, and master one's craft.",
+      "Alignment with the employer's stated core values."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "8dbc61f9e437ba46c78349583f48adf8e5ea46a92e31634ce061bae0433b0b9e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:54:57.308590+00:00",
+    "response_id": "chatcmpl-ETyQNgSMMbIZskBtg6SXQlsf1zJ3g",
+    "usage": {
+      "prompt_tokens": 2503,
+      "completion_tokens": 683,
+      "total_tokens": 3186,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1257,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 33,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote (US) and Remote (Canada) are listed; offices and NYC/SF relocation are options inside that region."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Track record of shipping products and developing projects at scale.",
+        "source_quote": "Track record of shipping high-quality products and developing projects at scale",
+        "verification": "profile",
+        "reason": "Shipping projects at scale is an outcome claim rarely stated on profiles."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience turning business and product ideas into engineering solutions.",
+        "source_quote": "Ability to turn business and product ideas into engineering solutions",
+        "verification": "profile",
+        "reason": "Turning business ideas into engineering solutions is a generic practice not observable on profiles."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "P1",
+      "source_quote": "Minimum of 2 years of frontend engineering experience preferred",
+      "effective_requirement": "At least 2 years of frontend engineering experience.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

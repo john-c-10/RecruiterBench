@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "role_id": "d0e0dd7d-59d1-4de8-afbb-54aea680b51d",
+  "snapshot_sha256": "659e0866e395f7ca9cef1132050dc1dcfa864de1b64ff537088bf5cdeafa8784",
+  "input_sha256": "9dcd33023bfe41f35e0f102c6492fc924691b2f3b0cb846776a6227bf1660184",
+  "rubric_sha256": "77fd6a93f89b7352938fc87f3b5d7dae605f417a3b8d7f58981d4e4cbe6c5a44",
+  "rubric": {
+    "role_summary": "Developer experience software engineer working on codebase structure, build and test pipelines, developer tooling, and workflows across a polyglot engineering organization.",
+    "search_query": "Find candidates for this role:\nDeveloper experience software engineer working on codebase structure, build and test pipelines, developer tooling, and workflows across a polyglot engineering organization.\nMandatory professional qualifications:\n- Strong proficiency in TypeScript and/or Go and/or Nix.\n- Expertise in modern build systems and toolchains; Vite, webpack, esbuild, and Go's build/module system are examples, not individually required.\n- Experience with developer tooling such as linters, formatters, testing frameworks, or code generation tools.\n- Experience managing monorepos or large-scale codebases.\nPreferred, not mandatory:\n- Experience building self-service developer platforms used by many engineering teams.\n- Experience with AI-native development workflows.\n- Open-source leadership or community contributions.\n- Proficiency with linters, formatters, testing frameworks, and code generation tools.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Strong proficiency in TypeScript and/or Go and/or Nix.",
+        "source_quote": "Strong proficiency in TypeScript and/or Go and/or Nix.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Expertise in modern build systems and toolchains; Vite, webpack, esbuild, and Go's build/module system are examples, not individually required.",
+        "source_quote": "Expertise in modern build systems and toolchains (e.g., Vite, webpack, esbuild, Go's build/module system).",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with developer tooling such as linters, formatters, testing frameworks, or code generation tools.",
+        "source_quote": "Proficiency with linters, formatters, testing frameworks, and code generation tools.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience managing monorepos or large-scale codebases.",
+        "source_quote": "Experience managing monorepos or large-scale codebases.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience building self-service developer platforms used by many engineering teams.",
+        "source_quote": "Experience building self-service developer platforms (CI/CD, infra, or tooling) used by many engineering teams.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with AI-native development workflows.",
+        "source_quote": "Experience with AI-native development workflows — e.g., OpenCode, Claude Code, Cursor, custom agent skills.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Open-source leadership or community contributions.",
+        "source_quote": "Open-source leadership or community contributions.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Proficiency with linters, formatters, testing frameworks, and code generation tools.",
+        "source_quote": "Proficiency with linters, formatters, testing frameworks, and code generation tools.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Foster City, CA",
+        "Hybrid",
+        "This is a full-time role that can be held from our Foster City, CA office. The hybrid role has an in-office requirement of Monday, Wednesday, and Friday."
+      ]
+    },
+    "soft_requirements": [],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "659e0866e395f7ca9cef1132050dc1dcfa864de1b64ff537088bf5cdeafa8784",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:23.115469+00:00",
+    "response_id": "chatcmpl-ETyQnEZaHmxz6HhryxZMlAB9lRHYx",
+    "usage": {
+      "prompt_tokens": 2395,
+      "completion_tokens": 792,
+      "total_tokens": 3187,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1149,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Proficiency with linters, formatters, testing frameworks, and code generation tools.",
+        "effective_requirement": "Experience with developer tooling such as linters, formatters, testing frameworks, or code generation tools.",
+        "reason": "Developer tooling is observable; requiring every category is overly conjunctive."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

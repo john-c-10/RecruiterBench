@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "role_id": "c6140da2-a8ed-418f-9dde-2db79f4b368d",
+  "snapshot_sha256": "9e8e3da707c1f5720ce9d4945c95e579ce2719bf567a54c61696cb7315e58903",
+  "input_sha256": "2fe1c947e4b3dd12bbf5ff3a6a4df7f82f75e84209600f7e0d27547f05fe2e68",
+  "rubric_sha256": "d699e2265d276a118166e33c43919ba67fdc2db9e018d50d71b0d0ce735fd3d2",
+  "rubric": {
+    "role_summary": "Founder-in-residence role developing, prototyping, and launching a new AI company with partners and portfolio founders.",
+    "search_query": "Find candidates for this role:\nFounder-in-residence role developing, prototyping, and launching a new AI company with partners and portfolio founders.\nMandatory professional qualifications:\n- Experience as a founder, product manager, designer, engineer, or growth hacker.\nPreferred, not mandatory:\n- Experience exploring LLM-based systems, agents, or AI developer tools.\n- Previous startup founding or early technical leadership experience is a bonus, not an additional requirement for the founder alternative.\n- Experienced founder or PM, designer, engineer, or growth hacker with a track record of building products end-to-end.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience as a founder, product manager, designer, engineer, or growth hacker.",
+        "source_quote": "Experienced founder or PM/designer/engineer/growth hacker with a track record of building products end-to-end.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience exploring LLM-based systems, agents, or AI developer tools.",
+        "source_quote": "LLM-based systems, agents, or AI developer tools.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Previous startup founding or early technical leadership experience is a bonus, not an additional requirement for the founder alternative.",
+        "source_quote": "Previous startup founding or early technical leadership experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experienced founder or PM, designer, engineer, or growth hacker with a track record of building products end-to-end.",
+        "source_quote": "Experienced founder or PM/designer/engineer/growth hacker with a track record of building products end-to-end.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Palo Alto, CA",
+        "Hybrid",
+        "Comfortable working in-person part of the week in San Francisco Bay Area.",
+        "Location: Hybrid, Palo ALo"
+      ]
+    },
+    "soft_requirements": [
+      "Deep curiosity for AI systems, developer tools, or applied reasoning technologies.",
+      "Independent thinking, moving fast, iterating often, and thriving in ambiguity.",
+      "Comfort with working in person part of the week, to be confirmed with the candidate."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "9e8e3da707c1f5720ce9d4945c95e579ce2719bf567a54c61696cb7315e58903",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:48.116415+00:00",
+    "response_id": "chatcmpl-ETyV4pBa5drNa4yxgUJDj5MZOUP7o",
+    "usage": {
+      "prompt_tokens": 1813,
+      "completion_tokens": 498,
+      "total_tokens": 2311,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 567,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Duplicate labels for the same Bay Area location."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experienced founder or PM, designer, engineer, or growth hacker with a track record of building products end-to-end.",
+        "effective_requirement": "Experience as a founder, product manager, designer, engineer, or growth hacker.",
+        "reason": "Role background is observable; end-to-end building track record is not."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

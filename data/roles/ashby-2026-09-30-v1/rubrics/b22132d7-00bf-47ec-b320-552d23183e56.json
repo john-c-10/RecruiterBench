@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "role_id": "b22132d7-00bf-47ec-b320-552d23183e56",
+  "snapshot_sha256": "a8dcdc378cb2822a8cc136e4e0d26f008fb143717b7ffd9c132cfc1e0c1c8da8",
+  "input_sha256": "a35ddb7ec7a51f096286379bdcbe5f6a54e21f3003fae5198f65e57fea67dbe4",
+  "rubric_sha256": "2ef808e46c05835a20195f060ed438c7dc699c0ba5b8bb33aef5193d1a7c0ddb",
+  "rubric": {
+    "role_summary": "Senior individual-contributor product designer leading hands-on design of agentic AI experiences for retail merchants, contributing across the Retail product portfolio and supporting mobile point-of-sale strategy.",
+    "search_query": "Find candidates for this role:\nSenior individual-contributor product designer leading hands-on design of agentic AI experiences for retail merchants, contributing across the Retail product portfolio and supporting mobile point-of-sale strategy.\nMandatory professional qualifications:\n- 12+ years of product design experience.\n- Hands-on work across UX, interaction, and visual design.\nPreferred, not mandatory:\n- Toronto location preferred.\n- Experience leading large, ambiguous initiatives across multiple teams and delivering measurable outcomes without formal authority.\n- Active use of LLMs and AI prototyping tools in a design workflow.\n- Technical understanding sufficient to build prototypes that communicate ideas and to reason about engineering constraints.\nWork location and geographic eligibility:\nLocation: Eastern Canada (Ontario, Quebec, New Brunswick, Nova Scotia, Prince Edward Island, Newfoundland and Labrador) (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "12+ years of product design experience.",
+        "source_quote": "12+ years of product design experience with a maker's mindset — moving fluidly between strategic thinking and detailed, polished execution.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on work across UX, interaction, and visual design.",
+        "source_quote": "A portfolio demonstrating exceptional hands-on craft across UX, interaction, and visual design — work that other designers point to.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Toronto location preferred.",
+        "source_quote": "Location: Toronto preferred; open to other locations in Ontario, Quebec and Eastern Canada.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience leading large, ambiguous initiatives across multiple teams and delivering measurable outcomes without formal authority.",
+        "source_quote": "Experience leading large, ambiguous initiatives across multiple teams and delivering measurable outcomes — without formal authority.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Active use of LLMs and AI prototyping tools in a design workflow.",
+        "source_quote": "Genuine fluency with AI: active use of LLMs and AI prototyping tools in your workflow, and a strong point of view on designing AI-powered products.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Technical understanding sufficient to build prototypes that communicate ideas and to reason about engineering constraints.",
+        "source_quote": "Enough technical understanding to be a real partner to engineers — you can build prototypes to communicate ideas and reason about constraints.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Eastern Canada (Ontario, Quebec, New Brunswick, Nova Scotia, Prince Edward Island, Newfoundland and Labrador) (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "Eastern Canada (Ontario, Quebec, New Brunswick, Nova Scotia, Prince Edward Island, Newfoundland and Labrador)"
+      ],
+      "remote_scope": "Eastern Canada (Ontario, Quebec, New Brunswick, Nova Scotia, Prince Edward Island, Newfoundland and Labrador)",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote",
+        "Montreal",
+        "Location: Toronto preferred; open to other locations in Ontario, Quebec and Eastern Canada."
+      ]
+    },
+    "soft_requirements": [
+      "Maker's mindset and ability to move between strategic thinking and polished execution.",
+      "Exceptional design craft and work that other designers point to.",
+      "A strong point of view on designing AI-powered products.",
+      "Ability to influence senior stakeholders through clear communication, storytelling and tangible design work.",
+      "Design taste and willingness to help others improve their work."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "a8dcdc378cb2822a8cc136e4e0d26f008fb143717b7ffd9c132cfc1e0c1c8da8",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:36.020505+00:00",
+    "response_id": "chatcmpl-ETyTqoGOamEBytlUPp9wYI3XRWjdg",
+    "usage": {
+      "prompt_tokens": 2968,
+      "completion_tokens": 880,
+      "total_tokens": 3848,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1722,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 69,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote; Toronto preferred, open to Ontario, Quebec and Eastern Canada."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "A portfolio demonstrating hands-on work across UX, interaction and visual design.",
+        "effective_requirement": "Hands-on work across UX, interaction, and visual design.",
+        "reason": "Requires a portfolio, which is not among the judged profile fields."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience leading large, ambiguous initiatives across multiple teams and delivering measurable outcomes without formal authority.",
+        "source_quote": "Experience leading large, ambiguous initiatives across multiple teams and delivering measurable outcomes — without formal authority.",
+        "verification": "profile",
+        "reason": "Leading ambiguous initiatives with measurable outcomes without authority is an outcome/soft-skill claim."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Active use of LLMs and AI prototyping tools in a design workflow.",
+        "source_quote": "Genuine fluency with AI: active use of LLMs and AI prototyping tools in your workflow, and a strong point of view on designing AI-powered products.",
+        "verification": "profile",
+        "reason": "Active LLM/AI prototyping use is largely unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Technical understanding sufficient to build prototypes that communicate ideas and to reason about engineering constraints.",
+        "source_quote": "Enough technical understanding to be a real partner to engineers — you can build prototypes to communicate ideas and reason about constraints.",
+        "verification": "profile",
+        "reason": "Technical prototyping understanding is rarely stated for designers."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "12+ years of product design experience with a maker's mindset — moving fluidly between strategic thinking and detailed, polished execution.",
+      "effective_requirement": "12+ years of product design experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

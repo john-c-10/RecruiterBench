@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "role_id": "f036efe2-1edf-4452-bad0-113eb584184c",
+  "snapshot_sha256": "a26022ce9ed543a7f2ef8326198b40ef51496f56611af16c5a9804bbd94a98e4",
+  "input_sha256": "1f36ae7c928fde41dddc04ba7dd788aa1a54fd29de519a1948b721614480630f",
+  "rubric_sha256": "458913b10a6d03ac84694e17895651864ad4ea276f48847ac75624ad1a406723",
+  "rubric": {
+    "role_summary": "Associate Scientist III supporting iPSC-derived cardiomyocyte models for cardiovascular disease research and drug discovery, including differentiation, genetic disease modeling, functional assays, and experimental data generation.",
+    "search_query": "Find candidates for this role:\nAssociate Scientist III supporting iPSC-derived cardiomyocyte models for cardiovascular disease research and drug discovery, including differentiation, genetic disease modeling, functional assays, and experimental data generation.\nMandatory professional qualifications:\n- Bachelor’s or master’s degree in biology, biochemistry, or a related discipline, with at least 2 years of relevant biotech/biopharma industry experience.\n- Hands-on experience with iPSC culture and iPSC-derived cardiomyocyte models.\n- Hands-on molecular assay expertise; the listed assays are examples, not a requirement to have used every assay.\nPreferred, not mandatory:\n- Experience with 3D or engineered heart tissue platforms or organoids.\n- Background in cardiomyocyte biology and/or cardiovascular disease.\n- Exposure to and experience with high-throughput platforms and/or automated systems.\n- Deep hands-on experience in iPSC culture, cardiac directed differentiation, and characterization of iPSC-CM models in 2D monolayer format.\n- Experience developing genetic iPSC-CM disease models to study cardiovascular mechanisms; patient-derived lines and CRISPR-edited isogenic pairs are cited examples.\n- Experience with functional assays relevant to cardiomyocyte biology; the listed assay types are examples, not a requirement to have used every type.\n- Track record of executing rigorous experiments and communicating findings through publications, presentations, or internal reports.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s or master’s degree in biology, biochemistry, or a related discipline, with at least 2 years of relevant biotech/biopharma industry experience.",
+        "source_quote": "A bachelor’s or master’s degree in biology, biochemistry, or related discipline with at least 2 years of relevant experience in the biotech/biopharma industry",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience with iPSC culture and iPSC-derived cardiomyocyte models.",
+        "source_quote": "Deep hands-on experience in iPSC culture, cardiac directed differentiation and iPSC-CM model characterization in 2D (monolayer) format.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Hands-on molecular assay expertise; the listed assays are examples, not a requirement to have used every assay.",
+        "source_quote": "Hands-on expertise in molecular assays, such as PCR, RT-qPCR, Western Blot and immunofluorescence",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience with 3D or engineered heart tissue platforms or organoids.",
+        "source_quote": "Prior experience in 3D/engineered heart tissue platforms or organoids is a plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Background in cardiomyocyte biology and/or cardiovascular disease.",
+        "source_quote": "Background in cardiomyocyte biology and/or cardiovascular disease is preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Exposure to and experience with high-throughput platforms and/or automated systems.",
+        "source_quote": "Prior exposure and experience working with high-throughput platforms and/or automated systems is a plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Deep hands-on experience in iPSC culture, cardiac directed differentiation, and characterization of iPSC-CM models in 2D monolayer format.",
+        "source_quote": "Deep hands-on experience in iPSC culture, cardiac directed differentiation and iPSC-CM model characterization in 2D (monolayer) format.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience developing genetic iPSC-CM disease models to study cardiovascular mechanisms; patient-derived lines and CRISPR-edited isogenic pairs are cited examples.",
+        "source_quote": "Previous experience developing genetic iPSC-CM disease models — patient-derived lines, CRISPR-edited isogenic pairs — to study cardiovascular mechanisms",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience with functional assays relevant to cardiomyocyte biology; the listed assay types are examples, not a requirement to have used every type.",
+        "source_quote": "Experience with functional assays relevant to cardiomyocyte biology (contractility, calcium, electrophysiology, imaging, stress responses).",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Track record of executing rigorous experiments and communicating findings through publications, presentations, or internal reports.",
+        "source_quote": "Track record of executing rigorous experiments and communicating findings clearly in publications, presentations or internal reports",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "South San Francisco, CA",
+        "Based in South San Francisco, this position reports directly to Senior Scientist, Cardiometabolic Disease - Translational Genetics and requires you to be onsite at our South San Francisco office 5 days per week."
+      ]
+    },
+    "soft_requirements": [
+      "Communicates findings clearly.",
+      "Manages multiple tasks efficiently and builds collaborative relationships.",
+      "Curiosity about implementing novel ML models into functional biology.",
+      "Works independently and as part of a small team in a fast-paced environment.",
+      "Attention to detail, adaptability, and a positive approach to unexpected results and challenges."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "a26022ce9ed543a7f2ef8326198b40ef51496f56611af16c5a9804bbd94a98e4",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:05.388518+00:00",
+    "response_id": "chatcmpl-ETySLocuhtYuDyh6RMiH97wykyBiM",
+    "usage": {
+      "prompt_tokens": 2911,
+      "completion_tokens": 1239,
+      "total_tokens": 4150,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1665,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Deep hands-on experience in iPSC culture, cardiac directed differentiation, and characterization of iPSC-CM models in 2D monolayer format.",
+        "effective_requirement": "Hands-on experience with iPSC culture and iPSC-derived cardiomyocyte models.",
+        "reason": "iPSC-CM work is core and observable; the full 2D characterization specifics are rarely itemized."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience developing genetic iPSC-CM disease models to study cardiovascular mechanisms; patient-derived lines and CRISPR-edited isogenic pairs are cited examples.",
+        "source_quote": "Previous experience developing genetic iPSC-CM disease models — patient-derived lines, CRISPR-edited isogenic pairs — to study cardiovascular mechanisms",
+        "verification": "profile",
+        "reason": "Genetic disease-model development is a specific practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience with functional assays relevant to cardiomyocyte biology; the listed assay types are examples, not a requirement to have used every type.",
+        "source_quote": "Experience with functional assays relevant to cardiomyocyte biology (contractility, calcium, electrophysiology, imaging, stress responses).",
+        "verification": "profile",
+        "reason": "Specific functional cardiomyocyte assays are rarely itemized."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Track record of executing rigorous experiments and communicating findings through publications, presentations, or internal reports.",
+        "source_quote": "Track record of executing rigorous experiments and communicating findings clearly in publications, presentations or internal reports",
+        "verification": "profile",
+        "reason": "Rigor and communicating findings are qualities not observable on profiles."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "A bachelor’s or master’s degree in biology, biochemistry, or related discipline with at least 2 years of relevant experience in the biotech/biopharma industry",
+      "effective_requirement": "Bachelor’s or master’s degree in biology, biochemistry, or a related discipline, with at least 2 years of relevant biotech/biopharma industry experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

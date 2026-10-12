@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "role_id": "9e4d708a-b599-4d26-97f5-a66ab5c6ea64",
+  "snapshot_sha256": "5b686d302e23e886524b3a8a3adb1d8ddc2523db5fa37cee33426d40f3153dbc",
+  "input_sha256": "9de5eb5c1528626d0be366b4b8f70539a304f7a82069c2867a94fde9955558d0",
+  "rubric_sha256": "c5b288edd273a1e9e59a84e214818e03fad6f4631676c0b4ba343ba05cef26f5",
+  "rubric": {
+    "role_summary": "Quantitative researcher developing and evaluating automated trading strategies, signals, backtesting, and trading systems for crypto markets.",
+    "search_query": "Find candidates for this role:\nQuantitative researcher developing and evaluating automated trading strategies, signals, backtesting, and trading systems for crypto markets.\nMandatory professional qualifications:\n- M.S. or Ph.D. in Mathematics, Physics, Statistics, Computer Science, or a related quantitative field.\n- 3+ years of quantitative research/analysis or development experience.\n- Experience in HFT development.\n- Foundation in probability, statistics, time-series modeling, and quantitative methods.\n- Proficiency in Python and in C++ or Rust.\n- Experience with statistical analysis, backtesting methodologies, and strategy development.\n- Understanding of financial markets, trading concepts, and risk-management principles.\nPreferred, not mandatory:\n- Based in New York or willing to relocate.\n- Experience with machine-learning frameworks and distributed or parallel computing.\n- Familiarity with Linux development environments and modern DevOps practices.\n- Understanding of cryptocurrency markets, DeFi protocols, and on-chain analytics.\n- Experience with real-time trading systems, low-latency applications, and exchange integrations.\n- Knowledge of blockchain technology, smart-contract fundamentals, and MEV-aware strategies.\n- Professional certifications such as CFA or FRM, prior quantitative trading or fintech experience, and/or relevant publications.\n- Expert-level Python for research and production, and proficiency in C++ or Rust for performance-critical components.\n- Knowledge of data structures, algorithms, software engineering principles, and version control.\n- Ability to use algorithms to investigate large datasets and resolve data or logic errors.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "M.S. or Ph.D. in Mathematics, Physics, Statistics, Computer Science, or a related quantitative field.",
+        "source_quote": "M.S. or Ph.D. in Mathematics, Physics, Statistics, Computer Science, or a related quantitative field.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "3+ years of quantitative research/analysis or development experience.",
+        "source_quote": "3–5 years of quantitative research/analysis or development experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience in HFT development.",
+        "source_quote": "Experience in HFT development.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Foundation in probability, statistics, time-series modeling, and quantitative methods.",
+        "source_quote": "Strong foundation in probability, statistics, time-series modeling, and quantitative methods.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Proficiency in Python and in C++ or Rust.",
+        "source_quote": "Expert-level Python for research and production; proficiency in C++ or Rust for performance-critical components.",
+        "verification": "profile"
+      },
+      {
+        "id": "M6",
+        "requirement": "Experience with statistical analysis, backtesting methodologies, and strategy development.",
+        "source_quote": "Experience with statistical analysis, backtesting methodologies, and strategy development.",
+        "verification": "profile"
+      },
+      {
+        "id": "M7",
+        "requirement": "Understanding of financial markets, trading concepts, and risk-management principles.",
+        "source_quote": "Understanding of financial markets, trading concepts, and risk-management principles.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Based in New York or willing to relocate.",
+        "source_quote": "Ideally based in New York or willing to relocate.",
+        "verification": "candidate_confirmation"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with machine-learning frameworks and distributed or parallel computing.",
+        "source_quote": "Experience with machine-learning frameworks and distributed/parallel computing.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Familiarity with Linux development environments and modern DevOps practices.",
+        "source_quote": "Familiarity with Linux development environments and modern DevOps practices.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Understanding of cryptocurrency markets, DeFi protocols, and on-chain analytics.",
+        "source_quote": "Understanding of cryptocurrency markets, DeFi protocols, and on-chain analytics.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience with real-time trading systems, low-latency applications, and exchange integrations.",
+        "source_quote": "Experience with real-time trading systems, low-latency applications, and exchange integrations.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Knowledge of blockchain technology, smart-contract fundamentals, and MEV-aware strategies.",
+        "source_quote": "Knowledge of blockchain technology, smart-contract fundamentals, and MEV-aware strategies.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Professional certifications such as CFA or FRM, prior quantitative trading or fintech experience, and/or relevant publications.",
+        "source_quote": "Professional certifications (e.g., CFA, FRM), prior experience in quantitative trading/fintech, and/or publications in relevant fields.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Expert-level Python for research and production, and proficiency in C++ or Rust for performance-critical components.",
+        "source_quote": "Expert-level Python for research and production; proficiency in C++ or Rust for performance-critical components.",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Knowledge of data structures, algorithms, software engineering principles, and version control.",
+        "source_quote": "Solid grasp of data structures, algorithms, software engineering principles, and version control.",
+        "verification": "profile"
+      },
+      {
+        "id": "P10",
+        "requirement": "Ability to use algorithms to investigate large datasets and resolve data or logic errors.",
+        "source_quote": "Ability to create and use algorithms to investigate large datasets and resolve data/logic errors with rigor.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York or Remote (US)",
+        "Hybrid",
+        "Ideally based in New York or willing to relocate."
+      ]
+    },
+    "soft_requirements": [
+      "Rigor in investigating datasets and resolving data or logic errors.",
+      "Enjoyment of working in a fast-paced environment."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "5b686d302e23e886524b3a8a3adb1d8ddc2523db5fa37cee33426d40f3153dbc",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:12.013444+00:00",
+    "response_id": "chatcmpl-ETyTPzbkgaWINCerqnra0bI2Uv1hc",
+    "usage": {
+      "prompt_tokens": 2363,
+      "completion_tokens": 1399,
+      "total_tokens": 3762,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1117,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "New York or Remote (US)."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Expert-level Python for research and production, and proficiency in C++ or Rust for performance-critical components.",
+        "effective_requirement": "Proficiency in Python and in C++ or Rust.",
+        "reason": "Languages are commonly listed; 'expert-level' is an unobservable qualifier."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Knowledge of data structures, algorithms, software engineering principles, and version control.",
+        "source_quote": "Solid grasp of data structures, algorithms, software engineering principles, and version control.",
+        "verification": "profile",
+        "reason": "General software fundamentals and version control are rarely stated and redundant with core experience."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to use algorithms to investigate large datasets and resolve data or logic errors.",
+        "source_quote": "Ability to create and use algorithms to investigate large datasets and resolve data/logic errors with rigor.",
+        "verification": "profile",
+        "reason": "Investigating large datasets and resolving errors is a vague practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "3–5 years of quantitative research/analysis or development experience.",
+      "effective_requirement": "3+ years of quantitative research/analysis or development experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

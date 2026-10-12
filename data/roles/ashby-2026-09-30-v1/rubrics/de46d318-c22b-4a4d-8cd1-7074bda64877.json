@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "role_id": "de46d318-c22b-4a4d-8cd1-7074bda64877",
+  "snapshot_sha256": "202ebd4e610830e8ff452833074583074c0a77a22f5c3f6846876bd641ef1ac5",
+  "input_sha256": "5efadebb1283616d811b1fdabb0a29a4184fdd5bfacd7ce0ac75005316b4f659",
+  "rubric_sha256": "b69e24b17b075cd31d2c2639fd0cac65ecacf553997cfe8589d51b86661dbbbd",
+  "rubric": {
+    "role_summary": "Founding forward-deployed engineer building integrations, data pipelines, and automations for property-management operations, while owning customer deployments and feeding recurring needs back into the platform.",
+    "search_query": "Find candidates for this role:\nFounding forward-deployed engineer building integrations, data pipelines, and automations for property-management operations, while owning customer deployments and feeding recurring needs back into the platform.\nMandatory professional qualifications:\n- 5+ years of professional software engineering, including building and shipping systems and owning them in production.\n- TypeScript and Node.js backend experience.\n- Experience integrating third-party systems or building ETL pipelines.\n- Experience with DynamoDB or PostgreSQL.\n- Bachelor's degree in Computer Science or a related field, OR commensurate experience.\nPreferred, not mandatory:\n- Experience in property management, real estate, field service, or another operations-heavy domain.\n- Frontend or full-stack experience, such as Svelte or similar.\n- Experience as a forward-deployed, solutions, or implementation engineer, or as a founding engineer who directly owned customers.\n- Accounting or ERP integration experience.\n- IoT or hardware-adjacent integration experience.\n- Multi-tenant SaaS architecture experience.\n- SOC2 awareness or experience handling customer data responsibly.\n- Experience at a small company owning features and customers end to end.\n- Experience being the first or founding person in a function and building its team.\n- TypeScript and Node backend fluency, including ability to work in a Node/Fastify codebase.\n- Experience connecting third-party systems and building ETL paths, backfills, and data reconciliation.\n- Cloud and event-driven systems fundamentals, including queues, pub/sub, and asynchronous processing.\n- Fluency with both DynamoDB and PostgreSQL.\nWork location and geographic eligibility:\nLocation: United States of America (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of professional software engineering, including building and shipping systems and owning them in production.",
+        "source_quote": "5+ YEARS OF PROFESSIONAL SOFTWARE ENGINEERING\n\nYou've built and shipped real systems, owned them in production",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "TypeScript and Node.js backend experience.",
+        "source_quote": "TYPESCRIPT / NODE FLUENCY\n\nCassi is TypeScript end to end. You're comfortable in a Node/Fastify backend",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience integrating third-party systems or building ETL pipelines.",
+        "source_quote": "You've connected messy third-party systems before - REST and webhooks, auth flows that fight you, data that doesn't line up until you make it. You can build an ETL path, run a backfill, and reconcile two systems that disagree",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with DynamoDB or PostgreSQL.",
+        "source_quote": "Comfortable with both NoSQL (DynamoDB) and relational (PostgreSQL).",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Bachelor's degree in Computer Science or a related field, OR commensurate experience.",
+        "source_quote": "Bachelor's degree in Computer Science/related field or commensurate experience",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in property management, real estate, field service, or another operations-heavy domain.",
+        "source_quote": "Property management, real estate, field service, or another operations-heavy domain",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Frontend or full-stack experience, such as Svelte or similar.",
+        "source_quote": "Frontend / full-stack range (Svelte or similar)",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience as a forward-deployed, solutions, or implementation engineer, or as a founding engineer who directly owned customers.",
+        "source_quote": "Experience as a forward-deployed / solutions / implementation engineer, or a founding engineer who owned customers directly",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Accounting or ERP integration experience.",
+        "source_quote": "Accounting or ERP integration experience (QuickBooks, Sage, Xero, and friends)",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "IoT or hardware-adjacent integration experience.",
+        "source_quote": "IoT or hardware-adjacent integration work",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Multi-tenant SaaS architecture experience.",
+        "source_quote": "Multi-tenant SaaS architecture",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "SOC2 awareness or experience handling customer data responsibly.",
+        "source_quote": "SOC2 awareness, or experience handling customer data responsibly",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience at a small company owning features and customers end to end.",
+        "source_quote": "Experience at a small company where you owned features — and customers — end to end",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Experience being the first or founding person in a function and building its team.",
+        "source_quote": "You've been the first or founding person in a function and built the team behind you",
+        "verification": "profile"
+      },
+      {
+        "id": "P10",
+        "requirement": "TypeScript and Node backend fluency, including ability to work in a Node/Fastify codebase.",
+        "source_quote": "TYPESCRIPT / NODE FLUENCY\n\nCassi is TypeScript end to end. You're comfortable in a Node/Fastify backend",
+        "verification": "profile"
+      },
+      {
+        "id": "P11",
+        "requirement": "Experience connecting third-party systems and building ETL paths, backfills, and data reconciliation.",
+        "source_quote": "You've connected messy third-party systems before - REST and webhooks, auth flows that fight you, data that doesn't line up until you make it. You can build an ETL path, run a backfill, and reconcile two systems that disagree",
+        "verification": "profile"
+      },
+      {
+        "id": "P12",
+        "requirement": "Cloud and event-driven systems fundamentals, including queues, pub/sub, and asynchronous processing.",
+        "source_quote": "AWS AND EVENT-DRIVEN FUNDAMENTALS\n\nComfortable operating in a cloud, event-driven system - queues and pub/sub, async processing",
+        "verification": "profile"
+      },
+      {
+        "id": "P13",
+        "requirement": "Fluency with both DynamoDB and PostgreSQL.",
+        "source_quote": "Comfortable with both NoSQL (DynamoDB) and relational (PostgreSQL).",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States of America (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States of America"
+      ],
+      "remote_scope": "United States of America",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "United States of America",
+        "Remote"
+      ]
+    },
+    "soft_requirements": [
+      "Interest in customer-facing work and ability to translate nontechnical operators' needs into scoped solutions.",
+      "Judgment, adaptability, and ownership in unfamiliar operations, codebases, and ambiguous situations.",
+      "Communication, teamwork, expectation management, and ability to build customer trust.",
+      "Motivation to ship quickly while maintaining quality, testing, and attention to failure modes.",
+      "Strategic product judgment, inquisitiveness, attention to detail, and clear documentation."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "202ebd4e610830e8ff452833074583074c0a77a22f5c3f6846876bd641ef1ac5",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:20.851750+00:00",
+    "response_id": "chatcmpl-ETyTY5puyLunbYjPoBvPwJl6cC1gE",
+    "usage": {
+      "prompt_tokens": 3263,
+      "completion_tokens": 1425,
+      "total_tokens": 4688,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 2017,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 40,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "TypeScript and Node backend fluency, including ability to work in a Node/Fastify codebase.",
+        "effective_requirement": "TypeScript and Node.js backend experience.",
+        "reason": "TypeScript/Node are commonly listed; Fastify specifically is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience connecting third-party systems and building ETL paths, backfills, and data reconciliation.",
+        "effective_requirement": "Experience integrating third-party systems or building ETL pipelines.",
+        "reason": "Integrations/ETL are commonly stated for FDE roles; backfills and reconciliation specifics are not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Fluency with both DynamoDB and PostgreSQL.",
+        "effective_requirement": "Experience with DynamoDB or PostgreSQL.",
+        "reason": "Requiring both specific databases is unrealistic; at least one is commonly listed."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Cloud and event-driven systems fundamentals, including queues, pub/sub, and asynchronous processing.",
+        "source_quote": "AWS AND EVENT-DRIVEN FUNDAMENTALS\n\nComfortable operating in a cloud, event-driven system - queues and pub/sub, async processing",
+        "verification": "profile",
+        "reason": "Queue/pub-sub fundamentals are rarely stated explicitly."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ YEARS OF PROFESSIONAL SOFTWARE ENGINEERING\n\nYou've built and shipped real systems, owned them in production",
+      "effective_requirement": "5+ years of professional software engineering, including building and shipping systems and owning them in production.",
+      "kind": "mandatory"
+    }
+  ]
+}

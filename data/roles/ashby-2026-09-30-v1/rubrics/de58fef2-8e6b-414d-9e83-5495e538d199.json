@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "role_id": "de58fef2-8e6b-414d-9e83-5495e538d199",
+  "snapshot_sha256": "beae5180a40342c04e24ea7ff3a6f122817b014418348dbcd422af4007e6ac55",
+  "input_sha256": "77620c916ff795c085c62cee235bcf655b4e396ee5d3ed59070390d303d7fbfc",
+  "rubric_sha256": "5e27a976a93dc6f20e9fe53121244763acaec012699a834bf852cc45ababe12d",
+  "rubric": {
+    "role_summary": "Senior motion graphics design role creating animated content for social campaigns, video platforms, and corporate communications, including motion graphics, kinetic typography, and After Effects templates.",
+    "search_query": "Find candidates for this role:\nSenior motion graphics design role creating animated content for social campaigns, video platforms, and corporate communications, including motion graphics, kinetic typography, and After Effects templates.\nMandatory professional qualifications:\n- BA/BS degree in Design or CS, or relevant experience.\n- 6+ years of hands-on social content design.\n- Advanced After Effects and Illustrator skills.\n- Strong command of animation fundamentals, including timing, pacing, easing, and anticipation.\nPreferred, not mandatory:\n- Social content design experience in an agency, brand, or newsroom environment.\n- Experience collaborating on cross-team projects.\n- Adobe Creative Suite skills for developing static designs and templates.\n- Familiarity with B2B and digital marketing creative best practices.\n- Advanced After Effects and Illustrator skills, with familiarity with Premiere, Photoshop, and Cinema 4D.\n- Experience leveraging Google generative AI models; the named models are examples, not individually required.\n- In-depth understanding of LinkedIn, Instagram, X, TikTok, and YouTube and effective content for each.\n- Grasp of design fundamentals and current trends.\n- Working knowledge of Google App Suite.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "BA/BS degree in Design or CS, or relevant experience.",
+        "source_quote": "BA/BS degree in Design, CS, or relevant experience",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "6+ years of hands-on social content design.",
+        "source_quote": "6+ years of hands-on social content design—ideally in an agency, brand, or newsroom environment",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Advanced After Effects and Illustrator skills.",
+        "source_quote": "Advanced skills in Adobe After Effects, Illustrator, and familiarity with Premiere, Photoshop, Cinema 4D",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Strong command of animation fundamentals, including timing, pacing, easing, and anticipation.",
+        "source_quote": "Strong command of animation fundamentals (timing, pacing, easing, anticipation)",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Social content design experience in an agency, brand, or newsroom environment.",
+        "source_quote": "ideally in an agency, brand, or newsroom environment",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience collaborating on cross-team projects.",
+        "source_quote": "Proven experience collaborating on cross-team projects",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Adobe Creative Suite skills for developing static designs and templates.",
+        "source_quote": "Strong skills in Adobe Creative Suite for developing static designs and templates",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with B2B and digital marketing creative best practices.",
+        "source_quote": "Familiarity with B2B and digital marketing creative best practices",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Advanced After Effects and Illustrator skills, with familiarity with Premiere, Photoshop, and Cinema 4D.",
+        "source_quote": "Advanced skills in Adobe After Effects, Illustrator, and familiarity with Premiere, Photoshop, Cinema 4D",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience leveraging Google generative AI models; the named models are examples, not individually required.",
+        "source_quote": "Experience leveraging Google generative AI models (Nano Banana, Veo, Flow) to push creative boundaries",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "In-depth understanding of LinkedIn, Instagram, X, TikTok, and YouTube and effective content for each.",
+        "source_quote": "In-depth understanding of each major social/video platform (LinkedIn, Instagram, X, TikTok, YouTube) and what makes content shine there",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Grasp of design fundamentals and current trends.",
+        "source_quote": "Rigorous grasp of design fundamentals and current trends",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Working knowledge of Google App Suite.",
+        "source_quote": "Working knowledge of the Google App Suite",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote, US",
+        "THIS ROLE IS ONLY OPEN TO CANDIDATES IN THE UNITED STATES WITH VALID WORK AUTHORIZATION."
+      ]
+    },
+    "soft_requirements": [
+      "Meticulous attention to detail, organization, and ability to handle multiple urgent deadlines.",
+      "Adaptability and creative agility.",
+      "Storytelling instincts, including simplifying technical or data-heavy concepts through motion.",
+      "Ability to deliver high-quality work in a high-volume, deadline-driven setting."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "beae5180a40342c04e24ea7ff3a6f122817b014418348dbcd422af4007e6ac55",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:02.386193+00:00",
+    "response_id": "chatcmpl-ETyUFKnBlr5cKZ1c3rmRr3xpkVIrs",
+    "usage": {
+      "prompt_tokens": 2323,
+      "completion_tokens": 1252,
+      "total_tokens": 3575,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1077,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 80,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Valid work authorization for this United States-only role.",
+        "source_quote": "THIS ROLE IS ONLY OPEN TO CANDIDATES IN THE UNITED STATES WITH VALID WORK AUTHORIZATION.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Advanced After Effects and Illustrator skills, with familiarity with Premiere, Photoshop, and Cinema 4D.",
+        "effective_requirement": "Advanced After Effects and Illustrator skills.",
+        "reason": "Core tools commonly listed; full secondary tool list is not required."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience leveraging Google generative AI models; the named models are examples, not individually required.",
+        "source_quote": "Experience leveraging Google generative AI models (Nano Banana, Veo, Flow) to push creative boundaries",
+        "verification": "profile",
+        "reason": "Specific generative AI model usage rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "In-depth understanding of LinkedIn, Instagram, X, TikTok, and YouTube and effective content for each.",
+        "source_quote": "In-depth understanding of each major social/video platform (LinkedIn, Instagram, X, TikTok, YouTube) and what makes content shine there",
+        "verification": "profile",
+        "reason": "Platform-by-platform understanding is unstated beyond the kept social design experience."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Grasp of design fundamentals and current trends.",
+        "source_quote": "Rigorous grasp of design fundamentals and current trends",
+        "verification": "profile",
+        "reason": "Design fundamentals/trend awareness is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Working knowledge of Google App Suite.",
+        "source_quote": "Working knowledge of the Google App Suite",
+        "verification": "profile",
+        "reason": "Office tool proficiency is rarely listed."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "6+ years of hands-on social content design—ideally in an agency, brand, or newsroom environment",
+      "effective_requirement": "6+ years of hands-on social content design.",
+      "kind": "mandatory"
+    }
+  ]
+}

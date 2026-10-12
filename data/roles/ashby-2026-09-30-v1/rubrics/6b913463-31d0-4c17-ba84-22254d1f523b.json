@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "role_id": "6b913463-31d0-4c17-ba84-22254d1f523b",
+  "snapshot_sha256": "759410ba6aa334e525e9035d58cf65b27fdd9a9815be669e8a21431cd6df87c5",
+  "input_sha256": "f5983b66b1bb0f422be8d44623d26b572e52e9412f6f4454b435306c3e6d2f97",
+  "rubric_sha256": "9c1f059b87ed6b28ad380f6c96f785aadfdb88cc44a5e27d07a9504a324e7dff",
+  "rubric": {
+    "role_summary": "Director-level customer growth role owning GMV and executive relationships for a portfolio of major brand partners, including renewals, expansion, commercial strategy, and account-growth methodology.",
+    "search_query": "Find candidates for this role:\nDirector-level customer growth role owning GMV and executive relationships for a portfolio of major brand partners, including renewals, expansion, commercial strategy, and account-growth methodology.\nMandatory professional qualifications:\n- 6+ years owning revenue outcomes in enterprise account management, customer success, or commercial roles.\n- Experience owning commercial negotiations involving renewals, expansions, and contract motions.\nPreferred, not mandatory:\n- Experience with $XM+ portfolios is ideal; the posting does not specify a numeric portfolio threshold.\n- Experience in e-commerce, retail, or resale/recommerce.\n- Background in a high-growth B2B SaaS or marketplace environment.\n- Experience building team methodology, such as playbooks, escalation frameworks, or account-planning processes.\n- Track record of landing and expanding VP+ relationships at enterprise or mid-market brands.\n- Ability to build business cases, develop growth theses, and drive pricing conversations.\n- Experience working across product, operations, and go-to-market teams to drive outcomes.\nWork location and geographic eligibility:\nLocation: Continental United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "6+ years owning revenue outcomes in enterprise account management, customer success, or commercial roles.",
+        "source_quote": "6+ years owning revenue outcomes in enterprise account management, customer success, or commercial roles, ideally with $XM+ portfolios",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience owning commercial negotiations involving renewals, expansions, and contract motions.",
+        "source_quote": "Experience owning commercial negotiations; renewals, expansions, contract motions",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience with $XM+ portfolios is ideal; the posting does not specify a numeric portfolio threshold.",
+        "source_quote": "ideally with $XM+ portfolios",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience in e-commerce, retail, or resale/recommerce.",
+        "source_quote": "Experience in e-commerce, retail, or the resale/recommerce industry",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Background in a high-growth B2B SaaS or marketplace environment.",
+        "source_quote": "Background in a high-growth B2B SaaS or marketplace environment",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience building team methodology, such as playbooks, escalation frameworks, or account-planning processes.",
+        "source_quote": "Experience building team methodology; playbooks, escalation frameworks, or account planning processes",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Track record of landing and expanding VP+ relationships at enterprise or mid-market brands.",
+        "source_quote": "Proven track record landing and expanding VP+ relationships at enterprise or mid-market brands",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Ability to build business cases, develop growth theses, and drive pricing conversations.",
+        "source_quote": "Strong commercial acumen: ability to build business cases, develop growth theses, and drive pricing conversations",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience working across product, operations, and go-to-market teams to drive outcomes.",
+        "source_quote": "Experience working cross-functionally to drive outcomes across product, ops, and go-to-market teams",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Continental United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "Continental United States"
+      ],
+      "remote_scope": "Continental United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote - United States",
+        "This is a remote role open across the continental US. We have offices in New York and the SF Bay Area, with hybrid options for those nearby.",
+        "Please note that we are unable to accept applications from candidates outside of the US at this time."
+      ]
+    },
+    "soft_requirements": [
+      "Comfort making judgment calls and setting priorities without a playbook.",
+      "Exceptional communication and ability to adapt the narrative for executive audiences."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "759410ba6aa334e525e9035d58cf65b27fdd9a9815be669e8a21431cd6df87c5",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:39.454990+00:00",
+    "response_id": "chatcmpl-ETyTtDR2ft9Isg8HkMo9cKWOCAV1I",
+    "usage": {
+      "prompt_tokens": 2466,
+      "completion_tokens": 1076,
+      "total_tokens": 3542,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1220,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote across the continental US; offices are hybrid options."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Track record of landing and expanding VP+ relationships at enterprise or mid-market brands.",
+        "source_quote": "Proven track record landing and expanding VP+ relationships at enterprise or mid-market brands",
+        "verification": "profile",
+        "reason": "Track record of VP+ relationships is rarely stated on profiles."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to build business cases, develop growth theses, and drive pricing conversations.",
+        "source_quote": "Strong commercial acumen: ability to build business cases, develop growth theses, and drive pricing conversations",
+        "verification": "profile",
+        "reason": "Commercial acumen ability is largely unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience working across product, operations, and go-to-market teams to drive outcomes.",
+        "source_quote": "Experience working cross-functionally to drive outcomes across product, ops, and go-to-market teams",
+        "verification": "profile",
+        "reason": "Cross-functional collaboration is a work-style trait rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "6+ years owning revenue outcomes in enterprise account management, customer success, or commercial roles, ideally with $XM+ portfolios",
+      "effective_requirement": "6+ years owning revenue outcomes in enterprise account management, customer success, or commercial roles.",
+      "kind": "mandatory"
+    }
+  ]
+}

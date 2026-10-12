@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "role_id": "faf6e80d-65d4-4aba-b2e0-6b00551f07dd",
+  "snapshot_sha256": "a10820a2742a9d921a87c143f6d05c4dce3c894b75b0192af2d113259dc529b3",
+  "input_sha256": "7a97f4ef7e11270f52c6a02dd3275a4bfef087b99aa3c747d6a2dad4b01fea49",
+  "rubric_sha256": "4e84a40421aed496d33032853933992961adfa369c9ef7216faa7a02679efadf",
+  "rubric": {
+    "role_summary": "Hands-on commercial electric-bicycle fleet service technician responsible for assembly, maintenance, troubleshooting, repairs, software updates, and fleet readiness in a Seattle facility.",
+    "search_query": "Find candidates for this role:\nHands-on commercial electric-bicycle fleet service technician responsible for assembly, maintenance, troubleshooting, repairs, software updates, and fleet readiness in a Seattle facility.\nMandatory professional qualifications:\n- High school diploma or equivalent.\n- 5+ years of hands-on experience in bicycle, e-bike, or EV/automotive maintenance and service.\n- Skilled with hand tools, power tools, and diagnostic equipment.\nPreferred, not mandatory:\n- Technical or vocational training in automotive, EV, or related fields.\n- Experience with CAN bus diagnostics and fault-code troubleshooting.\n- Experience with electronic control units (ECUs), flashing procedures, and diagnostic tools.\nWork location and geographic eligibility:\nLocation: Greater Seattle area, Washington. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "High school diploma or equivalent.",
+        "source_quote": "High school diploma or equivalent required.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "5+ years of hands-on experience in bicycle, e-bike, or EV/automotive maintenance and service.",
+        "source_quote": "5+ years of hands-on experience in bicycle, e-bike, or EV/automotive maintenance and service.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Skilled with hand tools, power tools, and diagnostic equipment.",
+        "source_quote": "Skilled with hand tools, power tools, and diagnostic equipment.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Technical or vocational training in automotive, EV, or related fields.",
+        "source_quote": "Technical or vocational training in automotive, EV, or related fields preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with CAN bus diagnostics and fault-code troubleshooting.",
+        "source_quote": "Experience with CAN bus diagnostics and fault-code troubleshooting is a strong plus.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with electronic control units (ECUs), flashing procedures, and diagnostic tools.",
+        "source_quote": "Experienced with electronic control units (ECUs), flashing procedures, and diagnostic tools.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Seattle area, Washington. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Seattle area, Washington"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Seattle",
+        "This position is based in Seattle, Washington and requires in-person work at our facility five days per week."
+      ]
+    },
+    "soft_requirements": [
+      "Execute commercial-team instructions accurately and provide clear troubleshooting feedback.",
+      "Comfort working on prototype hardware/software in a fast-paced test environment.",
+      "Strong documentation, attention to detail, problem-solving, and independent multitasking."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "a10820a2742a9d921a87c143f6d05c4dce3c894b75b0192af2d113259dc529b3",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:32.748255+00:00",
+    "response_id": "chatcmpl-ETyTnnBQlguBnbvZcOCLWiq7YZdld",
+    "usage": {
+      "prompt_tokens": 2199,
+      "completion_tokens": 971,
+      "total_tokens": 3170,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 953,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 77,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Able to safely operate and ride the vehicles being serviced.",
+        "source_quote": "Able to safely operate and ride the vehicles being serviced.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Willing to perform lifting, repetitive work, and shop-environment tasks.",
+        "source_quote": "Willingness to perform physical tasks, including lifting, repetitive work, and working in a shop environment.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Able to travel to support field events as needed.",
+        "source_quote": "Ability to travel to support events in the field as needed.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience with electronic control units (ECUs), flashing procedures, and diagnostic tools.",
+        "source_quote": "Experienced with electronic control units (ECUs), flashing procedures, and diagnostic tools.",
+        "verification": "profile",
+        "reason": "ECU flashing experience is a niche skill rarely stated, especially for bike mechanics."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "5+ years of hands-on experience in bicycle, e-bike, or EV/automotive maintenance and service.",
+      "effective_requirement": "5+ years of hands-on experience in bicycle, e-bike, or EV/automotive maintenance and service.",
+      "kind": "mandatory"
+    }
+  ]
+}

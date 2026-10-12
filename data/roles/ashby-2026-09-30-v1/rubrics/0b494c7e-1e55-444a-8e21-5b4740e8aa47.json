@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "role_id": "0b494c7e-1e55-444a-8e21-5b4740e8aa47",
+  "snapshot_sha256": "3d97bb6251962071e7d960882047bf911d9a4419ffbd64f686d9c59e52400819",
+  "input_sha256": "14bc8dac01fbea548e4672563eea80b01e5df1efe3ec4d333adb5b86b73a507a",
+  "rubric_sha256": "7d57dcc94a09a29eadc214a4b8f27ebcbe6fca95c87caf0a3b540aa877c9accb",
+  "rubric": {
+    "role_summary": "Associate Director overseeing cGMP small-molecule API development and manufacturing for clinical programs, primarily through CDMOs, including technology transfer and CMC regulatory work.",
+    "search_query": "Find candidates for this role:\nAssociate Director overseeing cGMP small-molecule API development and manufacturing for clinical programs, primarily through CDMOs, including technology transfer and CMC regulatory work.\nMandatory professional qualifications:\n- PhD in chemistry or another relevant discipline with at least 10 years of directly related pharma or biotech experience, OR MSc with significant relevant experience.\n- Experience managing drug substance (API) manufacturing.\n- Knowledge of cGMP regulations pertinent to APIs.\nPreferred, not mandatory:\n- Experience running initial cGMP deliveries followed by technology transfers to later-stage development CDMOs receives strong emphasis.\n- Track record managing development-stage and/or commercial-stage API manufacturing at CDMOs.\n- Experience authoring or co-authoring key CMC sections in U.S. IND/NDA and European MAA filings for small-molecule APIs.\n- Extensive knowledge of cGMP regulations, guidance, principles, and best practices pertinent to APIs.\n- Strong virtual-manufacturing experience involving CDMO landscape and selection, vendor management, contracting, and issue resolution and management.\nWork location and geographic eligibility:\nLocation: Greater Boston area, Massachusetts. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "PhD in chemistry or another relevant discipline with at least 10 years of directly related pharma or biotech experience, OR MSc with significant relevant experience.",
+        "source_quote": "PhD in Chemistry or other relevant discipline with a minimum of 10 years of directly related experience in a pharma or biotech environment. Candidates with a MSc and significant relevant experience may be considered as well.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience managing drug substance (API) manufacturing.",
+        "source_quote": "Demonstrated track record in successfully managing development-stage and/or commercial-stage API manufacturing activities conducted at CDMOs.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Knowledge of cGMP regulations pertinent to APIs.",
+        "source_quote": "Extensive knowledge of cGMP-related regulations, guidance documents, principles, and best practices pertinent to APIs",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience running initial cGMP deliveries followed by technology transfers to later-stage development CDMOs receives strong emphasis.",
+        "source_quote": "Strong emphasis will be placed on experience in running initial cGMP deliveries followed by tech transfers to later stage development CDMOs.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Track record managing development-stage and/or commercial-stage API manufacturing at CDMOs.",
+        "source_quote": "Demonstrated track record in successfully managing development-stage and/or commercial-stage API manufacturing activities conducted at CDMOs.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience authoring or co-authoring key CMC sections in U.S. IND/NDA and European MAA filings for small-molecule APIs.",
+        "source_quote": "Experience authoring/co-authoring key CMC sections in U.S. IND/NDA and European MAA filings for small molecule APIs",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Extensive knowledge of cGMP regulations, guidance, principles, and best practices pertinent to APIs.",
+        "source_quote": "Extensive knowledge of cGMP-related regulations, guidance documents, principles, and best practices pertinent to APIs",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Strong virtual-manufacturing experience involving CDMO landscape and selection, vendor management, contracting, and issue resolution and management.",
+        "source_quote": "Strong experience in working within a virtual manufacturing setting that requires knowledge of CDMO landscape and selection, vendor management, contracting, issue resolution and management",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Boston area, Massachusetts. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Boston area, Massachusetts"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Boston",
+        "Hybrid",
+        "This position reports to the Senior Director, CMC, Drug Substance, and will be based out of Boston, MA, USA. We will consider remote locations for exceptional candidates."
+      ]
+    },
+    "soft_requirements": [
+      "Written and oral communication with scientific and non-scientific personnel; interpersonal skills and ability to build trust.",
+      "Attention to detail and commitment to accurate, high-quality work.",
+      "Organization and management of competing priorities.",
+      "Independent and collaborative multidisciplinary teamwork.",
+      "Science- and data-driven, creative and flexible strategic thinking and problem solving."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "3d97bb6251962071e7d960882047bf911d9a4419ffbd64f686d9c59e52400819",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:06.620321+00:00",
+    "response_id": "chatcmpl-ETySPBXUj8klHfCoQYdyWRGRUIN2S",
+    "usage": {
+      "prompt_tokens": 2661,
+      "completion_tokens": 1100,
+      "total_tokens": 3761,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1415,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 51,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Remote is only for exceptional candidates; Boston is the role's base."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability and willingness to travel up to 15% domestically and internationally.",
+        "source_quote": "Ability and willingness to travel up to 15% of the time, both domestically and internationally",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Track record managing development-stage and/or commercial-stage API manufacturing at CDMOs.",
+        "effective_requirement": "Experience managing drug substance (API) manufacturing.",
+        "reason": "API/drug substance work is visible from titles; CDMO and stage specifics are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Extensive knowledge of cGMP regulations, guidance, principles, and best practices pertinent to APIs.",
+        "effective_requirement": "Knowledge of cGMP regulations pertinent to APIs.",
+        "reason": "cGMP is implied by pharma manufacturing/CMC roles; 'extensive' is unobservable."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience authoring or co-authoring key CMC sections in U.S. IND/NDA and European MAA filings for small-molecule APIs.",
+        "source_quote": "Experience authoring/co-authoring key CMC sections in U.S. IND/NDA and European MAA filings for small molecule APIs",
+        "verification": "profile",
+        "reason": "Authoring specific CMC filing sections is rarely stated on profiles."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Strong virtual-manufacturing experience involving CDMO landscape and selection, vendor management, contracting, and issue resolution and management.",
+        "source_quote": "Strong experience in working within a virtual manufacturing setting that requires knowledge of CDMO landscape and selection, vendor management, contracting, issue resolution and management",
+        "verification": "profile",
+        "reason": "Virtual-manufacturing CDMO vendor management detail is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "PhD in Chemistry or other relevant discipline with a minimum of 10 years of directly related experience in a pharma or biotech environment. Candidates with a MSc and significant relevant experience may be considered as well.",
+      "effective_requirement": "PhD in chemistry or another relevant discipline with at least 10 years of directly related pharma or biotech experience, OR MSc with significant relevant experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

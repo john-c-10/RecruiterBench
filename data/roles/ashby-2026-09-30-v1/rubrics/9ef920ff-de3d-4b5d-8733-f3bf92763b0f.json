@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "role_id": "9ef920ff-de3d-4b5d-8733-f3bf92763b0f",
+  "snapshot_sha256": "23d7bdd2594ecb6547710d5476e11ffcc3c96343d40f92406b3257620801e8b0",
+  "input_sha256": "5802ee6ff8ff89c601972846089cb42bd7805daac74045b43474a5f0774b237c",
+  "rubric_sha256": "365fe324458d9da21be1cf267827ff40308689c676bdb2a7b19d1fc7b9c53f43",
+  "rubric": {
+    "role_summary": "Data Engineer owning database architecture, data pipelines, integrations, telemetry, and business reporting for an applied AI software-agent company, with openings across GTM, Core Product, and Finance.",
+    "search_query": "Find candidates for this role:\nData Engineer owning database architecture, data pipelines, integrations, telemetry, and business reporting for an applied AI software-agent company, with openings across GTM, Core Product, and Finance.\nMandatory professional qualifications:\n- 4+ years in a data engineering, data science, or full-stack data role.\n- SQL and Python skills.\n- Experience with data modeling and data warehousing.\n- Hands-on experience with ETL/ELT tools, such as dbt, Airflow, or Dagster; the named tools are examples, not individually required.\n- Experience building or maintaining BI reporting.\n- Experience developing scalable backend-heavy applications.\nPreferred, not mandatory:\n- Metabase experience is a plus.\n- Expert SQL and Python skills.\n- Experience with data modeling, warehouse architecture, and BI-oriented schema design.\n- Strong knowledge of statistics and experimentation.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "4+ years in a data engineering, data science, or full-stack data role.",
+        "source_quote": "4+ years in a data engineering, data science, or full-stack data role",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "SQL and Python skills.",
+        "source_quote": "Expert on SQL and Python (required)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with data modeling and data warehousing.",
+        "source_quote": "Experience with data modeling, warehouse architecture, and BI-oriented schema design",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Hands-on experience with ETL/ELT tools, such as dbt, Airflow, or Dagster; the named tools are examples, not individually required.",
+        "source_quote": "Hands-on experience with ETL/ELT tools (dbt, Airflow, Dagster, etc.)",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Experience building or maintaining BI reporting.",
+        "source_quote": "Experience building or maintaining BI reporting (Metabase a plus)",
+        "verification": "profile"
+      },
+      {
+        "id": "M6",
+        "requirement": "Experience developing scalable backend-heavy applications.",
+        "source_quote": "Experience developing scalable backend heavy applications",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Metabase experience is a plus.",
+        "source_quote": "Metabase a plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Expert SQL and Python skills.",
+        "source_quote": "Expert on SQL and Python (required)",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with data modeling, warehouse architecture, and BI-oriented schema design.",
+        "source_quote": "Experience with data modeling, warehouse architecture, and BI-oriented schema design",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Strong knowledge of statistics and experimentation.",
+        "source_quote": "Strong knowledge of statistics and experimentation",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco",
+        "OnSite",
+        "Based in SF or NYC"
+      ]
+    },
+    "soft_requirements": [],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "23d7bdd2594ecb6547710d5476e11ffcc3c96343d40f92406b3257620801e8b0",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:12.547327+00:00",
+    "response_id": "chatcmpl-ETyQdGJ0IBO4taIfR59OiHmhM6ZpJ",
+    "usage": {
+      "prompt_tokens": 1830,
+      "completion_tokens": 629,
+      "total_tokens": 2459,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 584,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 61,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Expert SQL and Python skills.",
+        "effective_requirement": "SQL and Python skills.",
+        "reason": "SQL and Python are commonly listed; the \"expert\" qualifier is not observable."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience with data modeling, warehouse architecture, and BI-oriented schema design.",
+        "effective_requirement": "Experience with data modeling and data warehousing.",
+        "reason": "Data modeling/warehousing is implied by data engineering; BI-oriented schema design detail is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Strong knowledge of statistics and experimentation.",
+        "source_quote": "Strong knowledge of statistics and experimentation",
+        "verification": "profile",
+        "reason": "Statistics/experimentation knowledge is rarely stated for data engineers."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "4+ years in a data engineering, data science, or full-stack data role",
+      "effective_requirement": "4+ years in a data engineering, data science, or full-stack data role.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "role_id": "473e40a9-5306-48f9-91ba-a0235322d001",
+  "snapshot_sha256": "d822c1b451826ecba38c8d00292cf27bfde3221061629620baa29adf8b10ee86",
+  "input_sha256": "d5539505bc51a195715f758fc2cf797f55b0ef0eedeb3ba6098afe73a1f8451e",
+  "rubric_sha256": "ed3d93d3a221f0fa2302d09191540c040144e52449c5c5cd96dfdbec18b9e8b4",
+  "rubric": {
+    "role_summary": "Investment associate helping build a San Francisco compute investing practice by sourcing opportunities, conducting diligence, developing investment theses, and supporting portfolio companies across compute hardware and software.",
+    "search_query": "Find candidates for this role:\nInvestment associate helping build a San Francisco compute investing practice by sourcing opportunities, conducting diligence, developing investment theses, and supporting portfolio companies across compute hardware and software.\nMandatory professional qualifications:\n- 2+ years of experience, including at least 1+ years in a production engineering role at a leading tech company, AI lab, or high-growth startup.\n- Computer Science degree or equivalent experience.\n- Experience working inside startups.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of experience, including at least 1+ years in a production engineering role at a leading tech company, AI lab, or high-growth startup.",
+        "source_quote": "2-4 years of experience with at least 1-2 years of experience in a production engineering role at a leading tech company, AI lab, or high-growth startup",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Computer Science degree or equivalent experience.",
+        "source_quote": "Computer Science degree or equivalent experience",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience working inside startups.",
+        "source_quote": "who has spent time inside startups in the past",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco, CA",
+        "Hybrid",
+        "Based in San Francisco, Hybrid in-office 3x/week",
+        "Must be available to work full-time in SF with periodic travel to NYC"
+      ]
+    },
+    "soft_requirements": [
+      "Genuine, self-directed curiosity about compute and learning velocity.",
+      "Deep connections to the San Francisco technical and AI scene.",
+      "Comfort operating with ambiguity and building process.",
+      "Down-to-earth, collaborative approach and ability to build trust quickly."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "d822c1b451826ecba38c8d00292cf27bfde3221061629620baa29adf8b10ee86",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:39.754382+00:00",
+    "response_id": "chatcmpl-ETySxGFhTsYUa73IA9CZYPCQkpTlW",
+    "usage": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 787,
+      "total_tokens": 2758,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 725,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 136,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Available to work full-time in San Francisco with periodic travel to NYC.",
+        "source_quote": "Must be available to work full-time in SF with periodic travel to NYC",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2-4 years of experience with at least 1-2 years of experience in a production engineering role at a leading tech company, AI lab, or high-growth startup",
+      "effective_requirement": "2+ years of experience, including at least 1+ years in a production engineering role at a leading tech company, AI lab, or high-growth startup.",
+      "kind": "mandatory"
+    }
+  ]
+}

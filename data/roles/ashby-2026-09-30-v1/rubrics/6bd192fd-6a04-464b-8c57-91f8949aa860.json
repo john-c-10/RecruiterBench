@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "role_id": "6bd192fd-6a04-464b-8c57-91f8949aa860",
+  "snapshot_sha256": "961d5f5e345a2dd21ddcca2b34e32f5372a3e54937b5f02f1bbb25ef40920766",
+  "input_sha256": "87d32d947f6f36ffba67a84dbc751a2a1893e35f1ae35a0ae26f0ae0f4de11ba",
+  "rubric_sha256": "9492492c8cb02e5e6c23c515a3b00e84140691bf4eb9059c0e1cdf6de0bcb1aa",
+  "rubric": {
+    "role_summary": "Revenue Operations Manager owning Salesforce data, go-to-market systems, forecasting, reporting, and scalable revenue processes across Business Development, Operations, and Finance.",
+    "search_query": "Find candidates for this role:\nRevenue Operations Manager owning Salesforce data, go-to-market systems, forecasting, reporting, and scalable revenue processes across Business Development, Operations, and Finance.\nMandatory professional qualifications:\n- 4+ years of experience in Revenue Operations, Sales Operations, GTM Systems, or a closely related role.\n- Hands-on Salesforce experience.\n- Experience with SQL, Excel/Sheets, or BI tools.\n- Experience owning or heavily supporting a forecasting cadence and pipeline reporting.\nPreferred, not mandatory:\n- Experience in B2B SaaS or defense tech.\n- Salesforce certification.\n- Hands-on Salesforce experience in administration, reporting, and data model design.\n- Analytical skills working with SQL, Excel/Sheets, and BI tools.\n- Familiarity with the broader revenue tech stack, including marketing automation, sales engagement, CPQ, BI, and data warehouse tools.\n- A track record of turning ambiguous problems into documented, scalable processes.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "4+ years of experience in Revenue Operations, Sales Operations, GTM Systems, or a closely related role.",
+        "source_quote": "4+ years of experience in Revenue Operations, Sales Operations, GTM Systems, or a closely related role",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on Salesforce experience.",
+        "source_quote": "Strong hands-on experience with Salesforce (administration, reporting, data model design)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with SQL, Excel/Sheets, or BI tools.",
+        "source_quote": "Solid analytical skills - comfortable working in SQL, Excel/Sheets, and BI tools (e.g., Looker, Tableau, Power BI).",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience owning or heavily supporting a forecasting cadence and pipeline reporting.",
+        "source_quote": "Experience owning or heavily supporting a forecasting cadence and pipeline reporting.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in B2B SaaS or defense tech.",
+        "source_quote": "ideally in B2B SaaS or defense tech",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Salesforce certification.",
+        "source_quote": "certification a plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Hands-on Salesforce experience in administration, reporting, and data model design.",
+        "source_quote": "Strong hands-on experience with Salesforce (administration, reporting, data model design)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Analytical skills working with SQL, Excel/Sheets, and BI tools.",
+        "source_quote": "Solid analytical skills - comfortable working in SQL, Excel/Sheets, and BI tools (e.g., Looker, Tableau, Power BI).",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Familiarity with the broader revenue tech stack, including marketing automation, sales engagement, CPQ, BI, and data warehouse tools.",
+        "source_quote": "Familiarity with the broader revenue tech stack (marketing automation, sales engagement, CPQ, BI, and data warehouse tools).",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "A track record of turning ambiguous problems into documented, scalable processes.",
+        "source_quote": "A track record of turning ambiguous, messy problems into documented, scalable processes.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York, NY",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Excellent written and verbal communication; ability to work cross-functionally and present to leadership.",
+      "Builder's mindset, bias toward action, and comfort prototyping without a perfect specification."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "961d5f5e345a2dd21ddcca2b34e32f5372a3e54937b5f02f1bbb25ef40920766",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:25.609287+00:00",
+    "response_id": "chatcmpl-ETyUg4H4g0aC2BlQyROVPCVkbEFEO",
+    "usage": {
+      "prompt_tokens": 2855,
+      "completion_tokens": 882,
+      "total_tokens": 3737,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1609,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on Salesforce experience in administration, reporting, and data model design.",
+        "effective_requirement": "Hands-on Salesforce experience.",
+        "reason": "Salesforce commonly listed; admin/data model specifics are not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Analytical skills working with SQL, Excel/Sheets, and BI tools.",
+        "effective_requirement": "Experience with SQL, Excel/Sheets, or BI tools.",
+        "reason": "Tools are commonly listed; requiring all of them is unrealistic."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with the broader revenue tech stack, including marketing automation, sales engagement, CPQ, BI, and data warehouse tools.",
+        "source_quote": "Familiarity with the broader revenue tech stack (marketing automation, sales engagement, CPQ, BI, and data warehouse tools).",
+        "verification": "profile",
+        "reason": "Broad tech-stack familiarity is rarely stated (0.98 strict fail)."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "A track record of turning ambiguous problems into documented, scalable processes.",
+        "source_quote": "A track record of turning ambiguous, messy problems into documented, scalable processes.",
+        "verification": "profile",
+        "reason": "Process-building track record is unstated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "4+ years of experience in Revenue Operations, Sales Operations, GTM Systems, or a closely related role",
+      "effective_requirement": "4+ years of experience in Revenue Operations, Sales Operations, GTM Systems, or a closely related role.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "role_id": "ed54c0d4-0b2c-464c-bcd0-844e0956583a",
+  "snapshot_sha256": "56a927238706e96999654e189a3a7be4d735024c795fe06483d8a2c8ffff5960",
+  "input_sha256": "5788584511b5624b0b400b4759edabafa138537168c74483de1724ca314524f4",
+  "rubric_sha256": "0c8417be8028bca9df8ef3274b65e54cb6b0ecd7d539cdc537afd1a235160771",
+  "rubric": {
+    "role_summary": "Onsite supply chain director in Stockton, California, leading integrated planning, logistics, and S&OP governance for a food business serving multiple distribution channels.",
+    "search_query": "Find candidates for this role:\nOnsite supply chain director in Stockton, California, leading integrated planning, logistics, and S&OP governance for a food business serving multiple distribution channels.\nMandatory professional qualifications:\n- Bachelor’s degree in Engineering, Supply Chain, Operations, or a related discipline.\n- 10+ years of progressive supply chain leadership experience in the FMCG or food processing industry.\n- Experience leading supply chain planning and logistics.\nPreferred, not mandatory:\n- MBA in operations.\n- Experience leading integrated planning, logistics, and S&OP governance.\n- Exposure to working capital optimization and multi-channel distribution environments.\n- Expertise in data-driven decision-making and scenario planning.\n- Leadership and stakeholder management across commercial, manufacturing, and finance functions.\nWork location and geographic eligibility:\nLocation: Greater Stockton, California area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s degree in Engineering, Supply Chain, Operations, or a related discipline.",
+        "source_quote": "Bachelor’s degree in Engineering, Supply Chain, Operations or related discipline; MBA in operations preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "10+ years of progressive supply chain leadership experience in the FMCG or food processing industry.",
+        "source_quote": "10-15 years of progressive supply chain leadership experience in FMCG or food processing industry.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience leading supply chain planning and logistics.",
+        "source_quote": "Proven experience leading integrated planning, logistics, and S&OP governance.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "MBA in operations.",
+        "source_quote": "MBA in operations preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience leading integrated planning, logistics, and S&OP governance.",
+        "source_quote": "Proven experience leading integrated planning, logistics, and S&OP governance.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Exposure to working capital optimization and multi-channel distribution environments.",
+        "source_quote": "Strong exposure to working capital optimization and multi-channel distribution environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Expertise in data-driven decision-making and scenario planning.",
+        "source_quote": "Strong analytical capability with expertise in data-driven decision-making and scenario planning.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Leadership and stakeholder management across commercial, manufacturing, and finance functions.",
+        "source_quote": "Proven leadership and stakeholder management skills across commercial, manufacturing, and finance functions.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Stockton, California area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Stockton, California area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Stockton, California",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Strong end-to-end supply chain orchestration capability with strategic and operational depth.",
+      "Strong analytical capability.",
+      "Ability to manage complexity in dynamic, multi-channel environments.",
+      "Strong financial acumen with focus on working capital and cost optimization."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "56a927238706e96999654e189a3a7be4d735024c795fe06483d8a2c8ffff5960",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:29.462767+00:00",
+    "response_id": "chatcmpl-ETyTlMAV8xk5bZLWXJxBiqACLUQ1O",
+    "usage": {
+      "prompt_tokens": 2607,
+      "completion_tokens": 896,
+      "total_tokens": 3503,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1361,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 88,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Employment eligibility subject to E-Verify confirmation.",
+        "source_quote": "Kevin's Natural Foods uses E-verify to confirm employment eligibility.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience leading integrated planning, logistics, and S&OP governance.",
+        "effective_requirement": "Experience leading supply chain planning and logistics.",
+        "reason": "Planning/logistics leadership is implied by supply chain director titles; S&OP governance specifics are not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Exposure to working capital optimization and multi-channel distribution environments.",
+        "source_quote": "Strong exposure to working capital optimization and multi-channel distribution environments.",
+        "verification": "profile",
+        "reason": "Working-capital optimization exposure is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Expertise in data-driven decision-making and scenario planning.",
+        "source_quote": "Strong analytical capability with expertise in data-driven decision-making and scenario planning.",
+        "verification": "profile",
+        "reason": "Data-driven decision-making is a soft-skill claim."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Leadership and stakeholder management across commercial, manufacturing, and finance functions.",
+        "source_quote": "Proven leadership and stakeholder management skills across commercial, manufacturing, and finance functions.",
+        "verification": "profile",
+        "reason": "Cross-functional stakeholder management is a soft-skill claim; leadership is covered by M2."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "10-15 years of progressive supply chain leadership experience in FMCG or food processing industry.",
+      "effective_requirement": "10+ years of progressive supply chain leadership experience in the FMCG or food processing industry.",
+      "kind": "mandatory"
+    }
+  ]
+}

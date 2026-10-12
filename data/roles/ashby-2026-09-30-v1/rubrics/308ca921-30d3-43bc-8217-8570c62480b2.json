@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "role_id": "308ca921-30d3-43bc-8217-8570c62480b2",
+  "snapshot_sha256": "652d4c6abb556ac0e2257d1cbcf0321373a29849f2fd18ad5dd205492d5ac956",
+  "input_sha256": "8406bae1680a367caad9abf5c755a434ab93fc6a63c15ccab4b410f06ce68a7b",
+  "rubric_sha256": "38e21e15f51486a6ec66061d1651414f859b5a3ad65d158d114990e75bd00559",
+  "rubric": {
+    "role_summary": "ASIC architect defining silicon and system microarchitecture for a custom AI inference accelerator, including workload-to-hardware translation, performance modeling, and hardware/software co-design.",
+    "search_query": "Find candidates for this role:\nASIC architect defining silicon and system microarchitecture for a custom AI inference accelerator, including workload-to-hardware translation, performance modeling, and hardware/software co-design.\nMandatory professional qualifications:\n- Degree in Electrical Engineering, Computer Engineering, or Computer Science, or equivalent work experience.\n- Substantial experience architecting or microarchitecting high-performance digital systems, such as AI accelerators, compute engines, or similarly complex logic, with responsibility for structures inside a chip.\n- Proficiency in Python or C++ plus familiarity with SystemVerilog or equivalent RTL.\nPreferred, not mandatory:\n- Ability to translate algorithm-level workload analysis into hardware specifications, including datapath, pipeline, and area/power decisions.\n- Experience using cycle-accurate or analytical models to inform architecture decisions before RTL exists.\n- Familiarity with inference quantization and reduced-precision approaches and their hardware implementation implications.\n- Experience writing microarchitecture specifications and working closely with RTL engineers through implementation.\n- Proficiency in Python or C++ for performance modeling and analysis, plus familiarity with SystemVerilog or equivalent RTL.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Degree in Electrical Engineering, Computer Engineering, or Computer Science, or equivalent work experience.",
+        "source_quote": "A degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent work experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Substantial experience architecting or microarchitecting high-performance digital systems, such as AI accelerators, compute engines, or similarly complex logic, with responsibility for structures inside a chip.",
+        "source_quote": "Substantial experience in architecture or microarchitecture of high-performance digital systems: AI accelerators, compute engines, or similarly complex logic. You have shaped and directed the structures inside a chip, not just consumed them from the outside.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Proficiency in Python or C++ plus familiarity with SystemVerilog or equivalent RTL.",
+        "source_quote": "Proficiency in Python or C++ for performance modeling and analysis, and familiarity with SystemVerilog or equivalent RTL.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Ability to translate algorithm-level workload analysis into hardware specifications, including datapath, pipeline, and area/power decisions.",
+        "source_quote": "Fluency moving between algorithm-level analysis and hardware specification. You can read a profile of a workload and translate it into datapath widths, pipeline stages, and area/power estimates without losing the thread on either side.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience using cycle-accurate or analytical models to inform architecture decisions before RTL exists.",
+        "source_quote": "Experience with simulation-driven architecture. You have used cycle-accurate or analytical models to make and defend design decisions before RTL exists, and you know which questions each tool can answer and which it cannot.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Familiarity with inference quantization and reduced-precision approaches and their hardware implementation implications.",
+        "source_quote": "Familiarity with quantization and reduced-precision approaches for inference and their implementation implications.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience writing microarchitecture specifications and working closely with RTL engineers through implementation.",
+        "source_quote": "Experience writing microarchitecture specifications and working closely with RTL engineers through implementation.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Proficiency in Python or C++ for performance modeling and analysis, plus familiarity with SystemVerilog or equivalent RTL.",
+        "source_quote": "Proficiency in Python or C++ for performance modeling and analysis, and familiarity with SystemVerilog or equivalent RTL.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Silicon Valley",
+        "London",
+        "New York City",
+        "Hybrid",
+        "Silicon Valley (Mountain View)"
+      ]
+    },
+    "soft_requirements": [
+      "Comfort working while the architecture is actively being discovered.",
+      "Ability to defend design decisions and communicate architectural trade-offs."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "652d4c6abb556ac0e2257d1cbcf0321373a29849f2fd18ad5dd205492d5ac956",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:39.595390+00:00",
+    "response_id": "chatcmpl-ETyR1fBSV6iMYmDg8bTd4MkItgwv9",
+    "usage": {
+      "prompt_tokens": 2500,
+      "completion_tokens": 998,
+      "total_tokens": 3498,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1254,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Proficiency in Python or C++ for performance modeling and analysis, plus familiarity with SystemVerilog or equivalent RTL.",
+        "effective_requirement": "Proficiency in Python or C++ plus familiarity with SystemVerilog or equivalent RTL.",
+        "reason": "Languages are commonly listed; the performance-modeling usage context is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to translate algorithm-level workload analysis into hardware specifications, including datapath, pipeline, and area/power decisions.",
+        "source_quote": "Fluency moving between algorithm-level analysis and hardware specification. You can read a profile of a workload and translate it into datapath widths, pipeline stages, and area/power estimates without losing the thread on either side.",
+        "verification": "profile",
+        "reason": "Translating workload analysis into specs is a specific practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using cycle-accurate or analytical models to inform architecture decisions before RTL exists.",
+        "source_quote": "Experience with simulation-driven architecture. You have used cycle-accurate or analytical models to make and defend design decisions before RTL exists, and you know which questions each tool can answer and which it cannot.",
+        "verification": "profile",
+        "reason": "Pre-RTL modeling methodology is rarely stated on profiles."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with inference quantization and reduced-precision approaches and their hardware implementation implications.",
+        "source_quote": "Familiarity with quantization and reduced-precision approaches for inference and their implementation implications.",
+        "verification": "profile",
+        "reason": "Quantization hardware implications are a niche knowledge area rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience writing microarchitecture specifications and working closely with RTL engineers through implementation.",
+        "source_quote": "Experience writing microarchitecture specifications and working closely with RTL engineers through implementation.",
+        "verification": "profile",
+        "reason": "Writing specs and working with RTL engineers is a process detail rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "role_id": "1ab0850a-50e2-4853-8fd7-c05e9a36c20f",
+  "snapshot_sha256": "c085adde5259a186802be7c485756d2ed2633dfe35438fa87ccff3f1ab589520",
+  "input_sha256": "581020a3f4d0468d08404609d1b74d6e5ee45ca21c50f6f539091303adc7b29e",
+  "rubric_sha256": "e28e7b03f4a1db5d2a913d2a74b346df424c5c844135e27b3656267ced067152",
+  "rubric": {
+    "role_summary": "Principal-level experimental plasma scientist leading the design, deployment, commissioning, and use of plasma diagnostics for fusion generators.",
+    "search_query": "Find candidates for this role:\nPrincipal-level experimental plasma scientist leading the design, deployment, commissioning, and use of plasma diagnostics for fusion generators.\nMandatory professional qualifications:\n- Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline.\n- 10+ years of hands-on laboratory experience with plasma systems.\nPreferred, not mandatory:\n- Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline, with a focus on plasma science, diagnostics, or high-vacuum instrumentation.\n- 10+ years in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure.\n- Demonstrated use of diagnostic measurements to evaluate plasma parameters such as density, temperature, and current profiles, directly influencing system improvements. The named measurement methods are examples, not individually required.\n- Deep expertise in multiple areas of plasma diagnostics and fusion engineering, at an independent subject-matter-expert level.\nWork location and geographic eligibility:\nLocation: Greater Seattle area, Washington. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline.",
+        "source_quote": "Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline, with a focus on plasma science, diagnostics, or high-vacuum instrumentation",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "10+ years of hands-on laboratory experience with plasma systems.",
+        "source_quote": "10+ years of experience working in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline, with a focus on plasma science, diagnostics, or high-vacuum instrumentation.",
+        "source_quote": "Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline, with a focus on plasma science, diagnostics, or high-vacuum instrumentation",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "10+ years in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure.",
+        "source_quote": "10+ years of experience working in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Demonstrated use of diagnostic measurements to evaluate plasma parameters such as density, temperature, and current profiles, directly influencing system improvements. The named measurement methods are examples, not individually required.",
+        "source_quote": "Demonstrated track record using diagnostic measurements (e.g., interferometry, spectroscopy, Langmuir probes, magnetic coils, electrostatic diagnostics) to evaluate plasma parameters such as density, temperature, and current profiles, directly influencing system improvements",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Deep expertise in multiple areas of plasma diagnostics and fusion engineering, at an independent subject-matter-expert level.",
+        "source_quote": "Deep expertise and unique domain knowledge in multiple areas of plasma diagnostics and fusion engineering. Recognized as a subject matter expert who operates independently",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Seattle area, Washington. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Seattle area, Washington"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Everett, WA",
+        "OnSite",
+        "This is an onsite role that reports directly to our Director of Plasma and Nuclear Science at our Everett, WA office."
+      ]
+    },
+    "soft_requirements": [],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "c085adde5259a186802be7c485756d2ed2633dfe35438fa87ccff3f1ab589520",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:33.980860+00:00",
+    "response_id": "chatcmpl-ETyQyIyqbQ2XY48mSeN1ZDDKJGKdW",
+    "usage": {
+      "prompt_tokens": 2147,
+      "completion_tokens": 605,
+      "total_tokens": 2752,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 901,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 23,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline, with a focus on plasma science, diagnostics, or high-vacuum instrumentation.",
+        "effective_requirement": "Ph.D. in physics, electrical engineering, aerospace engineering, or a related discipline.",
+        "reason": "PhD and field are observable; the specific plasma/UHV focus is often not stated in degree fields."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "10+ years in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure.",
+        "effective_requirement": "10+ years of hands-on laboratory experience with plasma systems.",
+        "reason": "Years of plasma lab work is the core identity; UHV and generation specifics are rarely itemized (0.99 strict fail)."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Demonstrated use of diagnostic measurements to evaluate plasma parameters such as density, temperature, and current profiles, directly influencing system improvements. The named measurement methods are examples, not individually required.",
+        "source_quote": "Demonstrated track record using diagnostic measurements (e.g., interferometry, spectroscopy, Langmuir probes, magnetic coils, electrostatic diagnostics) to evaluate plasma parameters such as density, temperature, and current profiles, directly influencing system improvements",
+        "verification": "profile",
+        "reason": "Using diagnostic measurements to drive system improvements is a specific practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Deep expertise in multiple areas of plasma diagnostics and fusion engineering, at an independent subject-matter-expert level.",
+        "source_quote": "Deep expertise and unique domain knowledge in multiple areas of plasma diagnostics and fusion engineering. Recognized as a subject matter expert who operates independently",
+        "verification": "profile",
+        "reason": "Multi-area SME-level depth is a qualifier not observable on profiles."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "10+ years of experience working in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure",
+      "effective_requirement": "10+ years of hands-on laboratory experience with plasma systems.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P2",
+      "source_quote": "10+ years of experience working in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure",
+      "effective_requirement": "10+ years in advanced laboratory environments, with extensive hands-on work involving plasma generation, plasma systems, and UHV vacuum infrastructure.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

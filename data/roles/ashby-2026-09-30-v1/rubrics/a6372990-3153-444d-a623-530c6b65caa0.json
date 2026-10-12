@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "role_id": "a6372990-3153-444d-a623-530c6b65caa0",
+  "snapshot_sha256": "d01657e91a5a5184381384f3c330cdaec3decc5039fcaa10536df33b8eb3db00",
+  "input_sha256": "600c260c42228110576bd685c28ac748e0bfe2933a7ff10bca1bc7bb8336af53",
+  "rubric_sha256": "aefb5490376fe34d76b046e0b039505eaef93c21389a11420e2175275cc25aca",
+  "rubric": {
+    "role_summary": "Founding CTO for a physical-AI platform that combines physics-based models, sensor data, and ML to improve process-plant operations. The role owns technical direction, early deployments, platform architecture, and eventual engineering-team development.",
+    "search_query": "Find candidates for this role:\nFounding CTO for a physical-AI platform that combines physics-based models, sensor data, and ML to improve process-plant operations. The role owns technical direction, early deployments, platform architecture, and eventual engineering-team development.\nMandatory professional qualifications:\n- Hands-on machine learning expertise in physics-informed models, time-series, reinforcement learning, or agentic systems.\n- Experience deploying ML products to production.\nPreferred, not mandatory:\n- Prior experience working in or alongside process industries.\n- Hands-on understanding of industrial data stacks, data compliance, and industrial safety frameworks, including the listed examples.\n- Deep ML expertise in at least two of physics-informed models, time-series, reinforcement learning, or agentic systems.\n- Experience turning dirty data into reliable training sets through sensor data curation, plant-graph contextualisation, and integration with semi-structured records.\n- Experience leveraging agents, automations, and AI workflows.\n- Experience deploying ML products in messy, real-world environments.\n- Understanding of commissioning, safety constraints, and human-in-the-loop workflows.\nWork location and geographic eligibility:\nLocation: Europe (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Hands-on machine learning expertise in physics-informed models, time-series, reinforcement learning, or agentic systems.",
+        "source_quote": "Deep ML expertise across at least two of physics-informed models, time-series, reinforcement learning, or agentic systems",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience deploying ML products to production.",
+        "source_quote": "You have deployed ML products in messy, real-world environments.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Prior experience working in or alongside process industries.",
+        "source_quote": "The ideal candidate will have prior experience working in or alongside process industries",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Hands-on understanding of industrial data stacks, data compliance, and industrial safety frameworks, including the listed examples.",
+        "source_quote": "a hands-on understanding of industrial data stacks (OPC UA / SCADA / MES / ERP / historians), data compliance (GDPR, SOC 2, ISO 27001) and industrial safety frameworks (IEC 61508, ATEX, GxP).",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Deep ML expertise in at least two of physics-informed models, time-series, reinforcement learning, or agentic systems.",
+        "source_quote": "Deep ML expertise across at least two of physics-informed models, time-series, reinforcement learning, or agentic systems",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience turning dirty data into reliable training sets through sensor data curation, plant-graph contextualisation, and integration with semi-structured records.",
+        "source_quote": "Comfortable turning dirty data into reliable training sets through sensor data curation, plant-graph contextualisation, and integration with semi-structured records.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience leveraging agents, automations, and AI workflows.",
+        "source_quote": "leveraging agents, automations, and AI workflows",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience deploying ML products in messy, real-world environments.",
+        "source_quote": "You have deployed ML products in messy, real-world environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Understanding of commissioning, safety constraints, and human-in-the-loop workflows.",
+        "source_quote": "You understand commissioning, safety constraints, and human-in-the-loop workflows.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Europe (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "Europe"
+      ],
+      "remote_scope": "Europe",
+      "relocation": "offered",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Zurich",
+        "Paris",
+        "Location: We are primarily seeking candidates based in Europe, with a preference for France or Switzerland, with the ability to travel to project sites across the region when necessary.",
+        "Weekly check-ins, work sessions in our Paris HQ (or remote), and continuous peer learning with other programme participants",
+        "Founder visa sponsorship if you wish to relocate to France. Remote participation would be a challenge, but we're open to finding different partnership formats."
+      ]
+    },
+    "soft_requirements": [
+      "Judgement to choose the right ML tool rather than the fanciest.",
+      "Entrepreneurial mindset, motivation to improve industrial process-plant operations, and willingness to take ownership in a co-founder role.",
+      "Ability to turn ambiguous problems into a technical vision and operational reality.",
+      "Readiness to drive an AI-native culture as the company scales."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "d01657e91a5a5184381384f3c330cdaec3decc5039fcaa10536df33b8eb3db00",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:54.747879+00:00",
+    "response_id": "chatcmpl-ETyV3ZYiHKEsT6DtSPnNwtARBxF2v",
+    "usage": {
+      "prompt_tokens": 2969,
+      "completion_tokens": 1247,
+      "total_tokens": 4216,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1723,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 97,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Primarily seeking candidates based in Europe."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to travel to project sites across the region when necessary.",
+        "source_quote": "with the ability to travel to project sites across the region when necessary.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Deep ML expertise in at least two of physics-informed models, time-series, reinforcement learning, or agentic systems.",
+        "effective_requirement": "Hands-on machine learning expertise in physics-informed models, time-series, reinforcement learning, or agentic systems.",
+        "reason": "ML expertise in one of the areas is observable; depth in two is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience deploying ML products in messy, real-world environments.",
+        "effective_requirement": "Experience deploying ML products to production.",
+        "reason": "Production ML deployment is observable; messy-environment qualifier is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience turning dirty data into reliable training sets through sensor data curation, plant-graph contextualisation, and integration with semi-structured records.",
+        "source_quote": "Comfortable turning dirty data into reliable training sets through sensor data curation, plant-graph contextualisation, and integration with semi-structured records.",
+        "verification": "profile",
+        "reason": "Specific data-curation practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience leveraging agents, automations, and AI workflows.",
+        "source_quote": "leveraging agents, automations, and AI workflows",
+        "verification": "profile",
+        "reason": "Use of agents/automations is a practice rarely stated by ML candidates."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Understanding of commissioning, safety constraints, and human-in-the-loop workflows.",
+        "source_quote": "You understand commissioning, safety constraints, and human-in-the-loop workflows.",
+        "verification": "profile",
+        "reason": "Industrial commissioning/safety knowledge is niche and rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

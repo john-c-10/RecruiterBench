@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "role_id": "e141ca3d-2502-478a-8f35-3a2e0a9b6a12",
+  "snapshot_sha256": "459025e8f3c8b6bbedbd075de94006bc477058722c967d540487ebc14642242e",
+  "input_sha256": "bcc4ec8d55ed99ae17ff4b2a104da9f8b21a163f15b98b76b0b8e978f3c0bb69",
+  "rubric_sha256": "f4c2bc6ecf317a731cd7e39aa407d4c9d387b40c021ae3d6df1380274561eaf5",
+  "rubric": {
+    "role_summary": "Early full-stack product engineering role building AI-powered media monitoring and analytics tools, with responsibility for architecture, production delivery, and technical direction.",
+    "search_query": "Find candidates for this role:\nEarly full-stack product engineering role building AI-powered media monitoring and analytics tools, with responsibility for architecture, production delivery, and technical direction.\nMandatory professional qualifications:\n- 2+ years of relevant engineering experience at tech and product-driven companies.\n- Proficiency with web technologies; the named technologies are examples, not an all-technologies requirement.\n- Deep knowledge and practical experience with cloud-based services, containerization, and API development.\nExplicit disqualifiers:\n- Background primarily in firmware, embedded systems, hardware engineering, networking, or infrastructure/DevOps is described as probably not the right fit.\nPreferred, not mandatory:\n- Experience with LLM fine-tuning, RAG, RLHF, or eval pipelines.\n- Computer vision or multimodal model experience involving audio, video, or image.\n- Experience with semantic search, vector databases, or meaning-aware retrieval.\n- Familiarity with web scraping frameworks and different types of API integrations.\n- Comfort with asynchronous workflows, rate-limiting, and distributed systems.\n- Startup founder or early-stage experience.\n- Experience taking systems from zero to production and owning their full lifecycle.\n- Experience optimizing data architectures for performance and cost.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of relevant engineering experience at tech and product-driven companies.",
+        "source_quote": "2–10+ years of relevant engineering experience at tech and product-driven companies.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Proficiency with web technologies; the named technologies are examples, not an all-technologies requirement.",
+        "source_quote": "Proficiency with web technologies (Next.js, JavaScript/TypeScript, React, etc.)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Deep knowledge and practical experience with cloud-based services, containerization, and API development.",
+        "source_quote": "Deep knowledge and practical experience with cloud-based services, containerization, and API development.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [
+      {
+        "id": "D1",
+        "requirement": "Background primarily in firmware, embedded systems, hardware engineering, networking, or infrastructure/DevOps is described as probably not the right fit.",
+        "source_quote": "This probably isn't the right fit if your background is primarily in firmware, embedded systems, hardware engineering, networking, or infrastructure/DevOps.",
+        "verification": "profile"
+      }
+    ],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience with LLM fine-tuning, RAG, RLHF, or eval pipelines.",
+        "source_quote": "LLM fine-tuning, RAG, RLHF, or eval pipelines",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Computer vision or multimodal model experience involving audio, video, or image.",
+        "source_quote": "Computer vision or multimodal model experience (audio, video, image)",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with semantic search, vector databases, or meaning-aware retrieval.",
+        "source_quote": "Semantic search, vector databases, or meaning-aware retrieval",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with web scraping frameworks and different types of API integrations.",
+        "source_quote": "Familiarity with web scraping frameworks (Playwright, Puppeteer) and different types of API integrations (REST, GraphQL)",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Comfort with asynchronous workflows, rate-limiting, and distributed systems.",
+        "source_quote": "Comfort with asynchronous workflows, rate-limiting, and distributed systems",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Startup founder or early-stage experience.",
+        "source_quote": "Startup founder or early-stage experience is a huge plus.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience taking systems from zero to production and owning their full lifecycle.",
+        "source_quote": "You've taken systems from zero to production and owned the full lifecycle.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience optimizing data architectures for performance and cost.",
+        "source_quote": "Experience optimizing data architectures for performance and cost.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "United States",
+        "Remote"
+      ]
+    },
+    "soft_requirements": [
+      "Excitement to build quickly, ship, and iterate.",
+      "Ownership and initiative when something is broken or unclear.",
+      "Comfort with ambiguity and clear communication of decisions.",
+      "Strong product sense and bias for action.",
+      "Potential to grow into engineering leadership."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "459025e8f3c8b6bbedbd075de94006bc477058722c967d540487ebc14642242e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:58.904277+00:00",
+    "response_id": "chatcmpl-ETyVAj8DBgdYDFlvuNrKahO1tvkqO",
+    "usage": {
+      "prompt_tokens": 2460,
+      "completion_tokens": 1156,
+      "total_tokens": 3616,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1214,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 67,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience taking systems from zero to production and owning their full lifecycle.",
+        "source_quote": "You've taken systems from zero to production and owned the full lifecycle.",
+        "verification": "profile",
+        "reason": "Zero-to-production lifecycle ownership is a practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience optimizing data architectures for performance and cost.",
+        "source_quote": "Experience optimizing data architectures for performance and cost.",
+        "verification": "profile",
+        "reason": "Optimization outcome rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2–10+ years of relevant engineering experience at tech and product-driven companies.",
+      "effective_requirement": "2+ years of relevant engineering experience at tech and product-driven companies.",
+      "kind": "mandatory"
+    }
+  ]
+}

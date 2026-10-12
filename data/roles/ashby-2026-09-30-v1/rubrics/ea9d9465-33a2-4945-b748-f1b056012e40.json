@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "role_id": "ea9d9465-33a2-4945-b748-f1b056012e40",
+  "snapshot_sha256": "7c2d39905e388737875fceaef096537a7696c4191044be7a222d2c0f144154fa",
+  "input_sha256": "14ab9772188ca87c05047a3b242753ab00dbb279af874ba2f8b697bc52d60604",
+  "rubric_sha256": "667542d4892ff14f339591344dbe4d7d9d69d96c1324f87274d2af63389f2f24",
+  "rubric": {
+    "role_summary": "Senior client delivery leader for a North American utility technology and business-operations transformation, overseeing an enterprise implementation, cross-functional teams, and executive client relationships.",
+    "search_query": "Find candidates for this role:\nSenior client delivery leader for a North American utility technology and business-operations transformation, overseeing an enterprise implementation, cross-functional teams, and executive client relationships.\nMandatory professional qualifications:\n- Extensive experience in regulated utilities.\n- Experience leading enterprise-level technology implementations or business transformations.\n- Experience leading implementation teams.\nPreferred, not mandatory:\n- Regulated-utilities experience in the North American market.\n- Enterprise implementation and business-operations transformation experience in utilities or similar industries, such as telecom or the public sector.\n- Strong experience leading large, enterprise-level technology implementations and significant business-operations transformations.\n- Experience working with C-suite clients on strategic conversations, negotiations, and business-transformation advice.\n- Hands-on leadership of global implementation teams spanning implementation, product, data, engineering, change management, and enablement.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Extensive experience in regulated utilities.",
+        "source_quote": "Extensive experience in Regulated Utilities (ideally in the North American market)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience leading enterprise-level technology implementations or business transformations.",
+        "source_quote": "Strong experience leading large, enterprise-level technology implementations and the significant transformation of business operations , ideally in utilities or similar industries (e.g. telecom, public sector)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience leading implementation teams.",
+        "source_quote": "Hands-on leader of global implementation teams consisting of experts representing implementation, product, data, engineering, change management, and enablement",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Regulated-utilities experience in the North American market.",
+        "source_quote": "Extensive experience in Regulated Utilities (ideally in the North American market)",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Enterprise implementation and business-operations transformation experience in utilities or similar industries, such as telecom or the public sector.",
+        "source_quote": "ideally in utilities or similar industries (e.g. telecom, public sector)",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Strong experience leading large, enterprise-level technology implementations and significant business-operations transformations.",
+        "source_quote": "Strong experience leading large, enterprise-level technology implementations and the significant transformation of business operations , ideally in utilities or similar industries (e.g. telecom, public sector)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience working with C-suite clients on strategic conversations, negotiations, and business-transformation advice.",
+        "source_quote": "Proven experience with C-suite clients, leading strategic conversations, negotiating win-wins, and advising on business transformation",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Hands-on leadership of global implementation teams spanning implementation, product, data, engineering, change management, and enablement.",
+        "source_quote": "Hands-on leader of global implementation teams consisting of experts representing implementation, product, data, engineering, change management, and enablement",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Problem-solving and focusing conversations on what matters.",
+      "Understanding client success and balancing client needs without always saying yes.",
+      "Teamwork across national and global teams.",
+      "Communication, facilitation, and executive presence.",
+      "Client and quality focus; building peer-level customer relationships.",
+      "Motivation to help clients, interest in technology, and commitment to sustainability.",
+      "Open-mindedness, adaptability, confident decision-making, supportiveness, approachability, inclusiveness, and resilience.",
+      "Servant leadership and a collaborative, low-ego approach."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "7c2d39905e388737875fceaef096537a7696c4191044be7a222d2c0f144154fa",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:35.705547+00:00",
+    "response_id": "chatcmpl-ETyRtaC9NpFFARSQeEMawiU2DQ461",
+    "usage": {
+      "prompt_tokens": 3795,
+      "completion_tokens": 1080,
+      "total_tokens": 4875,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 2549,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 54,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Availability for frequent travel to build face-to-face relationships with clients and internal teams.",
+        "source_quote": "Mobile - You will be expected to invest in face-to-face relationship building with our clients and internal teams. Frequent travel will be expected.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Right to work in the country of application at the time of application.",
+        "source_quote": "applicants must have the right to work in the country that they're applying to, at the time of application",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "red_flags",
+        "requirement": "Requires visa sponsorship for this position, which the employer cannot offer.",
+        "source_quote": "we are unable to offer visa sponsorship for this position",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Strong experience leading large, enterprise-level technology implementations and significant business-operations transformations.",
+        "effective_requirement": "Experience leading enterprise-level technology implementations or business transformations.",
+        "reason": "Implementation leadership is observable; \"strong\"/\"significant\" qualifiers and conjunction are not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on leadership of global implementation teams spanning implementation, product, data, engineering, change management, and enablement.",
+        "effective_requirement": "Experience leading implementation teams.",
+        "reason": "Leadership of implementation teams is implied by titles; global multi-function span is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience working with C-suite clients on strategic conversations, negotiations, and business-transformation advice.",
+        "source_quote": "Proven experience with C-suite clients, leading strategic conversations, negotiating win-wins, and advising on business transformation",
+        "verification": "profile",
+        "reason": "C-suite advisory interactions are rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "role_id": "88cb74a4-bc28-40b1-b792-d3041e3e17d3",
+  "snapshot_sha256": "f9db963dc0622cfa35fe7c80f4e6ba5533e450f19dda0fa650b6cd008aac98a4",
+  "input_sha256": "212ecddc9a69a8572f85a300959ff957c1fe28810ee597b27a54cc7fffc90154",
+  "rubric_sha256": "c9fdb8bddc0e0118ba5f6c11ff263303d063a0733be3604e203df63c1ab45a3c",
+  "rubric": {
+    "role_summary": "Senior network infrastructure engineering role building and operating a cloud platform’s networking stack, with a focus on traffic routing, load balancing, Kubernetes and Linux networking, and reliability at scale.",
+    "search_query": "Find candidates for this role:\nSenior network infrastructure engineering role building and operating a cloud platform’s networking stack, with a focus on traffic routing, load balancing, Kubernetes and Linux networking, and reliability at scale.\nMandatory professional qualifications:\n- At least 6 years of experience building and operating large-scale networking or infrastructure systems.\n- Experience with Kubernetes or container networking.\n- Experience with Linux networking in production environments.\n- Experience building and operating traffic routing systems at scale.\n- Experience with distributed systems.\nPreferred, not mandatory:\n- Experience with eBPF or advanced Linux kernel networking.\n- Experience developing systems in Go or similar languages that interact with low-level OS and networking primitives.\n- Experience with Kubernetes networking internals or similar container networking technology.\n- Experience with Linux networking internals in production environments.\n- Strong experience designing, debugging, and operating distributed systems.\n- Experience planning and executing high-risk changes with minimal downtime.\nWork location and geographic eligibility:\nLocation: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least 6 years of experience building and operating large-scale networking or infrastructure systems.",
+        "source_quote": "At least 6 years of experience building and operating large-scale networking or infrastructure systems.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience with Kubernetes or container networking.",
+        "source_quote": "Experience with Kubernetes networking internals (e.g. kube-proxy, CNI plugins, service routing) or similar container networking technology.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with Linux networking in production environments.",
+        "source_quote": "Experience with Linux networking internals (e.g. routing, netfilter/iptables/nftables, conntrack) in production environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience building and operating traffic routing systems at scale.",
+        "source_quote": "Experience building and operating traffic routing systems (e.g. load balancers, ingress, proxies) at scale.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Experience with distributed systems.",
+        "source_quote": "Strong experience designing, debugging, and operating distributed systems.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience with eBPF or advanced Linux kernel networking.",
+        "source_quote": "Experience with eBPF or advanced Linux kernel networking.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience developing systems in Go or similar languages that interact with low-level OS and networking primitives.",
+        "source_quote": "Experience developing systems in Go or similar languages that interact with low-level OS and networking primitives.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with Kubernetes networking internals or similar container networking technology.",
+        "source_quote": "Experience with Kubernetes networking internals (e.g. kube-proxy, CNI plugins, service routing) or similar container networking technology.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience with Linux networking internals in production environments.",
+        "source_quote": "Experience with Linux networking internals (e.g. routing, netfilter/iptables/nftables, conntrack) in production environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Strong experience designing, debugging, and operating distributed systems.",
+        "source_quote": "Strong experience designing, debugging, and operating distributed systems.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience planning and executing high-risk changes with minimal downtime.",
+        "source_quote": "Experience planning and executing high-risk changes with minimal downtime.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States",
+        "Canada"
+      ],
+      "remote_scope": "United States OR Canada",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote: United States",
+        "San Francisco HQ",
+        "Remote: Canada"
+      ]
+    },
+    "soft_requirements": [
+      "High integrity, humility, and drive to learn.",
+      "Ability to engage in reasoned discussions, continuous feedback, mutual trust, and respectful debate."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "f9db963dc0622cfa35fe7c80f4e6ba5533e450f19dda0fa650b6cd008aac98a4",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:22.077554+00:00",
+    "response_id": "chatcmpl-ETyQkv4PbOGHeMS0YB0exDnLS62jG",
+    "usage": {
+      "prompt_tokens": 3101,
+      "completion_tokens": 815,
+      "total_tokens": 3916,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1855,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote work is offered; the remote eligibility region replaces the office alternatives."
+    },
+    "removed_criteria": [
+      {
+        "field": "red_flags",
+        "requirement": "Applicants requiring sponsorship must receive business authorization; the position is generally not eligible for new visa sponsorship, although existing visa transfers may be sponsored at the business’s discretion.",
+        "source_quote": "This position is generally not eligible for new visa sponsorship. At Render's discretion, the business may sponsor existing visa transfers. Applicants who require sponsorship must receive business authorization.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience with Kubernetes networking internals or similar container networking technology.",
+        "effective_requirement": "Experience with Kubernetes or container networking.",
+        "reason": "Kubernetes/container networking is commonly listed; internals depth is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience with Linux networking internals in production environments.",
+        "effective_requirement": "Experience with Linux networking in production environments.",
+        "reason": "Production Linux networking is implied by network infrastructure roles; internals depth is rarely stated (0.9 strict fail)."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Strong experience designing, debugging, and operating distributed systems.",
+        "effective_requirement": "Experience with distributed systems.",
+        "reason": "Distributed systems experience is implied by infra roles; the strength qualifier is not observable."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience planning and executing high-risk changes with minimal downtime.",
+        "source_quote": "Experience planning and executing high-risk changes with minimal downtime.",
+        "verification": "profile",
+        "reason": "Executing high-risk changes with minimal downtime is a practice profiles rarely state."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "At least 6 years of experience building and operating large-scale networking or infrastructure systems.",
+      "effective_requirement": "At least 6 years of experience building and operating large-scale networking or infrastructure systems.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "role_id": "494aacf9-0fe5-45ec-ad21-87bfe82bd35f",
+  "snapshot_sha256": "0398e0185c193154d5735c540d9d9b68065615898b90ed429466430050c1f272",
+  "input_sha256": "4509f75ee19159186bcec585bb1738d402656c2b73c1bf56e2ee64dfb7646b76",
+  "rubric_sha256": "1c07aa16498430113af8519f1f1e237e30c73a6a23cc34f3da592e3f4a2678b2",
+  "rubric": {
+    "role_summary": "Correspondent banking compliance role focused on onboarding international bank partners, assessing country and political risk, designing diligence and monitoring processes, and conducting partner reviews.",
+    "search_query": "Find candidates for this role:\nCorrespondent banking compliance role focused on onboarding international bank partners, assessing country and political risk, designing diligence and monitoring processes, and conducting partner reviews.\nMandatory professional qualifications:\n- 6+ years of regulatory, compliance, or risk management experience focused on international financial activity.\n- Ability to build and operationalize policies, procedures, and workflows.\nPreferred, not mandatory:\n- Previous correspondent banking experience.\n- Strong familiarity with underwriting geographic and political risks.\n- Project management experience coordinating efforts across multiple teams.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "6+ years of regulatory, compliance, or risk management experience focused on international financial activity.",
+        "source_quote": "6-8+ years of regulatory, compliance or risk management experience with a focus on international financial activity.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Ability to build and operationalize policies, procedures, and workflows.",
+        "source_quote": "Ability to build and operational policies, procedures, and workflows",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Previous correspondent banking experience.",
+        "source_quote": "Previous correspondent banking experience is ideal but not required.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Strong familiarity with underwriting geographic and political risks.",
+        "source_quote": "Strong familiarity with underwriting geographic and political risks",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Project management experience coordinating efforts across multiple teams.",
+        "source_quote": "Hyper-organized approach to project management, including coordinating efforts across multiple teams; comfort juggling multiple projects and priorities is critical",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote, USA",
+        "While an in-person presence in the Bank’s Presidio-based office is strongly preferred, this role is open to remote applicants with the expectation of frequent travel.",
+        "If you are not located in San Francisco we expect a monthly trip in the first six months and five times a year going forward."
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional communication skills and ability to create clear documentation for diverse stakeholders.",
+      "Ability to adapt to new situations, solve problems quickly, and design scalable solutions.",
+      "Hyper-organized approach and comfort managing multiple projects and priorities.",
+      "Hands-on, creative, low-ego working style."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "0398e0185c193154d5735c540d9d9b68065615898b90ed429466430050c1f272",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:25.526770+00:00",
+    "response_id": "chatcmpl-ETyShwpnztRpiuTiK6sovlcS1fXV9",
+    "usage": {
+      "prompt_tokens": 2725,
+      "completion_tokens": 915,
+      "total_tokens": 3640,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1479,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 72,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Open to remote applicants in the USA; San Francisco presence is only preferred."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to travel frequently, including heavy international travel; candidates not located in San Francisco are expected to travel there monthly for the first six months and five times a year thereafter.",
+        "source_quote": "Ability to travel frequently\n   \n   - If you are not located in San Francisco we expect a monthly trip in the first six months and five times a year going forward.\n   \n   - Heavy international travel to client and prospective banks.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Strong familiarity with underwriting geographic and political risks.",
+        "source_quote": "Strong familiarity with underwriting geographic and political risks",
+        "verification": "profile",
+        "reason": "Underwriting geographic/political risk is a niche practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Project management experience coordinating efforts across multiple teams.",
+        "source_quote": "Hyper-organized approach to project management, including coordinating efforts across multiple teams; comfort juggling multiple projects and priorities is critical",
+        "verification": "profile",
+        "reason": "Cross-team project management is a working practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "6-8+ years of regulatory, compliance or risk management experience with a focus on international financial activity.",
+      "effective_requirement": "6+ years of regulatory, compliance, or risk management experience focused on international financial activity.",
+      "kind": "mandatory"
+    }
+  ]
+}

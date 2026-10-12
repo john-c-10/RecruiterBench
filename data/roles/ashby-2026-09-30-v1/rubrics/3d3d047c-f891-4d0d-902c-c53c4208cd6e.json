@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "role_id": "3d3d047c-f891-4d0d-902c-c53c4208cd6e",
+  "snapshot_sha256": "99c2c337f5a9ddbc49aff4098aab72eebf372c7becbfc6c3fa0910b53374516a",
+  "input_sha256": "878cd576e8b3218a1bc45d01b8b105ef986f0956e44bf8c6ba5013c46bca38ba",
+  "rubric_sha256": "2089221adccd6c58ec5aa1d6951f947f2eb55933d96b30002b991af93719378d",
+  "rubric": {
+    "role_summary": "Remote U.S. analyst role supporting ultra-high-net-worth advisory clients through investment performance reporting, data integrity, transaction reporting, and portfolio data management, including private equity and alternative investments.",
+    "search_query": "Find candidates for this role:\nRemote U.S. analyst role supporting ultra-high-net-worth advisory clients through investment performance reporting, data integrity, transaction reporting, and portfolio data management, including private equity and alternative investments.\nMandatory professional qualifications:\n- Bachelor’s degree.\n- 3 years of experience in financial services.\nPreferred, not mandatory:\n- Background in performance reporting software.\n- Located in the Pacific or Mountain time zone.\n- Advanced Excel and PowerPoint skills.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s degree.",
+        "source_quote": "Bachelor’s degree",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "3 years of experience in financial services.",
+        "source_quote": "3 years of experience in financial services",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Background in performance reporting software.",
+        "source_quote": "Background in performance reporting software preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Located in the Pacific or Mountain time zone.",
+        "source_quote": "Pacific and Mountain Time Zones preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Advanced Excel and PowerPoint skills.",
+        "source_quote": "Advanced Excel and PowerPoint skills",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "United States",
+        "Remote",
+        "Pacific and Mountain Time Zones preferred"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to manage multiple tasks while maintaining attention to detail.",
+      "Strong verbal and written communication, organization, and analytical skills.",
+      "Self-motivation, independence, teamwork, willingness to learn and accept coaching, and a proactive approach to client service."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "99c2c337f5a9ddbc49aff4098aab72eebf372c7becbfc6c3fa0910b53374516a",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:46.956826+00:00",
+    "response_id": "chatcmpl-ETyT75dUeaj2J6vyFWDfkVEE7ZIMV",
+    "usage": {
+      "prompt_tokens": 1901,
+      "completion_tokens": 428,
+      "total_tokens": 2329,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 655,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Advanced Excel and PowerPoint skills.",
+        "source_quote": "Advanced Excel and PowerPoint skills",
+        "verification": "profile",
+        "reason": "Advanced Excel/PowerPoint proficiency is a generic tool skill rarely stated at a verifiable level."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "3 years of experience in financial services",
+      "effective_requirement": "3 years of experience in financial services.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "role_id": "1d0d00ee-1faa-46f2-be39-03df8e17df3b",
+  "snapshot_sha256": "1555679b857812929592a08a34fc08e07b0b508eca504b2b89e0abc6e87d9ddf",
+  "input_sha256": "79d017f898b4366f689d1b6292953a7376a13faabfafb95a0f947172a1fdccac",
+  "rubric_sha256": "19bd09895dce6ad1f13d02c7e4fbae9511c6bbb01b0a1640b3ddd584c8524a37",
+  "rubric": {
+    "role_summary": "Medical Operations role supporting adoption of a clinical AI assistant across Sweden through clinician onboarding, training, workflow integration, product feedback, demonstrations, and clinical safety operations.",
+    "search_query": "Find candidates for this role:\nMedical Operations role supporting adoption of a clinical AI assistant across Sweden through clinician onboarding, training, workflow integration, product feedback, demonstrations, and clinical safety operations.\nMandatory professional qualifications:\n- Clinical experience in a healthcare setting.\n- Some experience in a consulting, corporate, or startup environment.\nPreferred, not mandatory:\n- Familiarity with prompting and large language models (LLMs).\n- Experience working in a healthtech or SaaS company.\n- Exposure to EU regulatory standards, such as clinical safety or digital health compliance.\n- Experience running implementation projects or customer-facing rollouts.\nWork location and geographic eligibility:\nLocation: Greater Stockholm, Sweden area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Clinical experience in a healthcare setting.",
+        "source_quote": "Clinical experience in a healthcare setting (e.g. general practice, private practice, hospital roles).",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Some experience in a consulting, corporate, or startup environment.",
+        "source_quote": "Some experience in consulting, corporate, or startup environments.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Familiarity with prompting and large language models (LLMs).",
+        "source_quote": "Familiarity with prompting and large language models (LLMs).",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience working in a healthtech or SaaS company.",
+        "source_quote": "Experience working in a healthtech or SaaS company.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Exposure to EU regulatory standards, such as clinical safety or digital health compliance.",
+        "source_quote": "Exposure to regulatory standards in the EU (e.g. clinical safety, digital health compliance).",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience running implementation projects or customer-facing rollouts.",
+        "source_quote": "Experience running implementation projects or customer-facing rollouts.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Stockholm, Sweden area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Stockholm, Sweden area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Stockholm",
+        "OnSite",
+        "This role is based in our vibrant HQ in the Epicenter building in the heart of Stockholm where you will work primarily from our office to collaborate, connect, and build our culture."
+      ]
+    },
+    "soft_requirements": [
+      "Passion for technology, AI, and its potential to transform healthcare.",
+      "Excellent communication and collaboration; comfort working with clinicians, engineers, and commercial teams.",
+      "Strong organisational skills and a process-driven mindset.",
+      "Ownership, initiative, proactivity, and curiosity.",
+      "Willingness to step up during critical moments.",
+      "Ability to engage confidently with local stakeholders."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "1555679b857812929592a08a34fc08e07b0b508eca504b2b89e0abc6e87d9ddf",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:15.688311+00:00",
+    "response_id": "chatcmpl-ETySahdknAKT3e16MmHovXERudw5y",
+    "usage": {
+      "prompt_tokens": 2531,
+      "completion_tokens": 910,
+      "total_tokens": 3441,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1285,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 60,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluency in Swedish.",
+        "source_quote": "Fluency in Swedish, with the ability to engage confidently with local stakeholders",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to work flexibly and travel as needed.",
+        "source_quote": "Willingness to work flexibly, travel as needed, and step up during critical moments.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

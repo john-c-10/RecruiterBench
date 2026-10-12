@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "role_id": "e9bf7ffa-9cf2-4360-a2e4-e9fa66859927",
+  "snapshot_sha256": "a06f3a2158aaefb41c01f44cdb83ddf5b49eb5792d565b82ead4f9462da85932",
+  "input_sha256": "5f93f0fb757a678cb6fed0f351ec081b8595dccead2ac0a9fea6a72517ddb6dd",
+  "rubric_sha256": "500dcbe05c840fc6792b1e505709a5cdf3e3586018b13166ed8a4db9d2c192a1",
+  "rubric": {
+    "role_summary": "Hands-on technical leader for a data-platform team building and operating large-scale batch and streaming infrastructure. The role sets multi-quarter direction, develops engineers and technical leaders, and leads work across data-lake, distributed-compute, governance, and reliability systems.",
+    "search_query": "Find candidates for this role:\nHands-on technical leader for a data-platform team building and operating large-scale batch and streaming infrastructure. The role sets multi-quarter direction, develops engineers and technical leaders, and leads work across data-lake, distributed-compute, governance, and reliability systems.\nMandatory professional qualifications:\n- Experience designing and operating large-scale batch and streaming data systems.\n- Experience leading a Data Platform or infrastructure team.\nPreferred, not mandatory:\n- Experience designing and operating large-scale batch and streaming systems, with expertise spanning storage, compute, ingestion, orchestration, serving, governance, and production operations.\n- Experience leading a Data Platform or infrastructure team through multi-quarter work, including strategy, execution sequencing, and consequential technical decisions.\n- Experience attracting engineers, developing people across career stages, and developing technical leaders.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience designing and operating large-scale batch and streaming data systems.",
+        "source_quote": "You have designed and operated large-scale batch and streaming systems and can reason across storage, compute, ingestion, orchestration, serving, governance, and production operations.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience leading a Data Platform or infrastructure team.",
+        "source_quote": "You have led a Data Platform or infrastructure team through multi-quarter work—finding the right problems, defining a strategy, sequencing execution, and driving decisions with long-term consequences.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience designing and operating large-scale batch and streaming systems, with expertise spanning storage, compute, ingestion, orchestration, serving, governance, and production operations.",
+        "source_quote": "You have designed and operated large-scale batch and streaming systems and can reason across storage, compute, ingestion, orchestration, serving, governance, and production operations.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience leading a Data Platform or infrastructure team through multi-quarter work, including strategy, execution sequencing, and consequential technical decisions.",
+        "source_quote": "You have led a Data Platform or infrastructure team through multi-quarter work—finding the right problems, defining a strategy, sequencing execution, and driving decisions with long-term consequences.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience attracting engineers, developing people across career stages, and developing technical leaders.",
+        "source_quote": "You have attracted strong engineers, grown people across career stages, developed technical leaders, and created clarity when expectations or performance needed to change.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco, California",
+        "Hybrid",
+        "This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person."
+      ]
+    },
+    "soft_requirements": [
+      "Hands-on engineering judgment about when to prototype, simplify, buy, build, or migrate while preserving engineers’ ownership.",
+      "Platform-product thinking: understand partner needs and favor reusable, self-serve capabilities over bespoke solutions.",
+      "Organizational influence, including surfacing risks, providing context, delegating, and giving feedback and coaching.",
+      "Intellectual curiosity and willingness to use AI as a collaborator at work."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "a06f3a2158aaefb41c01f44cdb83ddf5b49eb5792d565b82ead4f9462da85932",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:15.132509+00:00",
+    "response_id": "chatcmpl-ETyQd1tJU3j10XYKxozazKis6xNdU",
+    "usage": {
+      "prompt_tokens": 3164,
+      "completion_tokens": 761,
+      "total_tokens": 3925,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1918,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 58,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience designing and operating large-scale batch and streaming systems, with expertise spanning storage, compute, ingestion, orchestration, serving, governance, and production operations.",
+        "effective_requirement": "Experience designing and operating large-scale batch and streaming data systems.",
+        "reason": "Batch/streaming data systems experience is observable; the full list of expertise areas is unrealistic to require."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience leading a Data Platform or infrastructure team through multi-quarter work, including strategy, execution sequencing, and consequential technical decisions.",
+        "effective_requirement": "Experience leading a Data Platform or infrastructure team.",
+        "reason": "Team leadership is observable from titles; strategy and sequencing details are not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience attracting engineers, developing people across career stages, and developing technical leaders.",
+        "source_quote": "You have attracted strong engineers, grown people across career stages, developed technical leaders, and created clarity when expectations or performance needed to change.",
+        "verification": "profile",
+        "reason": "Recruiting and developing people/technical leaders is rarely stated; leadership core is covered by M2."
+      }
+    ]
+  },
+  "experience_context": []
+}

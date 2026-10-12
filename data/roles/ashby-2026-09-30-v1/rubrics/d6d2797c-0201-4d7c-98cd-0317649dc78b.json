@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "role_id": "d6d2797c-0201-4d7c-98cd-0317649dc78b",
+  "snapshot_sha256": "fbb2bac0f06e14f8e717962b86b5bec350d14f1ec23c747d30c19c96d480d388",
+  "input_sha256": "a54938aa458d70a795058839d0c7528026ca02a44ef125245aaf66f42093cba3",
+  "rubric_sha256": "7e766643dcca815b2baddd09c4785ce771eae7e5465720cf97598a6efbfadb03",
+  "rubric": {
+    "role_summary": "Design verification engineer for physics-inspired ASICs, owning verification through tapeout and reviewing AI-generated verification collateral and training examples. The role may also support customer deployments.",
+    "search_query": "Find candidates for this role:\nDesign verification engineer for physics-inspired ASICs, owning verification through tapeout and reviewing AI-generated verification collateral and training examples. The role may also support customer deployments.\nMandatory professional qualifications:\n- 5+ years of experience in digital verification at a semiconductor or EDA tool company.\n- Proficiency in SystemVerilog and UVM for design verification.\n- Proven end-to-end design verification expertise, including test plan creation, stimulus generation, and feature extraction.\nPreferred, not mandatory:\n- Experience in a customer-facing, field-application, or forward-deployed engineering role at a semiconductor or EDA company.\n- Hands-on use of LLMs or agentic tools in verification workflows.\n- Exposure to analog, mixed-signal, or unconventional compute verification.\n- Advanced proficiency in SystemVerilog, UVM methodology, and EDA verification tools, with strong Python or Perl scripting. The named EDA tools are examples, not an all-tools requirement.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of experience in digital verification at a semiconductor or EDA tool company.",
+        "source_quote": "5+ years of experience in digital verification at a major semiconductor or EDA tool company",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Proficiency in SystemVerilog and UVM for design verification.",
+        "source_quote": "Advanced proficiency in SystemVerilog, UVM methodology, and EDA verification tools (vManager, Xcelium, Jasper), with strong Python or Perl scripting",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Proven end-to-end design verification expertise, including test plan creation, stimulus generation, and feature extraction.",
+        "source_quote": "Proven expertise in end-to-end design verification, including test plan creation, stimulus generation, and feature extraction",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in a customer-facing, field-application, or forward-deployed engineering role at a semiconductor or EDA company.",
+        "source_quote": "Experience in a customer-facing, field-application, or forward-deployed engineering role at a semiconductor or EDA company",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Hands-on use of LLMs or agentic tools in verification workflows.",
+        "source_quote": "Hands-on use of LLMs or agentic tools in verification workflows",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Exposure to analog, mixed-signal, or unconventional compute verification.",
+        "source_quote": "Exposure to analog, mixed-signal, or unconventional compute verification",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Advanced proficiency in SystemVerilog, UVM methodology, and EDA verification tools, with strong Python or Perl scripting. The named EDA tools are examples, not an all-tools requirement.",
+        "source_quote": "Advanced proficiency in SystemVerilog, UVM methodology, and EDA verification tools (vManager, Xcelium, Jasper), with strong Python or Perl scripting",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York City",
+        "London",
+        "Silicon Valley",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Excellent written and spoken communication skills, including credibility with customer verification leads and in debug sessions.",
+      "The description calls for experience at a “major” company, but does not define an objective threshold for that adjective."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "fbb2bac0f06e14f8e717962b86b5bec350d14f1ec23c747d30c19c96d480d388",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:52.523513+00:00",
+    "response_id": "chatcmpl-ETyRDJizByCJ0uxWd4mJaEHMTSqPK",
+    "usage": {
+      "prompt_tokens": 2167,
+      "completion_tokens": 1043,
+      "total_tokens": 3210,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 921,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated_with_documented_correction"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to occasionally support customer-facing deployment work, including some travel.",
+        "source_quote": "Willingness to occasionally support customer-facing deployment work, including some travel",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Advanced proficiency in SystemVerilog, UVM methodology, and EDA verification tools, with strong Python or Perl scripting. The named EDA tools are examples, not an all-tools requirement.",
+        "effective_requirement": "Proficiency in SystemVerilog and UVM for design verification.",
+        "reason": "SV/UVM is commonly listed/implied; \"advanced\" qualifier and scripting are not."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years of experience in digital verification at a major semiconductor or EDA tool company",
+      "effective_requirement": "5+ years of experience in digital verification at a semiconductor or EDA tool company.",
+      "kind": "mandatory"
+    }
+  ]
+}

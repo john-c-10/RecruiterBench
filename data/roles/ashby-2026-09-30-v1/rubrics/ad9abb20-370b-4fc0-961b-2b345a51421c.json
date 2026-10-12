@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "role_id": "ad9abb20-370b-4fc0-961b-2b345a51421c",
+  "snapshot_sha256": "d59e6f9e9b17fbdb8c38c0af428aad317414734738a7357be1f37a16cad04014",
+  "input_sha256": "76f9698afd6a836bcd623bda12d7dd542de73ace0d0ba0df3e899092078e90d9",
+  "rubric_sha256": "5aa3795dd6b41447cdf8ccbcd1be13c9008fb71692bb5438614d3bc004eaf09d",
+  "rubric": {
+    "role_summary": "Demand planner for a product manufacturer, responsible for forecasting, inventory planning, S&OP process improvement, cross-functional coordination, and mentoring junior team members.",
+    "search_query": "Find candidates for this role:\nDemand planner for a product manufacturer, responsible for forecasting, inventory planning, S&OP process improvement, cross-functional coordination, and mentoring junior team members.\nMandatory professional qualifications:\n- 2+ years of experience in demand planning or supply chain management.\n- A bachelor's degree in Supply Chain Management, Business Administration, or a related field.\n- Experience working with ERP systems.\nPreferred, not mandatory:\n- Experience in supplements, aromatherapy, cosmetics, wellness, or a similar product-driven environment.\n- At least 2+ years of experience in demand planning or supply chain management, with a track record of improving forecast accuracy in a manufacturing or FMCG environment.\n- Experience translating forecasts into efficient operations, aligning with stakeholders, and managing product availability without overstock or shortages.\n- Experience working with ERP systems and high proficiency with forecasting and inventory planning tools; Odoo, SAP, and Oracle are examples, not jointly required systems.\nWork location and geographic eligibility:\nLocation: Greater Berlin area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of experience in demand planning or supply chain management.",
+        "source_quote": "You have at least 2+ years of experience in demand planning or supply chain management, with a proven track record of improving forecast accuracy in a manufacturing or FMCG environment - this is a must-have for the role.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "A bachelor's degree in Supply Chain Management, Business Administration, or a related field.",
+        "source_quote": "You hold a bachelor's degree in Supply Chain Management, Business Administration, or a related field.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience working with ERP systems.",
+        "source_quote": "You're confident working with ERP systems like Odoo, SAP. Oracle and you're highly proficient with forecasting and inventory planning tools.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in supplements, aromatherapy, cosmetics, wellness, or a similar product-driven environment.",
+        "source_quote": "It's a big plus if you have worked in the supplement, aromatherapy, cosmetics, wellness, or a similar product-driven environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "At least 2+ years of experience in demand planning or supply chain management, with a track record of improving forecast accuracy in a manufacturing or FMCG environment.",
+        "source_quote": "You have at least 2+ years of experience in demand planning or supply chain management, with a proven track record of improving forecast accuracy in a manufacturing or FMCG environment - this is a must-have for the role.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience translating forecasts into efficient operations, aligning with stakeholders, and managing product availability without overstock or shortages.",
+        "source_quote": "You're an expert at translating forecasts into efficient operations, aligning with key stakeholders, and ensuring products are available at the right time without overstock or shortages.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience working with ERP systems and high proficiency with forecasting and inventory planning tools; Odoo, SAP, and Oracle are examples, not jointly required systems.",
+        "source_quote": "You're confident working with ERP systems like Odoo, SAP. Oracle and you're highly proficient with forecasting and inventory planning tools.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Berlin area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Berlin area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Berlin",
+        "OnSite",
+        "We believe great things happen when we meet in person, which is why we embrace a hybrid model with one home office day per week – up to two depending on the area you are working in – and up to two weeks per year working from abroad"
+      ]
+    },
+    "soft_requirements": [
+      "Strategic, highly analytical approach.",
+      "Leadership and comfort making decisions amid ambiguity and uncertainty.",
+      "Collaborative approach to building data-driven processes and working relationships."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "d59e6f9e9b17fbdb8c38c0af428aad317414734738a7357be1f37a16cad04014",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:28.417109+00:00",
+    "response_id": "chatcmpl-ETyTj8VpIt5VURV6DpVoLH2G3QS8v",
+    "usage": {
+      "prompt_tokens": 2322,
+      "completion_tokens": 918,
+      "total_tokens": 3240,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1076,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "At least 2+ years of experience in demand planning or supply chain management, with a track record of improving forecast accuracy in a manufacturing or FMCG environment.",
+        "effective_requirement": "2+ years of experience in demand planning or supply chain management.",
+        "reason": "Planning/supply chain roles are visible; forecast-accuracy improvement track record is an outcome claim."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience working with ERP systems and high proficiency with forecasting and inventory planning tools; Odoo, SAP, and Oracle are examples, not jointly required systems.",
+        "effective_requirement": "Experience working with ERP systems.",
+        "reason": "ERP systems are commonly listed by planners; high proficiency with planning tools is unobservable."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience translating forecasts into efficient operations, aligning with stakeholders, and managing product availability without overstock or shortages.",
+        "source_quote": "You're an expert at translating forecasts into efficient operations, aligning with key stakeholders, and ensuring products are available at the right time without overstock or shortages.",
+        "verification": "profile",
+        "reason": "Translating forecasts into operations and availability outcomes is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "You have at least 2+ years of experience in demand planning or supply chain management, with a proven track record of improving forecast accuracy in a manufacturing or FMCG environment - this is a must-have for the role.",
+      "effective_requirement": "2+ years of experience in demand planning or supply chain management.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P2",
+      "source_quote": "You have at least 2+ years of experience in demand planning or supply chain management, with a proven track record of improving forecast accuracy in a manufacturing or FMCG environment - this is a must-have for the role.",
+      "effective_requirement": "At least 2+ years of experience in demand planning or supply chain management, with a track record of improving forecast accuracy in a manufacturing or FMCG environment.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

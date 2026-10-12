@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "role_id": "91c82978-c07a-4513-80d8-da1c091b2816",
+  "snapshot_sha256": "b1565b674642e9e0b7637f2dc7ff5417c2446f067d566fc1e9848ea8447a0360",
+  "input_sha256": "21349e0de4e5cb8bcd81b5705fce66f8167a13b0c9499c8b2424aa4fefbae866",
+  "rubric_sha256": "320d100e769b66f1d69b2f222d7a8c77e7d380ed218148e2ede42da512725eab",
+  "rubric": {
+    "role_summary": "Senior aerospace procurement and category-management role shaping suppliers and commercial agreements for an aircraft programme moving through development, certification and industrialisation.",
+    "search_query": "Find candidates for this role:\nSenior aerospace procurement and category-management role shaping suppliers and commercial agreements for an aircraft programme moving through development, certification and industrialisation.\nMandatory professional qualifications:\n- Significant procurement/category management experience within aerospace.\n- Expertise in at least one of airframe, propellers, powertrain and energy storage, or mechanical systems.\n- Experience with long aerospace development cycles, extended supplier lead times and complex qualification/certification requirements.\n- Experience negotiating commercial agreements with aerospace suppliers.\n- Degree-level qualification in a relevant discipline and/or relevant CIPS qualification.\nPreferred, not mandatory:\n- Experience across complex aircraft or aerospace product-development programmes is ideal.\n- Deep understanding of the aerospace product lifecycle, including development, design maturity, qualification, certification, industrialisation and production ramp-up.\n- Understanding of global aerospace supply chains and strategic-supplier capability, capacity, financial and operational risks.\n- Experience leading complex, high-value negotiations and commercial agreements with aerospace suppliers.\n- Experience working cross-functionally with Engineering, Quality, Manufacturing, Programme, Certification and Operations teams.\n- Experience developing strategic supplier relationships rather than only managing transactional procurement.\n- Experience managing suppliers through change, development challenges and evolving product requirements.\n- Experience managing suppliers and stakeholders across different markets and cultures.\nWork location and geographic eligibility:\nLocation: Greater Bristol area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Significant procurement/category management experience within aerospace.",
+        "source_quote": "Significant procurement/category management experience within aerospace",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Expertise in at least one of airframe, propellers, powertrain and energy storage, or mechanical systems.",
+        "source_quote": "expertise in one or some of the following product lines:\n\n - Airframe\n\n - Propellers\n\n - Powertrain & Energy Storage\n\n - Mechanical Systems",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with long aerospace development cycles, extended supplier lead times and complex qualification/certification requirements.",
+        "source_quote": "Experience working with the realities of long aerospace development cycles, extended supplier lead times and complex qualification/certification requirements.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience negotiating commercial agreements with aerospace suppliers.",
+        "source_quote": "Proven experience leading complex, high-value negotiations and commercial agreements with aerospace suppliers.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Degree-level qualification in a relevant discipline and/or relevant CIPS qualification.",
+        "source_quote": "Degree-level qualification in a relevant discipline and/or relevant CIPS qualification.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience across complex aircraft or aerospace product-development programmes is ideal.",
+        "source_quote": "ideally gained across complex aircraft or aerospace product development programmes.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Deep understanding of the aerospace product lifecycle, including development, design maturity, qualification, certification, industrialisation and production ramp-up.",
+        "source_quote": "A deep understanding of the aerospace product lifecycle, including development, design maturity, qualification, certification, industrialisation and production ramp-up.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Understanding of global aerospace supply chains and strategic-supplier capability, capacity, financial and operational risks.",
+        "source_quote": "Strong understanding of global aerospace supply chains, including the capability, capacity, financial and operational risks associated with strategic suppliers.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience leading complex, high-value negotiations and commercial agreements with aerospace suppliers.",
+        "source_quote": "Proven experience leading complex, high-value negotiations and commercial agreements with aerospace suppliers.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience working cross-functionally with Engineering, Quality, Manufacturing, Programme, Certification and Operations teams.",
+        "source_quote": "Experience working cross-functionally with Engineering, Quality, Manufacturing, Programme, Certification and Operations teams.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience developing strategic supplier relationships rather than only managing transactional procurement.",
+        "source_quote": "Experience developing strategic supplier relationships rather than simply managing transactional procurement.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience managing suppliers through change, development challenges and evolving product requirements.",
+        "source_quote": "Experience managing suppliers through change, development challenges and evolving product requirements.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience managing suppliers and stakeholders across different markets and cultures.",
+        "source_quote": "experience managing suppliers and stakeholders across different markets and cultures.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Bristol area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Bristol area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Bristol Office"
+      ]
+    },
+    "soft_requirements": [
+      "Commercial judgement and analytical ability to balance cost, technical risk, quality, schedule and programme objectives.",
+      "Understanding of how development-stage procurement decisions affect certification, industrialisation, production readiness and aircraft delivery.",
+      "Global outlook.",
+      "Communication, influencing and stakeholder-management skills, including credibility with senior leaders.",
+      "Pragmatic, collaborative and delivery-focused approach in a fast-moving aerospace scale-up."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "b1565b674642e9e0b7637f2dc7ff5417c2446f067d566fc1e9848ea8447a0360",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:07.174601+00:00",
+    "response_id": "chatcmpl-ETyRRnpx19j22TPpL4AjdKcUu5wIg",
+    "usage": {
+      "prompt_tokens": 2824,
+      "completion_tokens": 952,
+      "total_tokens": 3776,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1578,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 66,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience leading complex, high-value negotiations and commercial agreements with aerospace suppliers.",
+        "effective_requirement": "Experience negotiating commercial agreements with aerospace suppliers.",
+        "reason": "Supplier negotiation is implied by procurement roles; \"complex, high-value\" qualifier is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Deep understanding of the aerospace product lifecycle, including development, design maturity, qualification, certification, industrialisation and production ramp-up.",
+        "source_quote": "A deep understanding of the aerospace product lifecycle, including development, design maturity, qualification, certification, industrialisation and production ramp-up.",
+        "verification": "profile",
+        "reason": "Deep lifecycle understanding across a long list is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Understanding of global aerospace supply chains and strategic-supplier capability, capacity, financial and operational risks.",
+        "source_quote": "Strong understanding of global aerospace supply chains, including the capability, capacity, financial and operational risks associated with strategic suppliers.",
+        "verification": "profile",
+        "reason": "Supply-chain risk understanding is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience working cross-functionally with Engineering, Quality, Manufacturing, Programme, Certification and Operations teams.",
+        "source_quote": "Experience working cross-functionally with Engineering, Quality, Manufacturing, Programme, Certification and Operations teams.",
+        "verification": "profile",
+        "reason": "Cross-functional working is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience developing strategic supplier relationships rather than only managing transactional procurement.",
+        "source_quote": "Experience developing strategic supplier relationships rather than simply managing transactional procurement.",
+        "verification": "profile",
+        "reason": "Strategic vs transactional distinction is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience managing suppliers through change, development challenges and evolving product requirements.",
+        "source_quote": "Experience managing suppliers through change, development challenges and evolving product requirements.",
+        "verification": "profile",
+        "reason": "Specific supplier-management practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience managing suppliers and stakeholders across different markets and cultures.",
+        "source_quote": "experience managing suppliers and stakeholders across different markets and cultures.",
+        "verification": "profile",
+        "reason": "Cross-cultural experience is rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

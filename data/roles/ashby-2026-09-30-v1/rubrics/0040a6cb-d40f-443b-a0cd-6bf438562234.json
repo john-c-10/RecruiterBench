@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "role_id": "0040a6cb-d40f-443b-a0cd-6bf438562234",
+  "snapshot_sha256": "9fde7414e895f84f223a45700ef628590e36abedc4fd744f942f55bfbfd23680",
+  "input_sha256": "962a29971297b12656c3a9fda770979df65a40349f60164e03947633da1c8127",
+  "rubric_sha256": "7a4f06ce3bf58fcfa84bfb9a5dceef58571c164eb14dad6395f0bad8a9cbc45f",
+  "rubric": {
+    "role_summary": "Senior product manager leading voice AI and audio-intelligence products for consumers and telecom operator partners, from product vision through hands-on development and execution.",
+    "search_query": "Find candidates for this role:\nSenior product manager leading voice AI and audio-intelligence products for consumers and telecom operator partners, from product vision through hands-on development and execution.\nMandatory professional qualifications:\n- At least one of: product management experience at a venture-backed startup; founder or early-employee experience at a startup with close involvement in the product; or MBB management consulting experience with demonstrable familiarity with technology.\nPreferred, not mandatory:\n- Technical background through education or professional experience.\n- Experience with AI or voice AI at the model, orchestration, or application layer.\n- Previously launched successful products as a product manager.\n- Has built something independently without an engineer.\nWork location and geographic eligibility:\nLocation: Greater Seattle area, Washington. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least one of: product management experience at a venture-backed startup; founder or early-employee experience at a startup with close involvement in the product; or MBB management consulting experience with demonstrable familiarity with technology.",
+        "source_quote": "You have at least one of the following experiences: (1) worked in product management at a venture-backed startup, (2) you have been a founder or early employee in a startup and were close to the product or (3) you have been a management consultant (MBB) and can prove that tech is not a new thing to you.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Technical background through education or professional experience.",
+        "source_quote": "You likely have a technical background either by education or professionally.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with AI or voice AI at the model, orchestration, or application layer.",
+        "source_quote": "Experience with AI or voice AI either at the model, orchestration or application layer.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Previously launched successful products as a product manager.",
+        "source_quote": "You have launched successful products before as PM.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Has built something independently without an engineer.",
+        "source_quote": "You can show something you have built yourself without an engineer.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Seattle area, Washington. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Seattle area, Washington"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Seattle, US",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Sense of urgency in execution and ability to encourage it in others.",
+      "Interest in building AI solutions for everyday communications.",
+      "Comfort with ambiguity, autonomy, and asking for help when needed.",
+      "Curiosity and willingness to learn and experiment quickly.",
+      "Uses AI in their way of working and stays engaged with new technology and AI developments.",
+      "Clear written and spoken communication.",
+      "Ownership, sound judgment about tradeoffs, and commitment to customer trust and quality."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "9fde7414e895f84f223a45700ef628590e36abedc4fd744f942f55bfbfd23680",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:29.100195+00:00",
+    "response_id": "chatcmpl-ETyUiXkHGbgdxc1sPr3PDcciONanU",
+    "usage": {
+      "prompt_tokens": 2943,
+      "completion_tokens": 783,
+      "total_tokens": 3726,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1697,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 59,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

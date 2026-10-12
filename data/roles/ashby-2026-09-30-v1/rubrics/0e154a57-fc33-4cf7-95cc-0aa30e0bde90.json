@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "role_id": "0e154a57-fc33-4cf7-95cc-0aa30e0bde90",
+  "snapshot_sha256": "e673266fbfc8e85cbbbe0a6412c1e16f1d4d0a7e4404126aeda8d9c3d195f73d",
+  "input_sha256": "0fe573175f59c17cac601389b745f060b7dcc88acd0ae95fa9a342e67c1d044d",
+  "rubric_sha256": "ab285e52ea9848114c9ab7f989ced37709d33fea6b1420c21e63c5d90df241dd",
+  "rubric": {
+    "role_summary": "Senior product designer shaping AI-agent experiences and customer workflows for security and compliance teams, including human oversight of automated work.",
+    "search_query": "Find candidates for this role:\nSenior product designer shaping AI-agent experiences and customer workflows for security and compliance teams, including human oversight of automated work.\nMandatory professional qualifications:\n- 7+ years of product design experience, with depth in B2B SaaS, complex workflows, or other sophisticated software products.\n- Experience designing AI-powered products, automation, or systems with dynamic or uncertain behavior.\nPreferred, not mandatory:\n- Ability to design agent experiences beyond chat, including systems involving agents, skills, tools, memory, and multi-step workflows.\n- Experience designing products requiring human judgment, including when and how to involve a person in an automated workflow.\n- Experience designing across surfaces a product team may not fully control, such as Slack, terminal environments, or other third-party interfaces.\nWork location and geographic eligibility:\nLocation: U.S. (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "7+ years of product design experience, with depth in B2B SaaS, complex workflows, or other sophisticated software products.",
+        "source_quote": "7+ years of product design experience, with depth in B2B SaaS, complex workflows, or other sophisticated software products.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience designing AI-powered products, automation, or systems with dynamic or uncertain behavior.",
+        "source_quote": "Experience designing AI-powered products, automation, or systems where product behavior may be dynamic or uncertain.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Ability to design agent experiences beyond chat, including systems involving agents, skills, tools, memory, and multi-step workflows.",
+        "source_quote": "Ability to design agent experiences beyond chat, including systems involving agents, skills, tools, memory, and multi-step workflows.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience designing products requiring human judgment, including when and how to involve a person in an automated workflow.",
+        "source_quote": "Experience designing products that require human judgment, including deciding when and how to bring a person into an automated workflow.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience designing across surfaces a product team may not fully control, such as Slack, terminal environments, or other third-party interfaces.",
+        "source_quote": "Experience designing across surfaces that a product team may not fully control, such as Slack, terminal environments, or other third-party interfaces.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: U.S. (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "U.S."
+      ],
+      "remote_scope": "U.S.",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote U.S.",
+        "Remote"
+      ]
+    },
+    "soft_requirements": [
+      "Strong product thinking and discovery skills; ability to frame ambiguous problems and identify useful questions.",
+      "High craft in interaction design, information architecture, UX writing, and visual design.",
+      "Strong cross-functional collaboration and clear communication; ability to influence without formal authority.",
+      "Thoughtful approach to responsible AI and ability to move between systems-level and detailed interaction design.",
+      "Curiosity, sound judgment, and comfort in emerging product spaces.",
+      "Uses or is open to using AI to strengthen day-to-day work, with willingness to learn and responsible judgment."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "e673266fbfc8e85cbbbe0a6412c1e16f1d4d0a7e4404126aeda8d9c3d195f73d",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-10-01T00:00:08.527098+00:00",
+    "response_id": "chatcmpl-ETyVLr6WXOq2rdHCjFk8QePgPszSw",
+    "usage": {
+      "prompt_tokens": 2941,
+      "completion_tokens": 775,
+      "total_tokens": 3716,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1695,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 78,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "A portfolio demonstrating shipped work, complex workflows, meaningful tradeoffs, and learning from customers or users.",
+        "source_quote": "A portfolio that demonstrates shipped work, complex workflows, meaningful tradeoffs, and learning from customers or users.",
+        "verification": "profile",
+        "reason": "Requires a portfolio, which is not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to design agent experiences beyond chat, including systems involving agents, skills, tools, memory, and multi-step workflows.",
+        "source_quote": "Ability to design agent experiences beyond chat, including systems involving agents, skills, tools, memory, and multi-step workflows.",
+        "verification": "profile",
+        "reason": "Agent experience design beyond chat is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience designing products requiring human judgment, including when and how to involve a person in an automated workflow.",
+        "source_quote": "Experience designing products that require human judgment, including deciding when and how to bring a person into an automated workflow.",
+        "verification": "profile",
+        "reason": "Human-in-the-loop design practice is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience designing across surfaces a product team may not fully control, such as Slack, terminal environments, or other third-party interfaces.",
+        "source_quote": "Experience designing across surfaces that a product team may not fully control, such as Slack, terminal environments, or other third-party interfaces.",
+        "verification": "profile",
+        "reason": "Third-party surface design is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "7+ years of product design experience, with depth in B2B SaaS, complex workflows, or other sophisticated software products.",
+      "effective_requirement": "7+ years of product design experience, with depth in B2B SaaS, complex workflows, or other sophisticated software products.",
+      "kind": "mandatory"
+    }
+  ]
+}

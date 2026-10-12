@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "role_id": "92b8ee07-1e78-40cc-ac2f-0a98bc9d9fda",
+  "snapshot_sha256": "eab24db6f6be79bfeee09b87a870662ca1970ab2ffe00b9d853bb754379b42f0",
+  "input_sha256": "2f27028db052e56b59acda05a002e2ddb0466920cd449b33eb0fb1515083b755",
+  "rubric_sha256": "5557d181e78b9807e23846f48771eab6e700ea95fe57ba5be4fd267fda763ac5",
+  "rubric": {
+    "role_summary": "Construction manager overseeing site development, structural construction, MEP systems, interior fit-out, and turnover for large-scale AI data center projects, including cost, schedule, quality, safety, and vendors.",
+    "search_query": "Find candidates for this role:\nConstruction manager overseeing site development, structural construction, MEP systems, interior fit-out, and turnover for large-scale AI data center projects, including cost, schedule, quality, safety, and vendors.\nMandatory professional qualifications:\n- Bachelor’s degree in Construction Management, Engineering, Architecture, or a related field.\n- 5+ years in construction management.\n- Experience with large commercial or industrial projects.\n- Proficiency with Procore, Primavera or MS Project, or Bluebeam.\nPreferred, not mandatory:\n- Construction management experience with both base build and tenant improvements.\n- Data center or mission-critical experience.\n- Experience managing $100M+ project scopes.\n- Lean construction or sustainability experience.\n- Heavy MEP or electrical systems background.\n- Strong understanding of structural, mechanical, and electrical systems.\n- Proficiency with Procore, Primavera or MS Project, and Bluebeam.\nWork location and geographic eligibility:\nLocation: Greater Childress, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s degree in Construction Management, Engineering, Architecture, or a related field.",
+        "source_quote": "Bachelor’s degree in Construction Management, Engineering, Architecture, or related field",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "5+ years in construction management.",
+        "source_quote": "5+ years in construction management (base build + TI preferred)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with large commercial or industrial projects.",
+        "source_quote": "Experience with large commercial/industrial projects",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Proficiency with Procore, Primavera or MS Project, or Bluebeam.",
+        "source_quote": "Proficiency with Procore, Primavera/MS Project, Bluebeam",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Construction management experience with both base build and tenant improvements.",
+        "source_quote": "base build + TI preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Data center or mission-critical experience.",
+        "source_quote": "Data center or mission-critical experience",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience managing $100M+ project scopes.",
+        "source_quote": "Managed $100M+ project scopes",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Lean construction or sustainability experience.",
+        "source_quote": "Lean construction or sustainability experience",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Heavy MEP or electrical systems background.",
+        "source_quote": "Heavy MEP or electrical systems background",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Strong understanding of structural, mechanical, and electrical systems.",
+        "source_quote": "Strong understanding of structural, mechanical, and electrical systems",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Proficiency with Procore, Primavera or MS Project, and Bluebeam.",
+        "source_quote": "Proficiency with Procore, Primavera/MS Project, Bluebeam",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Childress, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Childress, TX area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Childress, TX - US",
+        "Dallas, TX - US",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Excellent vendor, schedule, and communication skills.",
+      "Problem-solving, opportunity-finding approach and sense of urgency."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "eab24db6f6be79bfeee09b87a870662ca1970ab2ffe00b9d853bb754379b42f0",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:18.861614+00:00",
+    "response_id": "chatcmpl-ETyTb9MkdHEi8PcjMLI3KkdwGM2mv",
+    "usage": {
+      "prompt_tokens": 2364,
+      "completion_tokens": 917,
+      "total_tokens": 3281,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1118,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 39,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office. Childress is the construction site."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to travel approximately 50%.",
+        "source_quote": "Ability to travel ~50%",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Proficiency with Procore, Primavera or MS Project, and Bluebeam.",
+        "effective_requirement": "Proficiency with Procore, Primavera or MS Project, or Bluebeam.",
+        "reason": "Requiring all named tools is unrealistic; at least one is commonly listed by CMs."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Strong understanding of structural, mechanical, and electrical systems.",
+        "source_quote": "Strong understanding of structural, mechanical, and electrical systems",
+        "verification": "profile",
+        "reason": "Understanding of MEP systems is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "5+ years in construction management (base build + TI preferred)",
+      "effective_requirement": "5+ years in construction management.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "role_id": "65b556d4-738d-42b9-9213-26d48f7d60e5",
+  "snapshot_sha256": "199a85f312049a22c0a3b48f12938f707672f1eca51c6a59d8ae38ad3ad38e2f",
+  "input_sha256": "d758045c78a8ba628e54f897d04319331dd5af5fa48eee9e36703ae7b7705652",
+  "rubric_sha256": "2f862e44932037e1dd3099b8f02bb7c37115d7fc0e12e451a30d800d3769f2ba",
+  "rubric": {
+    "role_summary": "Senior product manager owning end-to-end product development for an AI-powered government operations platform, from customer discovery and strategy through launch and iteration, working with engineering, design, and deployments.",
+    "search_query": "Find candidates for this role:\nSenior product manager owning end-to-end product development for an AI-powered government operations platform, from customer discovery and strategy through launch and iteration, working with engineering, design, and deployments.\nMandatory professional qualifications:\n- 5+ years in product management.\n- Hands-on experience building agents, prototypes, or AI-powered workflows.\nPreferred, not mandatory:\n- B2B SaaS product experience.\n- Track record of shipping products end-to-end, from discovery and definition through launch and iteration.\n- Experience leading cross-functional teams in fast-paced, low-structure environments.\n- Experience using metrics and experimentation to test ideas, learn from user feedback, and iterate.\nWork location and geographic eligibility:\nLocation: Greater Boston area, Massachusetts. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years in product management.",
+        "source_quote": "5+ years in product management",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience building agents, prototypes, or AI-powered workflows.",
+        "source_quote": "You've built agents, prototypes, or AI-powered workflows yourself.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "B2B SaaS product experience.",
+        "source_quote": "ideally in B2B SaaS",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Track record of shipping products end-to-end, from discovery and definition through launch and iteration.",
+        "source_quote": "A track record of shipping high-quality products end-to-end, from discovery and definition through launch and iteration",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience leading cross-functional teams in fast-paced, low-structure environments.",
+        "source_quote": "Proven ability to lead cross-functional teams, with urgency and ownership, in fast-paced, low-structure environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience using metrics and experimentation to test ideas, learn from user feedback, and iterate.",
+        "source_quote": "Fluency with metrics and experimentation - Use data to test ideas, learn from user feedback, and iterate quickly.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Boston area, Massachusetts. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Boston area, Massachusetts"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Boston, MA  •  Full-time",
+        "This role is based in Boston, in-person at least 1 day a week."
+      ]
+    },
+    "soft_requirements": [
+      "High agency, comfort with ambiguity, bias to action, and willingness to help hands-on outside usual product duties.",
+      "Strong product, user, and business instincts and sensitivity to workflow nuance.",
+      "Ability to communicate product vision and tradeoffs to diverse audiences.",
+      "Creativity and consistency in applying AI to personal product processes.",
+      "Urgency, ownership, and commitment to product quality."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "199a85f312049a22c0a3b48f12938f707672f1eca51c6a59d8ae38ad3ad38e2f",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:32.395170+00:00",
+    "response_id": "chatcmpl-ETyUnilQmhWbJx5B75Y7NpCj8lDmz",
+    "usage": {
+      "prompt_tokens": 2416,
+      "completion_tokens": 643,
+      "total_tokens": 3059,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1170,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Track record of shipping products end-to-end, from discovery and definition through launch and iteration.",
+        "source_quote": "A track record of shipping high-quality products end-to-end, from discovery and definition through launch and iteration",
+        "verification": "profile",
+        "reason": "End-to-end shipping track record is a practice/outcome rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience leading cross-functional teams in fast-paced, low-structure environments.",
+        "source_quote": "Proven ability to lead cross-functional teams, with urgency and ownership, in fast-paced, low-structure environments.",
+        "verification": "profile",
+        "reason": "Work-style requirement about low-structure environments."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using metrics and experimentation to test ideas, learn from user feedback, and iterate.",
+        "source_quote": "Fluency with metrics and experimentation - Use data to test ideas, learn from user feedback, and iterate quickly.",
+        "verification": "profile",
+        "reason": "Specific practice rarely stated on profiles."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years in product management",
+      "effective_requirement": "5+ years in product management.",
+      "kind": "mandatory"
+    }
+  ]
+}

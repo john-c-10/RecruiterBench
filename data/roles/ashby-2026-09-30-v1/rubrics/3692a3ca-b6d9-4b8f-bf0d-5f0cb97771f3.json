@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "role_id": "3692a3ca-b6d9-4b8f-bf0d-5f0cb97771f3",
+  "snapshot_sha256": "000ca85a0b514b3b848f0c646d554eacb675ffbce1de9d76d621de05a2a6e125",
+  "input_sha256": "041f50f4f67beed882544fda1e2906ba30f96d091e6a71286825799d9bac6e6b",
+  "rubric_sha256": "781972bce5e5e020f7f5db50776a4f0485173687142f1bbe25e23f29af74c63c",
+  "rubric": {
+    "role_summary": "Procurement Manager leading sourcing and contracts for construction, infrastructure, utilities, and site development for a stellarator demonstrator in Munich.",
+    "search_query": "Find candidates for this role:\nProcurement Manager leading sourcing and contracts for construction, infrastructure, utilities, and site development for a stellarator demonstrator in Munich.\nMandatory professional qualifications:\n- Around 8+ years of procurement, sourcing or commercial experience.\n- Hands-on experience negotiating construction, engineering services, EPC/EPCM, or equipment supply contracts.\n- Strong negotiation and contract management skills.\n- Degree in Engineering, Supply Chain, Construction Management, Business or a related field.\nPreferred, not mandatory:\n- Experience in energy, nuclear, fusion, aerospace, infrastructure, industrial facilities or other highly regulated technical industries.\n- Experience with German construction markets, contractor networks, permitting interfaces, HSE requirements or industrial site development.\n- Experience in scale-up, project-driven, or first-of-a-kind technical settings.\n- Hands-on experience reviewing and negotiating construction, engineering services, EPC/EPCM and equipment supply contracts, including the specified contract provisions.\nWork location and geographic eligibility:\nLocation: Greater Munich area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Around 8+ years of procurement, sourcing or commercial experience.",
+        "source_quote": "Around 8+ years of procurement, sourcing or commercial experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience negotiating construction, engineering services, EPC/EPCM, or equipment supply contracts.",
+        "source_quote": "Hands-on experience reviewing and negotiating construction, engineering services, EPC/EPCM and equipment supply contracts, including commercial terms, liabilities, warranties, change orders and acceptance provisions.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Strong negotiation and contract management skills.",
+        "source_quote": "Strong negotiation and contract management skills.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Degree in Engineering, Supply Chain, Construction Management, Business or a related field.",
+        "source_quote": "Degree in Engineering, Supply Chain, Construction Management, Business or a related field.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in energy, nuclear, fusion, aerospace, infrastructure, industrial facilities or other highly regulated technical industries.",
+        "source_quote": "Preferred experience in energy, nuclear, fusion, aerospace, infrastructure, industrial facilities or other highly regulated technical industries.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with German construction markets, contractor networks, permitting interfaces, HSE requirements or industrial site development.",
+        "source_quote": "Preferred experience with German construction markets, contractor networks, permitting interfaces, HSE requirements or industrial site development.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience in scale-up, project-driven, or first-of-a-kind technical settings.",
+        "source_quote": "Preferred experience working in scale-up, project-driven or first-of-a-kind technical",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Hands-on experience reviewing and negotiating construction, engineering services, EPC/EPCM and equipment supply contracts, including the specified contract provisions.",
+        "source_quote": "Hands-on experience reviewing and negotiating construction, engineering services, EPC/EPCM and equipment supply contracts, including commercial terms, liabilities, warranties, change orders and acceptance provisions.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Munich area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Munich area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Munich",
+        "OnSite",
+        "Proxima Fusion is hiring a Procurement Manager for Siting and Infrastructure in Munich"
+      ]
+    },
+    "soft_requirements": [
+      "Comfort working with technical stakeholders in fast-moving project environments.",
+      "Pragmatic problem-solving, relationship-building and creative solutions.",
+      "Ability to switch between strategic thinking and execution and navigate multi-stakeholder environments professionally."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "000ca85a0b514b3b848f0c646d554eacb675ffbce1de9d76d621de05a2a6e125",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:20.868710+00:00",
+    "response_id": "chatcmpl-ETyTbagnCIsrayHbI8Od18cWy47xQ",
+    "usage": {
+      "prompt_tokens": 2429,
+      "completion_tokens": 967,
+      "total_tokens": 3396,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1183,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 82,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluent in German and English.",
+        "source_quote": "Fluent in German and English.",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on experience reviewing and negotiating construction, engineering services, EPC/EPCM and equipment supply contracts, including the specified contract provisions.",
+        "effective_requirement": "Hands-on experience negotiating construction, engineering services, EPC/EPCM, or equipment supply contracts.",
+        "reason": "Contract negotiation in these categories is visible from roles/employers; specific provisions are not."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Around 8+ years of procurement, sourcing or commercial experience.",
+      "effective_requirement": "Around 8+ years of procurement, sourcing or commercial experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

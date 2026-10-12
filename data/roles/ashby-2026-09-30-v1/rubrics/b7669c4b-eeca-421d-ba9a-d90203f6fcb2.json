@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "role_id": "b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
+  "snapshot_sha256": "fbc89450ef9241f0143d089bd2b2032bbf5d890c069e6725a83bf6b28f0b9454",
+  "input_sha256": "61952b8f1ae0e8306098553f370d7bdfb014498fb30b324b4bd93ac858ddde44",
+  "rubric_sha256": "b791f92caa631c452a5884763d0de02106889e470731e9b085f6c2c687fa5957",
+  "rubric": {
+    "role_summary": "Senior-to-staff product manager for software product development, leading products from conception through rollout and coordinating product, engineering, design, sales, and marketing.",
+    "search_query": "Find candidates for this role:\nSenior-to-staff product manager for software product development, leading products from conception through rollout and coordinating product, engineering, design, sales, and marketing.\nMandatory professional qualifications:\n- Senior-to-staff-level product management seniority.\n- 6+ years of experience in the software industry.\n- Previous experience in engineering and/or design roles.\nWork location and geographic eligibility:\nLocation: North America or Europe (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Senior-to-staff-level product management seniority.",
+        "source_quote": "We're looking for a senior to staff level product manager to join the team.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "6+ years of experience in the software industry.",
+        "source_quote": "6+ years experience in the software industry",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Previous experience in engineering and/or design roles.",
+        "source_quote": "Previous experience in engineering and/or design roles",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: North America or Europe (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "North America",
+        "Europe"
+      ],
+      "remote_scope": "North America OR Europe",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "North America",
+        "Remote",
+        "Linear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in North America or Europe time zones. You can work from anywhere within those regions."
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional product and operational judgement",
+      "World-class design and product taste",
+      "Curiosity and a propensity to question things deeply",
+      "Speed and clarity"
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "fbc89450ef9241f0143d089bd2b2032bbf5d890c069e6725a83bf6b28f0b9454",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:26.175503+00:00",
+    "response_id": "chatcmpl-ETyQrjtAnlo7r6WgyziiiINgTXAwR",
+    "usage": {
+      "prompt_tokens": 2227,
+      "completion_tokens": 487,
+      "total_tokens": 2714,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 981,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 85,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote-first; open to North America or Europe time zones."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "6+ years experience in the software industry",
+      "effective_requirement": "6+ years of experience in the software industry.",
+      "kind": "mandatory"
+    }
+  ]
+}

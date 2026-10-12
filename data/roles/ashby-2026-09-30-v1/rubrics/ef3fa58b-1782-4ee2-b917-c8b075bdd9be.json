@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "role_id": "ef3fa58b-1782-4ee2-b917-c8b075bdd9be",
+  "snapshot_sha256": "673d169fe4725a8805028efab4507588c2149884aadc28e5ef9961241cefb2ad",
+  "input_sha256": "08ec5e3021c2eaffe1ea57da2dcbbc337784d358ec3de5b2b4f212770735922a",
+  "rubric_sha256": "2c60446798fe0fa65e6faba7ff0c7ce6f168b545576e7e8656577fe572703ce6",
+  "rubric": {
+    "role_summary": "Founding VP of Regulatory Affairs to build a regulatory function and lead global strategy and submissions for therapeutics and diagnostic biomarkers across neurology, metabolic disease, and ophthalmology.",
+    "search_query": "Find candidates for this role:\nFounding VP of Regulatory Affairs to build a regulatory function and lead global strategy and submissions for therapeutics and diagnostic biomarkers across neurology, metabolic disease, and ophthalmology.\nMandatory professional qualifications:\n- 10+ years of regulatory affairs experience in biotechnology and/or pharmaceuticals, including direct experience as a regulatory lead and in a leadership role.\n- Advanced degree in life sciences, technology, chemistry, or a related discipline.\nPreferred, not mandatory:\n- Exposure to regulatory approvals involving computationally enabled tools or biomarkers, ideally including AI methods.\n- Experience taking therapeutics and diagnostic biomarkers from first-in-human through proof-of-concept to NDA/BLA submission in metabolic disease, neurology/neurodegeneration, or oncology.\n- Advanced degree in life sciences, technology, chemistry, or a related discipline, with either a specialized degree in regulatory science or equivalent practical experience.\n- Demonstrated command of regulations and guidelines governing drug, diagnostic, and device development, including good clinical practice, clinical trial design and execution, clinical pharmacology, biostatistics, and clinical operations.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "10+ years of regulatory affairs experience in biotechnology and/or pharmaceuticals, including direct experience as a regulatory lead and in a leadership role.",
+        "source_quote": "10+ years of experience in regulatory affairs in the biotechnology and/or pharmaceutical industries, including time directly as a regulatory lead and in a leadership role",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Advanced degree in life sciences, technology, chemistry, or a related discipline.",
+        "source_quote": "Advanced degree in life sciences, technology, chemistry, or a related discipline, with a specialized degree in regulatory science (e.g., M.S.) or equivalent practical experience",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Exposure to regulatory approvals involving computationally enabled tools or biomarkers, ideally including AI methods.",
+        "source_quote": "Exposure to regulatory approvals involving computationally-enabled tools or biomarkers, ideally including AI methods",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience taking therapeutics and diagnostic biomarkers from first-in-human through proof-of-concept to NDA/BLA submission in metabolic disease, neurology/neurodegeneration, or oncology.",
+        "source_quote": "Experience taking therapeutics and diagnostic biomarkers from first-in-human through proof-of-concept to NDA/BLA submission in metabolic disease, neurology/neurodegeneration, or oncology",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Advanced degree in life sciences, technology, chemistry, or a related discipline, with either a specialized degree in regulatory science or equivalent practical experience.",
+        "source_quote": "Advanced degree in life sciences, technology, chemistry, or a related discipline, with a specialized degree in regulatory science (e.g., M.S.) or equivalent practical experience",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Demonstrated command of regulations and guidelines governing drug, diagnostic, and device development, including good clinical practice, clinical trial design and execution, clinical pharmacology, biostatistics, and clinical operations.",
+        "source_quote": "Demonstrated command of the regulations and guidelines governing drug, diagnostic, and device development, including good clinical practice, clinical trial design and execution, clinical pharmacology, biostatistics, and clinical operations",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "South San Francisco, CA",
+        "This role can be either onsite three days per week in our South San Francisco office or hybrid at roughly one week per month, with additional travel to medical and regulatory science conferences and health authority engagements."
+      ]
+    },
+    "soft_requirements": [
+      "Works effectively across diverse backgrounds and functions, including clinical, translational, computational, and life sciences.",
+      "Interpersonal skills that motivate colleagues.",
+      "Motivation to build a regulatory function from scratch, including writing initial SOPs."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "673d169fe4725a8805028efab4507588c2149884aadc28e5ef9961241cefb2ad",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:05.896504+00:00",
+    "response_id": "chatcmpl-ETySPNuEkryPelMJPZF5nv5M1Rjxy",
+    "usage": {
+      "prompt_tokens": 2946,
+      "completion_tokens": 977,
+      "total_tokens": 3923,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1700,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Advanced degree in life sciences, technology, chemistry, or a related discipline, with either a specialized degree in regulatory science or equivalent practical experience.",
+        "effective_requirement": "Advanced degree in life sciences, technology, chemistry, or a related discipline.",
+        "reason": "Advanced degree is visible; the regulatory-science alternative is covered by experience."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience taking therapeutics and diagnostic biomarkers from first-in-human through proof-of-concept to NDA/BLA submission in metabolic disease, neurology/neurodegeneration, or oncology.",
+        "source_quote": "Experience taking therapeutics and diagnostic biomarkers from first-in-human through proof-of-concept to NDA/BLA submission in metabolic disease, neurology/neurodegeneration, or oncology",
+        "verification": "profile",
+        "reason": "The full FIH-to-NDA/BLA progression in specific therapeutic areas is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Demonstrated command of regulations and guidelines governing drug, diagnostic, and device development, including good clinical practice, clinical trial design and execution, clinical pharmacology, biostatistics, and clinical operations.",
+        "source_quote": "Demonstrated command of the regulations and guidelines governing drug, diagnostic, and device development, including good clinical practice, clinical trial design and execution, clinical pharmacology, biostatistics, and clinical operations",
+        "verification": "profile",
+        "reason": "Command of a long list of regulations and clinical disciplines is rarely itemized."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "10+ years of experience in regulatory affairs in the biotechnology and/or pharmaceutical industries, including time directly as a regulatory lead and in a leadership role",
+      "effective_requirement": "10+ years of regulatory affairs experience in biotechnology and/or pharmaceuticals, including direct experience as a regulatory lead and in a leadership role.",
+      "kind": "mandatory"
+    }
+  ]
+}

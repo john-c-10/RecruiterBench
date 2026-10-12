@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "role_id": "325d3c1b-c9e6-439d-9981-6b44107b6333",
+  "snapshot_sha256": "a5cc8ca2a77e48fa8e5c3516a6c924fb32221b718485d8e5e5fd7222c67a1306",
+  "input_sha256": "ae252baa2bec03a08dbb9940b209db12f8b31e181f6e62e4d4286a38f9c9658d",
+  "rubric_sha256": "8a041dc0f8336697ca4e73dde1715589e1179775ede68e19799623c2dd34ae84",
+  "rubric": {
+    "role_summary": "Fixed-term field sales and training role covering five Sephora stores in London. Responsible for retail sell-out, training Beauty Advisor teams, store relationships, and in-store brand presentation.",
+    "search_query": "Find candidates for this role:\nFixed-term field sales and training role covering five Sephora stores in London. Responsible for retail sell-out, training Beauty Advisor teams, store relationships, and in-store brand presentation.\nMandatory professional qualifications:\n- Either 2+ years in prestige cosmetic sales and education, or experience as a senior Beauty Advisor ready to advance.\n- Experience delivering product training or demonstrations in a retail beauty setting.\nPreferred, not mandatory:\n- Sephora experience.\n- K-Beauty knowledge.\n- A track record of driving sell-out in a retail environment.\n- Experience delivering training, in-store events, and product demonstrations to a floor team.\nWork location and geographic eligibility:\nLocation: Greater London, United Kingdom area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Either 2+ years in prestige cosmetic sales and education, or experience as a senior Beauty Advisor ready to advance.",
+        "source_quote": "2 to 5 years in prestige cosmetic sales and education, or a senior Beauty Advisor ready to take their career to the next level",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience delivering product training or demonstrations in a retail beauty setting.",
+        "source_quote": "Confident delivering training, in-store events, and product demonstrations to a floor team",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Sephora experience.",
+        "source_quote": "Sephora experience strongly preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "K-Beauty knowledge.",
+        "source_quote": "K-Beauty knowledge is a big plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "A track record of driving sell-out in a retail environment.",
+        "source_quote": "A track record of driving sell-out in a retail environment",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience delivering training, in-store events, and product demonstrations to a floor team.",
+        "source_quote": "Confident delivering training, in-store events, and product demonstrations to a floor team",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater London, United Kingdom area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater London, United Kingdom area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "London",
+        "Remote",
+        "Location: London, UK. Field-based retail role (in-store at assigned Sephora location, mobile as needed)",
+        "Based in London with the right to work in the UK"
+      ]
+    },
+    "soft_requirements": [
+      "Commercially minded and customer centric, with excellent interpersonal and communication skills.",
+      "Self-directed and highly organised.",
+      "Passionate about skincare, with energy for in-store work."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "a5cc8ca2a77e48fa8e5c3516a6c924fb32221b718485d8e5e5fd7222c67a1306",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:39.889307+00:00",
+    "response_id": "chatcmpl-ETyTvgw0M7t5NPfHw7rennw8unhxO",
+    "usage": {
+      "prompt_tokens": 2505,
+      "completion_tokens": 990,
+      "total_tokens": 3495,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1259,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluent English.",
+        "source_quote": "Fluent English",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Right to work in the UK.",
+        "source_quote": "Based in London with the right to work in the UK",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Available for full-time work five days a week, including weekend coverage.",
+        "source_quote": "Hours: Full-time, 5 days a week, including weekend coverage.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Able to travel up to 20% of the time, subject to seasonal and business needs.",
+        "source_quote": "Travel: Up to 20% of your time, subject to change by season and business needs.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience delivering training, in-store events, and product demonstrations to a floor team.",
+        "effective_requirement": "Experience delivering product training or demonstrations in a retail beauty setting.",
+        "reason": "Training/demo roles are observable; full event list is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "A track record of driving sell-out in a retail environment.",
+        "source_quote": "A track record of driving sell-out in a retail environment",
+        "verification": "profile",
+        "reason": "Sell-out track record is a performance claim rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2 to 5 years in prestige cosmetic sales and education, or a senior Beauty Advisor ready to take their career to the next level",
+      "effective_requirement": "Either 2+ years in prestige cosmetic sales and education, or experience as a senior Beauty Advisor ready to advance.",
+      "kind": "mandatory"
+    }
+  ]
+}

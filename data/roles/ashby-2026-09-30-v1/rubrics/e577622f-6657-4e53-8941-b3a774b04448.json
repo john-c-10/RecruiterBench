@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "role_id": "e577622f-6657-4e53-8941-b3a774b04448",
+  "snapshot_sha256": "b53b1a5c41dc1ee2e3688ec0113c82a4759adac61a19cd72a144f53286b14eec",
+  "input_sha256": "0408e0cc06e5289b11a9637919cedb549968c7261e4db4f1b4aa6f497bb0f205",
+  "rubric_sha256": "0ee5f844fda87cda41f1cadf12d83673c68d090cc14f8f45c176ebb0b5f0b358",
+  "rubric": {
+    "role_summary": "Data Scientist developing data products, models, reporting, and insights for finance-related product and business decisions, working with product, engineering, design, and business teams.",
+    "search_query": "Find candidates for this role:\nData Scientist developing data products, models, reporting, and insights for finance-related product and business decisions, working with product, engineering, design, and business teams.\nMandatory professional qualifications:\n- Minimum of 4 years of industry experience as a Data Scientist.\n- SQL proficiency.\n- Experience with BI tools or dashboards.\nPreferred, not mandatory:\n- SQL experience with Redshift, Snowflake, or BigQuery.\n- Familiarity with Looker, Omni, Sigma, Hex, or an equivalent BI tool.\n- Experience with the modern data stack, such as Fivetran, Snowflake, dbt, Looker, Hightouch, or equivalents.\n- Perspective on the analytics engineering development cycle.\n- Experience in payments and financial technology.\n- Familiarity with B2B enterprise sales cycle metrics and processes.\n- Strong SQL knowledge and ability to write efficient SQL queries.\n- Familiarity with BI tools and experience distributing data insights via reports and dashboards.\n- Track record of shipping products or features at scale.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Minimum of 4 years of industry experience as a Data Scientist.",
+        "source_quote": "Minimum of 4 years of industry experience as a Data Scientist",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "SQL proficiency.",
+        "source_quote": "Strong knowledge of SQL (preferably Redshift, Snowflake, BigQuery) and how to write efficient SQL queries",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with BI tools or dashboards.",
+        "source_quote": "Familiarity with BI tools (preferably Looker, Omni, Sigma, Hex or equivalent) and experience distributing data insights via reports and dashboards",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "SQL experience with Redshift, Snowflake, or BigQuery.",
+        "source_quote": "preferably Redshift, Snowflake, BigQuery",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with Looker, Omni, Sigma, Hex, or an equivalent BI tool.",
+        "source_quote": "preferably Looker, Omni, Sigma, Hex or equivalent",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with the modern data stack, such as Fivetran, Snowflake, dbt, Looker, Hightouch, or equivalents.",
+        "source_quote": "Experience with the modern data stack (Fivetran / Snowflake / dbt / Looker / Hightouch or equivalents)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Perspective on the analytics engineering development cycle.",
+        "source_quote": "Strong perspective on analytics engineering development cycle (data modeling, version control, documentation + testing, best practices for codebase development)",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience in payments and financial technology.",
+        "source_quote": "Experience within the payments and financial technology space",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Familiarity with B2B enterprise sales cycle metrics and processes.",
+        "source_quote": "Familiarity with B2B enterprise sales cycle metrics and processes",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Strong SQL knowledge and ability to write efficient SQL queries.",
+        "source_quote": "Strong knowledge of SQL (preferably Redshift, Snowflake, BigQuery) and how to write efficient SQL queries",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Familiarity with BI tools and experience distributing data insights via reports and dashboards.",
+        "source_quote": "Familiarity with BI tools (preferably Looker, Omni, Sigma, Hex or equivalent) and experience distributing data insights via reports and dashboards",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Track record of shipping products or features at scale.",
+        "source_quote": "Track record of shipping high quality products and features at scale",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "offered",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York, NY (HQ)",
+        "San Francisco, CA",
+        "Remote (US)",
+        "Hybrid",
+        "Relocation expense coverage to NYC or SF (if needed)"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to thrive in a fast-paced, constantly improving start-up environment focused on iterative technical solutions.",
+      "Judgment about product or feature quality."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "b53b1a5c41dc1ee2e3688ec0113c82a4759adac61a19cd72a144f53286b14eec",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:12.035393+00:00",
+    "response_id": "chatcmpl-ETyQajT8VMg2Rogjoaw5wTDZo7iLL",
+    "usage": {
+      "prompt_tokens": 2783,
+      "completion_tokens": 1022,
+      "total_tokens": 3805,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1537,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote work is offered; the remote eligibility region replaces the office alternatives."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Strong SQL knowledge and ability to write efficient SQL queries.",
+        "effective_requirement": "SQL proficiency.",
+        "reason": "SQL is commonly listed or implied; query efficiency is not observable."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Familiarity with BI tools and experience distributing data insights via reports and dashboards.",
+        "effective_requirement": "Experience with BI tools or dashboards.",
+        "reason": "BI tools/dashboards are commonly listed; distributing insights is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Track record of shipping products or features at scale.",
+        "source_quote": "Track record of shipping high quality products and features at scale",
+        "verification": "profile",
+        "reason": "Shipping at scale is an outcome claim rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Minimum of 4 years of industry experience as a Data Scientist",
+      "effective_requirement": "Minimum of 4 years of industry experience as a Data Scientist.",
+      "kind": "mandatory"
+    }
+  ]
+}

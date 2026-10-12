@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "role_id": "b06ef00c-d377-4b83-b875-94f49a03bff2",
+  "snapshot_sha256": "d8d958ad8f6099721a7460a76cf46db8d02c7f43124e1f69aa4d0bfa5824f1fc",
+  "input_sha256": "3471a1593785df04b0036a8f9a4052303e5ceba871164ef00186fabd08468c98",
+  "rubric_sha256": "06a2276f16d94c29064ef1a9ccfa362696cbf0b26246e62570a718519703a8b6",
+  "rubric": {
+    "role_summary": "First dedicated recruiting and people operations hire, responsible for full-cycle technical and operations recruiting and building onboarding, HR systems, benefits, and other people processes as the company scales.",
+    "search_query": "Find candidates for this role:\nFirst dedicated recruiting and people operations hire, responsible for full-cycle technical and operations recruiting and building onboarding, HR systems, benefits, and other people processes as the company scales.\nMandatory professional qualifications:\n- 3+ years of recruiting experience.\n- Experience recruiting technical talent.\n- Hands-on people operations experience.\nPreferred, not mandatory:\n- 3+ years of recruiting experience, with real ownership in a fast-growing startup or high-performance environment.\n- Track record of personally recruiting and closing technical talent.\n- Experience helping an organization scale from 10's of employees to 100+.\n- Ability to source candidates who are not actively applying.\n- Hands-on experience with HRIS, benefits, onboarding, and other core people operations.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years of recruiting experience.",
+        "source_quote": "3-7+ years of experience recruiting, with real ownership in a fast-growing startup or high-performance environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience recruiting technical talent.",
+        "source_quote": "A track record of personally recruiting and closing exceptional technical talent.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Hands-on people operations experience.",
+        "source_quote": "Hands-on experience with HRIS, benefits, onboarding, and other core people operations.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "3+ years of recruiting experience, with real ownership in a fast-growing startup or high-performance environment.",
+        "source_quote": "3-7+ years of experience recruiting, with real ownership in a fast-growing startup or high-performance environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Track record of personally recruiting and closing technical talent.",
+        "source_quote": "A track record of personally recruiting and closing exceptional technical talent.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience helping an organization scale from 10's of employees to 100+.",
+        "source_quote": "Experience helping an organization scale from 10's of employees to 100+.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Ability to source candidates who are not actively applying.",
+        "source_quote": "Strong sourcing instincts and the creativity to reach candidates who are not actively applying.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Hands-on experience with HRIS, benefits, onboarding, and other core people operations.",
+        "source_quote": "Hands-on experience with HRIS, benefits, onboarding, and other core people operations.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco",
+        "Full-time role, five days a week at our San Francisco office."
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional technical talent judgment.",
+      "Strong sourcing instincts and creativity.",
+      "Strong operating rigor across recruiting funnels, headcount plans, and people systems.",
+      "Comfort owning processes that create a stellar work environment.",
+      "Ability to work in a fast-moving environment that sometimes involves staying late or working weekends."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "d8d958ad8f6099721a7460a76cf46db8d02c7f43124e1f69aa4d0bfa5824f1fc",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:58.388831+00:00",
+    "response_id": "chatcmpl-ETyVCrsZX1ozhWhLbCgceTldkP6TP",
+    "usage": {
+      "prompt_tokens": 2330,
+      "completion_tokens": 790,
+      "total_tokens": 3120,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1084,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 108,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "3+ years of recruiting experience, with real ownership in a fast-growing startup or high-performance environment.",
+        "effective_requirement": "3+ years of recruiting experience.",
+        "reason": "Recruiting years are observable; real ownership qualifier is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Track record of personally recruiting and closing technical talent.",
+        "effective_requirement": "Experience recruiting technical talent.",
+        "reason": "Technical recruiting is observable from titles; personal closing is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on experience with HRIS, benefits, onboarding, and other core people operations.",
+        "effective_requirement": "Hands-on people operations experience.",
+        "reason": "People ops experience is observable; every sub-area listed is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience helping an organization scale from 10's of employees to 100+.",
+        "source_quote": "Experience helping an organization scale from 10's of employees to 100+.",
+        "verification": "profile",
+        "reason": "Scaling outcome is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to source candidates who are not actively applying.",
+        "source_quote": "Strong sourcing instincts and the creativity to reach candidates who are not actively applying.",
+        "verification": "profile",
+        "reason": "Sourcing passive candidates is a practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3-7+ years of experience recruiting, with real ownership in a fast-growing startup or high-performance environment.",
+      "effective_requirement": "3+ years of recruiting experience.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P1",
+      "source_quote": "3-7+ years of experience recruiting, with real ownership in a fast-growing startup or high-performance environment.",
+      "effective_requirement": "3+ years of recruiting experience, with real ownership in a fast-growing startup or high-performance environment.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

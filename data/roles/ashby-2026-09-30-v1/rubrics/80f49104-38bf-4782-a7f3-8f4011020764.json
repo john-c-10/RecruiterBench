@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "role_id": "80f49104-38bf-4782-a7f3-8f4011020764",
+  "snapshot_sha256": "f899ccfe37c452f1d2fb8865ff8aa32ea8f90eea9dca4a6304663a61ae196064",
+  "input_sha256": "ea241c574678c17e890d2e070f6e67c332300363990dd0f985ec02802d3fa993",
+  "rubric_sha256": "5296290eb3113b9c63d791c8c9e8dee7ce48583781395857675f2967048686df",
+  "rubric": {
+    "role_summary": "Scientific communication and claims strategy role for personalized hair and skin care, translating research and product testing into substantiated content and coordinating across R&D, brand, and product teams.",
+    "search_query": "Find candidates for this role:\nScientific communication and claims strategy role for personalized hair and skin care, translating research and product testing into substantiated content and coordinating across R&D, brand, and product teams.\nMandatory professional qualifications:\n- Scientific or technical background in cosmetic science, dermatology, biology, or a related field.\n- 5+ years of experience in scientific communication, claims substantiation, or R&D–marketing liaison roles.\nPreferred, not mandatory:\n- Experience in beauty/cosmetics or a related regulated industry.\n- French language skills.\n- Project management skills.\nWork location and geographic eligibility:\nLocation: Greater Paris area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Scientific or technical background in cosmetic science, dermatology, biology, or a related field.",
+        "source_quote": "Strong scientific/technical background (cosmetic science, dermatology, biology, or related field)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "5+ years of experience in scientific communication, claims substantiation, or R&D–marketing liaison roles.",
+        "source_quote": "5 to 10 years of experience in scientific communication, claims substantiation, or R&D-marketing liaison roles",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in beauty/cosmetics or a related regulated industry.",
+        "source_quote": "ideally in beauty/cosmetics or a related regulated industry",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "French language skills.",
+        "source_quote": "French a plus, given cross-team collaboration",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Project management skills.",
+        "source_quote": "strong project management skills",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Paris area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Paris area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Paris",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to move between deep science and brand storytelling.",
+      "Appetite for AI tools and agentic AI, and curiosity about AI-amplified projects.",
+      "Excellent communication quality beyond English-language proficiency.",
+      "Creative thinking and a willingness to challenge the status quo.",
+      "Solution- and business-oriented, resourceful approach.",
+      "Comfort with both strategic and hands-on work, flexibility, and adaptability.",
+      "Teamwork and ability to build trust across scientific and non-scientific stakeholders.",
+      "Rigor, tenacity, and results orientation."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "f899ccfe37c452f1d2fb8865ff8aa32ea8f90eea9dca4a6304663a61ae196064",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:40.077566+00:00",
+    "response_id": "chatcmpl-ETyTwD3Nd9mLrogoCGXlBN9aoa6ev",
+    "usage": {
+      "prompt_tokens": 2878,
+      "completion_tokens": 761,
+      "total_tokens": 3639,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1632,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Written and verbal communication skills in English.",
+        "source_quote": "Excellent written and verbal communication skills in English",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Project management skills.",
+        "source_quote": "strong project management skills",
+        "verification": "profile",
+        "reason": "Generic project-management skill is largely unstated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "5 to 10 years of experience in scientific communication, claims substantiation, or R&D-marketing liaison roles",
+      "effective_requirement": "5+ years of experience in scientific communication, claims substantiation, or R&D–marketing liaison roles.",
+      "kind": "mandatory"
+    }
+  ]
+}

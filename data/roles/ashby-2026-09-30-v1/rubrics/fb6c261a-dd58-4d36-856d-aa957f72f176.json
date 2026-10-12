@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "role_id": "fb6c261a-dd58-4d36-856d-aa957f72f176",
+  "snapshot_sha256": "5e7bc19292cdc37fb63c548375e7139d5e5830513e4f80ce7f9819c23364c46e",
+  "input_sha256": "818697440239efd91f3ab9a479dad5dee6b6f5e10d45c9a276c3eb40bff2585f",
+  "rubric_sha256": "31897b849af65670f0ce06bad266a84eb982ebc2b0fa10ec0a0c6d03512b2b1f",
+  "rubric": {
+    "role_summary": "Regulatory systems engineering role supporting NRC licensing for a portable nuclear microreactor. Own license-application deliverables, coordinate engineering inputs and regulator interactions, and integrate analysis and test results into regulatory submissions.",
+    "search_query": "Find candidates for this role:\nRegulatory systems engineering role supporting NRC licensing for a portable nuclear microreactor. Own license-application deliverables, coordinate engineering inputs and regulator interactions, and integrate analysis and test results into regulatory submissions.\nMandatory professional qualifications:\n- Bachelor’s degree from an accredited institution in nuclear engineering, mechanical engineering, electrical engineering, computer science, or a similar technical field.\n- 2+ years of experience certifying, regulating, qualifying, or auditing hardware that was manufactured, deployed, and iteratively improved.\n- Applied understanding of requirements derivation, negotiation, and verification OR experience with the product-design process, especially defining systems, interfaces, and specifications.\nPreferred, not mandatory:\n- 5+ years of experience working in a manufacturing environment with strict regulatory oversight.\n- Experience working on a nuclear project with DOE or NRC regulation.\n- Experience tailoring or implementing NQA-1, ISO9001, AS9100, or other industrial standards.\n- Experience owning, designing, building, or testing hardware that has seen production.\n- Ability to apply fundamental engineering principles to regulatory efforts.\n- Project management experience driving schedules forward.\n- Ability to write technical documentation.\nWork location and geographic eligibility:\nLocation: Greater Los Angeles area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s degree from an accredited institution in nuclear engineering, mechanical engineering, electrical engineering, computer science, or a similar technical field.",
+        "source_quote": "Bachelor’s degree in one of the following disciplines: nuclear engineering, mechanical engineering, electrical engineering, computer science, or similar technical field from an accredited institution.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "2+ years of experience certifying, regulating, qualifying, or auditing hardware that was manufactured, deployed, and iteratively improved.",
+        "source_quote": "2+ years of experience certifying, regulating, qualifying or auditing hardware that was manufactured, deployed, and iteratively improved.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Applied understanding of requirements derivation, negotiation, and verification OR experience with the product-design process, especially defining systems, interfaces, and specifications.",
+        "source_quote": "Applied understanding of requirement derivation, negotiation and verification or experience with the product design process especially as it relates to defining systems, interfaces and specifications.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "5+ years of experience working in a manufacturing environment with strict regulatory oversight.",
+        "source_quote": "5+ years of experience working in a manufacturing environment with strict regulatory oversight.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience working on a nuclear project with DOE or NRC regulation.",
+        "source_quote": "Experience working on a nuclear project with DOE or NRC regulation.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience tailoring or implementing NQA-1, ISO9001, AS9100, or other industrial standards.",
+        "source_quote": "Experience tailoring or implementing NQA-1, ISO9001, AS9100, or other industrial standards.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience owning, designing, building, or testing hardware that has seen production.",
+        "source_quote": "Experience owning, designing, building, or testing hardware that has seen production.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Ability to apply fundamental engineering principles to regulatory efforts.",
+        "source_quote": "Ability to apply fundamental engineering principles to regulatory efforts.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Project management experience driving schedules forward.",
+        "source_quote": "Excellent project management skills and experience in driving schedules forward.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Ability to write technical documentation.",
+        "source_quote": "ability to navigate regulatory conversations effectively and write technical documentation.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Los Angeles area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Los Angeles area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "El Segundo, CA",
+        "Must work 100% onsite at El Segundo HQ."
+      ]
+    },
+    "soft_requirements": [
+      "Excellent verbal and written communication and negotiation abilities; ability to navigate regulatory conversations effectively.",
+      "Strong ability to lead ambiguous or uncertain issues through resolution.",
+      "Excellent project management skills."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "5e7bc19292cdc37fb63c548375e7139d5e5830513e4f80ce7f9819c23364c46e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:38.748996+00:00",
+    "response_id": "chatcmpl-ETyQzv5HJdVeY8ySViFxmg27Aer6K",
+    "usage": {
+      "prompt_tokens": 2613,
+      "completion_tokens": 1231,
+      "total_tokens": 3844,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1367,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to work extended hours and weekends as necessary.",
+        "source_quote": "Must be willing to work extended hours and weekends as necessary to accomplish our mission",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Capacity to serve in compliance with U.S. export controls; any job offer is contingent on this capacity.",
+        "source_quote": "Any job offer made will be contingent upon the applicant’s capacity to serve in compliance with U.S. export controls.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to write technical documentation.",
+        "source_quote": "ability to navigate regulatory conversations effectively and write technical documentation.",
+        "verification": "profile",
+        "reason": "Technical writing ability is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "2+ years of experience certifying, regulating, qualifying or auditing hardware that was manufactured, deployed, and iteratively improved.",
+      "effective_requirement": "2+ years of experience certifying, regulating, qualifying, or auditing hardware that was manufactured, deployed, and iteratively improved.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P1",
+      "source_quote": "5+ years of experience working in a manufacturing environment with strict regulatory oversight.",
+      "effective_requirement": "5+ years of experience working in a manufacturing environment with strict regulatory oversight.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

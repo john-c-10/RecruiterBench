@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "role_id": "41713803-0e95-4a7f-afe2-6f5b48deae6c",
+  "snapshot_sha256": "457a77c61d831b9d1327eae15e33d70c213c922ff5bd6b772e77fc6cc091cf37",
+  "input_sha256": "a508ed3809c00b8e5b625ca5be5564740821366405a8541a31ecb7cabdd6726c",
+  "rubric_sha256": "8d98fbb4a4a047ad969e7690d8590ae8064a83fa5315672e972048a6b365bce8",
+  "rubric": {
+    "role_summary": "Senior program manager coordinating multinational defense programs involving government, academic, and industry stakeholders, including proposals, budgets, schedules, and program documentation.",
+    "search_query": "Find candidates for this role:\nSenior program manager coordinating multinational defense programs involving government, academic, and industry stakeholders, including proposals, budgets, schedules, and program documentation.\nMandatory professional qualifications:\n- Bachelor’s or Master’s degree in Engineering or Economics, or equivalent.\n- At least 8 years in a relevant role, with increasing levels of ownership.\n- Experience coordinating defense programs.\n- Good understanding of missile systems.\n- Experience with planning, budgeting, resource allocation, scheduling, and project management tools; Microsoft Project, Wrike, and Jira are examples, not individually required.\nPreferred, not mandatory:\n- French, Dutch, Italian, or German.\n- Experience with drones (quadcopters or VTOL) or precision-guided munitions.\n- Experience coordinating multinational defense programs involving prime defense contractors, governmental institutions, and academic institutions.\n- Solid understanding of RFx and tender processes of governmental procurement organizations.\n- Ability to produce customer-facing proposals and documentation.\nWork location and geographic eligibility:\nLocation: Greater Brussels, Belgium area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s or Master’s degree in Engineering or Economics, or equivalent.",
+        "source_quote": "Bachelor’s or Master’s Degree in Engineering, Economics, or equivalent",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "At least 8 years in a relevant role, with increasing levels of ownership.",
+        "source_quote": "At least 8 years in relevant role, with increasing levels of ownership",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience coordinating defense programs.",
+        "source_quote": "Demonstrated experience coordinating multinational defense program with the involvement of prime defense contractors, governmental and academic institutions.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Good understanding of missile systems.",
+        "source_quote": "Good understanding of missile systems",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Experience with planning, budgeting, resource allocation, scheduling, and project management tools; Microsoft Project, Wrike, and Jira are examples, not individually required.",
+        "source_quote": "Experience with planning, budgeting, resource allocation and scheduling, and with project management tools such as Microsoft Project, Wrike and Jira",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "French, Dutch, Italian, or German.",
+        "source_quote": "French, Dutch, Italian or German is a plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with drones (quadcopters or VTOL) or precision-guided munitions.",
+        "source_quote": "Experience with drones (quadcopters, VTOL) or precision-guided munitions",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience coordinating multinational defense programs involving prime defense contractors, governmental institutions, and academic institutions.",
+        "source_quote": "Demonstrated experience coordinating multinational defense program with the involvement of prime defense contractors, governmental and academic institutions.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Solid understanding of RFx and tender processes of governmental procurement organizations.",
+        "source_quote": "Solid understanding of RFx and tender processes of governmental procurement organizations",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Ability to produce customer-facing proposals and documentation.",
+        "source_quote": "Demonstrated ability to produce high-quality, customer-facing proposals and documentation",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Brussels, Belgium area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Brussels, Belgium area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Location: Onsite in Brussels, Belgium. Our office is close to Central Station.",
+        "This role is only open to candidates with right to work in Belgium. We cannot provide visa sponsorship at this time."
+      ]
+    },
+    "soft_requirements": [
+      "Highly motivated; attention to detail while retaining the bigger picture; excellent interpersonal communication; self-starter comfortable with ambiguity and new challenges.",
+      "Produces high-quality work."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "457a77c61d831b9d1327eae15e33d70c213c922ff5bd6b772e77fc6cc091cf37",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:13.950963+00:00",
+    "response_id": "chatcmpl-ETyRXmylinKkltVscsx1Sb9LamJto",
+    "usage": {
+      "prompt_tokens": 1969,
+      "completion_tokens": 990,
+      "total_tokens": 2959,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 723,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 136,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Written and spoken English communication skills.",
+        "source_quote": "Excellent interpersonal communication skills in written and spoken English; French, Dutch, Italian or German is a plus",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Right to work in Belgium without visa sponsorship.",
+        "source_quote": "This role is only open to candidates with right to work in Belgium. We cannot provide visa sponsorship at this time.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience coordinating multinational defense programs involving prime defense contractors, governmental institutions, and academic institutions.",
+        "effective_requirement": "Experience coordinating defense programs.",
+        "reason": "Defense program management is observable; multinational partner mix is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Solid understanding of RFx and tender processes of governmental procurement organizations.",
+        "source_quote": "Solid understanding of RFx and tender processes of governmental procurement organizations",
+        "verification": "profile",
+        "reason": "Tender/RFx process knowledge is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to produce customer-facing proposals and documentation.",
+        "source_quote": "Demonstrated ability to produce high-quality, customer-facing proposals and documentation",
+        "verification": "profile",
+        "reason": "Proposal writing is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "At least 8 years in relevant role, with increasing levels of ownership",
+      "effective_requirement": "At least 8 years in a relevant role, with increasing levels of ownership.",
+      "kind": "mandatory"
+    }
+  ]
+}

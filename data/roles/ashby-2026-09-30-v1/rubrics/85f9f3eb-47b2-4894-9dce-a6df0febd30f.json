@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "role_id": "85f9f3eb-47b2-4894-9dce-a6df0febd30f",
+  "snapshot_sha256": "68b022c1a917e9d1cdecec9370583cb19a93195a939cf5e25ecfe154291b1d06",
+  "input_sha256": "6d807c9f0a3737c7a8ed22ed55ddb79175d8501b464a93f74349c0bc0cb75484",
+  "rubric_sha256": "4e58b6bb4de6ae2c3be13878a0ae407a29a32b6e7ead9a0b811c6a4b775cac0b",
+  "rubric": {
+    "role_summary": "Creative director for performance video advertising, leading paid-social creative strategy, concepts, scripts, testing, and a creative team, with AI-assisted production and client-facing work.",
+    "search_query": "Find candidates for this role:\nCreative director for performance video advertising, leading paid-social creative strategy, concepts, scripts, testing, and a creative team, with AI-assisted production and client-facing work.\nMandatory professional qualifications:\n- 3+ years in creative direction, paid social advertising, or agency-side performance creative.\n- Experience managing creative teams.\n- Proficiency with Premiere, After Effects, CapCut, or equivalent.\nPreferred, not mandatory:\n- Former creative agency owner or co-founder.\n- Fluency in social-first ad formats and user behavior on major platforms.\n- Experience using metrics to guide creative decisions.\n- Experience managing creative teams in fast-paced, deadline-driven environments.\n- Hands-on experience with AI creative tools, such as Veo3, Sora2, Kling, or similar, and skill turning them into repeatable production workflows.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years in creative direction, paid social advertising, or agency-side performance creative.",
+        "source_quote": "3+ years in creative direction, paid social advertising, or agency-side performance creative.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience managing creative teams.",
+        "source_quote": "Experience managing creative teams in fast-paced, deadline-driven environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Proficiency with Premiere, After Effects, CapCut, or equivalent.",
+        "source_quote": "Proficient with Premiere, After Effects, CapCut, or equivalent.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Former creative agency owner or co-founder.",
+        "source_quote": "Bonus: ex-creative agency owner or co-founder—you know what it takes to build a creative operation from the ground up.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Fluency in social-first ad formats and user behavior on major platforms.",
+        "source_quote": "Deep fluency in social-first ad formats and real user behavior on major platforms.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience using metrics to guide creative decisions.",
+        "source_quote": "Data-aware: you use metrics to guide creative decisions, not just gut instinct.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience managing creative teams in fast-paced, deadline-driven environments.",
+        "source_quote": "Experience managing creative teams in fast-paced, deadline-driven environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Hands-on experience with AI creative tools, such as Veo3, Sora2, Kling, or similar, and skill turning them into repeatable production workflows.",
+        "source_quote": "Hands-on with AI creative tools (Veo3, Sora2, Kling, or similar) and skilled at turning them into repeatable production workflows.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Mountain View",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Hands-on, builder-oriented creative leadership.",
+      "Strong conceptual thinking about hooks and messaging.",
+      "Systems thinking and ability to design scalable frameworks.",
+      "Communication skills for client presentations and team leadership.",
+      "AI prompting intuition for producing usable creative results."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "68b022c1a917e9d1cdecec9370583cb19a93195a939cf5e25ecfe154291b1d06",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:03.304255+00:00",
+    "response_id": "chatcmpl-ETyUKpCOmnuTvz76ihEgLUdPudcs8",
+    "usage": {
+      "prompt_tokens": 2284,
+      "completion_tokens": 810,
+      "total_tokens": 3094,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1038,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience managing creative teams in fast-paced, deadline-driven environments.",
+        "effective_requirement": "Experience managing creative teams.",
+        "reason": "Creative team management observable from titles; environment qualifier is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluency in social-first ad formats and user behavior on major platforms.",
+        "source_quote": "Deep fluency in social-first ad formats and real user behavior on major platforms.",
+        "verification": "profile",
+        "reason": "Fluency in formats/user behavior is unstated (0.96 strict fail)."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using metrics to guide creative decisions.",
+        "source_quote": "Data-aware: you use metrics to guide creative decisions, not just gut instinct.",
+        "verification": "profile",
+        "reason": "Data-driven practice is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Hands-on experience with AI creative tools, such as Veo3, Sora2, Kling, or similar, and skill turning them into repeatable production workflows.",
+        "source_quote": "Hands-on with AI creative tools (Veo3, Sora2, Kling, or similar) and skilled at turning them into repeatable production workflows.",
+        "verification": "profile",
+        "reason": "Specific AI creative tool use and workflows rarely stated (0.91 strict fail)."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3+ years in creative direction, paid social advertising, or agency-side performance creative.",
+      "effective_requirement": "3+ years in creative direction, paid social advertising, or agency-side performance creative.",
+      "kind": "mandatory"
+    }
+  ]
+}

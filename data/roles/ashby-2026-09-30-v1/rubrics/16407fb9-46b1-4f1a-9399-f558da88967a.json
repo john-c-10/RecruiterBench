@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "role_id": "16407fb9-46b1-4f1a-9399-f558da88967a",
+  "snapshot_sha256": "6b092b78b596ad216f46bae5c7c273ae1599c9f2b3afac52a1b4152e904edcfb",
+  "input_sha256": "d4ec977d91214bc5f883201a2297aef66a5e38b87fe397bfe8db729d5370c6f1",
+  "rubric_sha256": "9cce150f333eb217e302b1888cfccd4cbda3d52b2f7e41ea0a49c9b56ac431cb",
+  "rubric": {
+    "role_summary": "Senior product manager for electric-vehicle financing and mobility products, owning the direction of software and data products, engineering systems, internal processes, and business intelligence.",
+    "search_query": "Find candidates for this role:\nSenior product manager for electric-vehicle financing and mobility products, owning the direction of software and data products, engineering systems, internal processes, and business intelligence.\nMandatory professional qualifications:\n- 4+ years of product management experience.\n- Experience working on a backend or API-first product.\n- Experience working on a B2C product.\n- Experience with IoT products.\nPreferred, not mandatory:\n- Technical and/or analytical skills, including the ability to conduct complex data analysis independently.\n- Proven ability to solve technical and/or analytical problems.\n- Experience with IoT products and remote device control best practices.\n- Experience integrating SaaS CRM with custom software.\n- Experience with agile methodologies and cross-functional team leadership.\n- Experience in data-driven decision making and strategy development.\nWork location and geographic eligibility:\nLocation: Greater Nairobi, Kenya area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "4+ years of product management experience.",
+        "source_quote": "4+ years of product management experience",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience working on a backend or API-first product.",
+        "source_quote": "Experience working on a “backend” or API-first product",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience working on a B2C product.",
+        "source_quote": "Experience working on a B2C product",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with IoT products.",
+        "source_quote": "Experience with IoT products and remote device control best practices",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Technical and/or analytical skills, including the ability to conduct complex data analysis independently.",
+        "source_quote": "Strong technical and/or analytical skills, including the ability to conduct your own complex data analysis",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Proven ability to solve technical and/or analytical problems.",
+        "source_quote": "Proven ability in solving technical and/or analytical problems",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with IoT products and remote device control best practices.",
+        "source_quote": "Experience with IoT products and remote device control best practices",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience integrating SaaS CRM with custom software.",
+        "source_quote": "Experience with SaaS CRM to custom software integrations",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience with agile methodologies and cross-functional team leadership.",
+        "source_quote": "Experience with agile methodologies and cross-functional team leadership",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience in data-driven decision making and strategy development.",
+        "source_quote": "Experience in data-driven decision making and strategy development",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Nairobi, Kenya area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Nairobi, Kenya area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Nairobi",
+        "Mombasa ",
+        "Hybrid",
+        "This is primarily a Hybrid role based in Nairobi, Kenya, with moderate work travel expected. Therefore an ideal candidate should either be based in Kenya or be willing to relocate if/once successful."
+      ]
+    },
+    "soft_requirements": [
+      "Ability to work with diverse, distributed teams across multiple countries.",
+      "Strong interpersonal, communication, and collaboration skills."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "6b092b78b596ad216f46bae5c7c273ae1599c9f2b3afac52a1b4152e904edcfb",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:29.717614+00:00",
+    "response_id": "chatcmpl-ETyRnhbRWMQeiq9niHh5ZuebOo0S0",
+    "usage": {
+      "prompt_tokens": 2902,
+      "completion_tokens": 1068,
+      "total_tokens": 3970,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1656,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 111,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to undertake moderate work travel.",
+        "source_quote": "with moderate work travel expected",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience with IoT products and remote device control best practices.",
+        "effective_requirement": "Experience with IoT products.",
+        "reason": "IoT domain is observable; best-practice knowledge is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Technical and/or analytical skills, including the ability to conduct complex data analysis independently.",
+        "source_quote": "Strong technical and/or analytical skills, including the ability to conduct your own complex data analysis",
+        "verification": "profile",
+        "reason": "Analytical skill claims are unobservable."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Proven ability to solve technical and/or analytical problems.",
+        "source_quote": "Proven ability in solving technical and/or analytical problems",
+        "verification": "profile",
+        "reason": "Problem-solving ability is unobservable."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience integrating SaaS CRM with custom software.",
+        "source_quote": "Experience with SaaS CRM to custom software integrations",
+        "verification": "profile",
+        "reason": "Specific integration experience rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience with agile methodologies and cross-functional team leadership.",
+        "source_quote": "Experience with agile methodologies and cross-functional team leadership",
+        "verification": "profile",
+        "reason": "Methodology/leadership practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience in data-driven decision making and strategy development.",
+        "source_quote": "Experience in data-driven decision making and strategy development",
+        "verification": "profile",
+        "reason": "Generic decision-making claim is unobservable."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "4+ years of product management experience",
+      "effective_requirement": "4+ years of product management experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

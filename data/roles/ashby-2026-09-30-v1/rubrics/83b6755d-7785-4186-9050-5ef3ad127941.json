@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "role_id": "83b6755d-7785-4186-9050-5ef3ad127941",
+  "snapshot_sha256": "581fec822f51f5a66ebd385d381d37f3605916cf2b0c177a05c8fb5a43c7e637",
+  "input_sha256": "8ba7ea55241c1f3f6a52ff8c04dad373a755df7a90813c3d86061c4049d93525",
+  "rubric_sha256": "4f16f9751c93d5f5ce72f98edc45806ef0b446428cd885ac9d2758b2ff31d153",
+  "rubric": {
+    "role_summary": "Software engineer optimizing large AI model inference for high-volume, low-latency production and research environments, including distributed-system performance, reliability, and GPU utilization.",
+    "search_query": "Find candidates for this role:\nSoftware engineer optimizing large AI model inference for high-volume, low-latency production and research environments, including distributed-system performance, reliability, and GPU utilization.\nMandatory professional qualifications:\n- At least 5 years of professional software engineering experience.\n- Understanding of modern ML architectures and how to optimize their performance, particularly for inference.\n- Experience architecting, building, observing, and debugging production distributed systems.\nPreferred, not mandatory:\n- Experience with performance-critical distributed systems.\n- Experience rebuilding or substantially refactoring production systems several times because of rapidly increasing scale.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least 5 years of professional software engineering experience.",
+        "source_quote": "Have at least 5 years of professional software engineering experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Understanding of modern ML architectures and how to optimize their performance, particularly for inference.",
+        "source_quote": "Have an understanding of modern ML architectures and an intuition for how to optimize their performance, particularly for inference.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience architecting, building, observing, and debugging production distributed systems.",
+        "source_quote": "Have experience architecting, building, observing, and debugging production distributed systems.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience with performance-critical distributed systems.",
+        "source_quote": "Bonus point if worked on performance-critical distributed systems.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience rebuilding or substantially refactoring production systems several times because of rapidly increasing scale.",
+        "source_quote": "Have needed to rebuild or substantially refactor production systems several times over due to rapidly increasing scale.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "unspecified",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco"
+      ]
+    },
+    "soft_requirements": [
+      "Own problems end-to-end and be willing to learn what is needed.",
+      "Have or be able to quickly gain familiarity with PyTorch, NVIDIA GPUs and their optimization software stacks, and HPC technologies; prior knowledge of every named example is not required.",
+      "Be self-directed in identifying important problems.",
+      "Show humility, eagerness to help colleagues, and commitment to team success."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "581fec822f51f5a66ebd385d381d37f3605916cf2b0c177a05c8fb5a43c7e637",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:07.518626+00:00",
+    "response_id": "chatcmpl-ETyQW2ENVi4fncSpY9eEJD5Drljkp",
+    "usage": {
+      "prompt_tokens": 2364,
+      "completion_tokens": 744,
+      "total_tokens": 3108,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1118,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience rebuilding or substantially refactoring production systems several times because of rapidly increasing scale.",
+        "source_quote": "Have needed to rebuild or substantially refactor production systems several times over due to rapidly increasing scale.",
+        "verification": "profile",
+        "reason": "Repeatedly rebuilding systems due to scale is a specific history profiles rarely state."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Have at least 5 years of professional software engineering experience.",
+      "effective_requirement": "At least 5 years of professional software engineering experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

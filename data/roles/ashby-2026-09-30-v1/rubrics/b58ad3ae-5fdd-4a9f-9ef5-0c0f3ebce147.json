@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "role_id": "b58ad3ae-5fdd-4a9f-9ef5-0c0f3ebce147",
+  "snapshot_sha256": "d34c88b1364dcfc17ff1a95968b602f79dcf7978cc429bfa43ab70067a9e50c0",
+  "input_sha256": "b01102c87b23c319706ca7e4089dd467dfab45facf4350608301dbc8a57f5785",
+  "rubric_sha256": "b7f467c317aaee1d5f044014874ac50fa980e92291952b3cb20cd0d066501621",
+  "rubric": {
+    "role_summary": "Product Marketing Manager driving launches, feature awareness and adoption for a collaborative AI workspace, while partnering with Product and go-to-market teams.",
+    "search_query": "Find candidates for this role:\nProduct Marketing Manager driving launches, feature awareness and adoption for a collaborative AI workspace, while partnering with Product and go-to-market teams.\nMandatory professional qualifications:\n- Experience running product launches and adoption programs.\nPreferred, not mandatory:\n- Experience at a fast-moving product or technology company.\n- Already uses Notion and is familiar with its product and community.\n- Experience building and using agents inside Notion and beyond.\n- Product marketing manager experience at a larger company.\n- Cross-functional coordination skills involving Product, Design, Engineering, Sales, and Marketing.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience running product launches and adoption programs.",
+        "source_quote": "Experience running product launches and adoption programs",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience at a fast-moving product or technology company.",
+        "source_quote": "ideally at a fast-moving product or technology company",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Already uses Notion and is familiar with its product and community.",
+        "source_quote": "You're already a Notion user, fluent in the product and plugged into the community.",
+        "verification": "candidate_confirmation"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience building and using agents inside Notion and beyond.",
+        "source_quote": "You're a pro at building and using agents — inside Notion and beyond.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Product marketing manager experience at a larger company.",
+        "source_quote": "PMM experience at a larger company",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Cross-functional coordination skills involving Product, Design, Engineering, Sales, and Marketing.",
+        "source_quote": "Strong cross-functional skills — comfortable coordinating Product, Design, Engineering, Sales, and Marketing toward one outcome.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "This role can be based in either San Francisco or New York City.",
+        "We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days)"
+      ]
+    },
+    "soft_requirements": [
+      "Distinctive point of view and creativity in building narratives.",
+      "Sharp writing and storytelling instincts.",
+      "Passion for shaping the future of work with AI, a growth mindset, and a scrappy, high-ownership approach.",
+      "Looks beyond AI and technology companies for creative inspiration.",
+      "Intellectual curiosity and excitement about using AI as a collaborator."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "d34c88b1364dcfc17ff1a95968b602f79dcf7978cc429bfa43ab70067a9e50c0",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-10-01T00:00:15.513200+00:00",
+    "response_id": "chatcmpl-ETyVTlE74pGD5TqUhmKGwpkKPeFPf",
+    "usage": {
+      "prompt_tokens": 2726,
+      "completion_tokens": 754,
+      "total_tokens": 3480,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1480,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Cross-functional coordination skills involving Product, Design, Engineering, Sales, and Marketing.",
+        "source_quote": "Strong cross-functional skills — comfortable coordinating Product, Design, Engineering, Sales, and Marketing toward one outcome.",
+        "verification": "profile",
+        "reason": "Cross-functional coordination is a soft skill."
+      }
+    ]
+  },
+  "experience_context": []
+}

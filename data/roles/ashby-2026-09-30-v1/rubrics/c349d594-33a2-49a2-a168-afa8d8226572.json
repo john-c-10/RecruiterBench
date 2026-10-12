@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "role_id": "c349d594-33a2-49a2-a168-afa8d8226572",
+  "snapshot_sha256": "9848846393112e4b9a79e9c45e91c50c57e8ab6d48c709a8f7de26e8bf8cb7e7",
+  "input_sha256": "ad81943452f74532c03b52eb02ec4e946e83cd4fa35e7742f9c0eceb19741dd7",
+  "rubric_sha256": "0b565743a21335b3dbf1a0f105b651f7efa22f4851b523f102822d681d13cbbe",
+  "rubric": {
+    "role_summary": "New-grad or early-career payment operations role supporting customer and bank inquiries, resolving issues across payment rails, and improving operational processes and systems.",
+    "search_query": "Find candidates for this role:\nNew-grad or early-career payment operations role supporting customer and bank inquiries, resolving issues across payment rails, and improving operational processes and systems.\nMandatory professional qualifications:\n- Bachelor’s degree.\n- Lightweight technical skills in SQL, JavaScript, or Python.\nPreferred, not mandatory:\n- Lightweight technical skills in SQL, JavaScript, and Python.\n- Familiarity with NACHA operating rules, wire transfer standards, and payment processing concepts.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s degree.",
+        "source_quote": "Bachelor’s degree",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Lightweight technical skills in SQL, JavaScript, or Python.",
+        "source_quote": "Lightweight technical skills (SQL, Javascript, Python) with an aptitude to learn quickly/use AI",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Lightweight technical skills in SQL, JavaScript, and Python.",
+        "source_quote": "Lightweight technical skills (SQL, Javascript, Python) with an aptitude to learn quickly/use AI",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with NACHA operating rules, wire transfer standards, and payment processing concepts.",
+        "source_quote": "Familiarity with NACHA operating rules, wire transfer standards, and payment processing concepts.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco, CA",
+        "This role reports to the Head of Solutions Engineering and is based in our Presidio office in San Francisco (3+ days/week in-person)."
+      ]
+    },
+    "soft_requirements": [
+      "Aptitude to learn quickly and use AI.",
+      "Strong written and verbal communication with technical and non-technical stakeholders.",
+      "Organization and ability to manage competing priorities in a fast-paced environment.",
+      "Customer empathy, bias for action, and motivation to solve customer problems and improve processes.",
+      "Willingness to build from scratch with minimal oversight."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "9848846393112e4b9a79e9c45e91c50c57e8ab6d48c709a8f7de26e8bf8cb7e7",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:52.556912+00:00",
+    "response_id": "chatcmpl-ETyTDiZvIJhD98WFhVmSlD5VqVEMv",
+    "usage": {
+      "prompt_tokens": 2520,
+      "completion_tokens": 594,
+      "total_tokens": 3114,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1274,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 51,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Lightweight technical skills in SQL, JavaScript, and Python.",
+        "effective_requirement": "Lightweight technical skills in SQL, JavaScript, or Python.",
+        "reason": "Requiring all three languages from early-career profiles is unrealistic; at least one is commonly listed."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with NACHA operating rules, wire transfer standards, and payment processing concepts.",
+        "source_quote": "Familiarity with NACHA operating rules, wire transfer standards, and payment processing concepts.",
+        "verification": "profile",
+        "reason": "NACHA/wire standards familiarity is niche and almost never stated by early-career candidates."
+      }
+    ]
+  },
+  "experience_context": []
+}

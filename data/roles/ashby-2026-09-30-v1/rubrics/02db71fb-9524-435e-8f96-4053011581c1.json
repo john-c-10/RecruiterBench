@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "role_id": "02db71fb-9524-435e-8f96-4053011581c1",
+  "snapshot_sha256": "a1fa09e283602e31a28b045bfa2efc20fdc0e1208d994b5e5470249feb07873a",
+  "input_sha256": "02a2700977997a3d18f203f83d026d5876f71972f64679b64dca71a7461e8419",
+  "rubric_sha256": "9e06fdb1c6f73726eee37d518575a67a95fc66bc590eba8a6f5e161ce30b6494",
+  "rubric": {
+    "role_summary": "Senior engineer leading the design and development of 12–25 kg thrust-class jet engines for interceptor drones, from concept through flight-ready hardware, including turbine design, additive manufacturing, airframe integration, and testing.",
+    "search_query": "Find candidates for this role:\nSenior engineer leading the design and development of 12–25 kg thrust-class jet engines for interceptor drones, from concept through flight-ready hardware, including turbine design, additive manufacturing, airframe integration, and testing.\nMandatory professional qualifications:\n- 8+ years of jet engine or gas turbine design experience.\n- Understanding of jet engine architecture, including the compressor, combustor, turbine, fuel system, controls, and their interactions.\nPreferred, not mandatory:\n- Experience integrating propulsion into flying wings or similar unconventional airframes.\n- Experience specifically with UAV or drone propulsion rather than manned aviation.\n- Familiarity with low-cost manufacturing strategies for defense or dual-use hardware.\n- Prior startup or skunkworks experience.\n- Minimum 8 years of jet engine or gas turbine design experience, with a proven track record of designing and delivering engine models rather than only components.\n- Hands-on experience with small jet engines in the 12–25 kg thrust class.\n- Experience designing turbine or engine components for metal additive manufacturing, linked with practical knowledge of metal 3D printing processes and constraints.\n- Experience integrating propulsion systems into airframes.\n- Knowledge of design requirements for extreme operating environments, including temperature extremes, precipitation, and icing.\nWork location and geographic eligibility:\nLocation: Greater Toulouse area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "8+ years of jet engine or gas turbine design experience.",
+        "source_quote": "Minimum 8 years of experience in jet engine / gas turbine design, with a proven track record of having designed and delivered engine models (not just component-level work)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Understanding of jet engine architecture, including the compressor, combustor, turbine, fuel system, controls, and their interactions.",
+        "source_quote": "Solid global understanding of jet engine architecture: compressor, combustor, turbine, fuel system, controls, and their interactions",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience integrating propulsion into flying wings or similar unconventional airframes.",
+        "source_quote": "flying wing or similar unconventional platforms is a strong plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience specifically with UAV or drone propulsion rather than manned aviation.",
+        "source_quote": "Experience with UAV/drone propulsion specifically (vs. manned aviation)",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Familiarity with low-cost manufacturing strategies for defense or dual-use hardware.",
+        "source_quote": "Familiarity with low-cost manufacturing strategies for defense/dual-use hardware",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Prior startup or skunkworks experience.",
+        "source_quote": "Prior startup or skunkworks experience",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Minimum 8 years of jet engine or gas turbine design experience, with a proven track record of designing and delivering engine models rather than only components.",
+        "source_quote": "Minimum 8 years of experience in jet engine / gas turbine design, with a proven track record of having designed and delivered engine models (not just component-level work)",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Hands-on experience with small jet engines in the 12–25 kg thrust class.",
+        "source_quote": "Strong hands-on experience with small jet engines in the 12–25 kg thrust class",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience designing turbine or engine components for metal additive manufacturing, linked with practical knowledge of metal 3D printing processes and constraints.",
+        "source_quote": "Experience designing turbine/engine components for metal additive manufacturing (DfAM), and practical knowledge of metal 3D printing processes and constraints",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience integrating propulsion systems into airframes.",
+        "source_quote": "Experience integrating propulsion systems into airframes (flying wing or similar unconventional platforms is a strong plus)",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Knowledge of design requirements for extreme operating environments, including temperature extremes, precipitation, and icing.",
+        "source_quote": "Knowledge of design requirements for extreme operating environments (temperature extremes, precipitation, icing)",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Toulouse area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Toulouse area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Toulouse",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Comfort working in a rapid-iteration, fail-fast development culture rather than a traditional long-cycle aerospace process.",
+      "Ability to work autonomously in a small, fast-paced startup team and wear multiple hats when needed."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "a1fa09e283602e31a28b045bfa2efc20fdc0e1208d994b5e5470249feb07873a",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:22.429051+00:00",
+    "response_id": "chatcmpl-ETyRhWbAswfFZfnFWK8wbCknyvoGn",
+    "usage": {
+      "prompt_tokens": 2015,
+      "completion_tokens": 1086,
+      "total_tokens": 3101,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 769,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Minimum 8 years of jet engine or gas turbine design experience, with a proven track record of designing and delivering engine models rather than only components.",
+        "effective_requirement": "8+ years of jet engine or gas turbine design experience.",
+        "reason": "Years in engine design are observable; whole-engine track record is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Hands-on experience with small jet engines in the 12–25 kg thrust class.",
+        "source_quote": "Strong hands-on experience with small jet engines in the 12–25 kg thrust class",
+        "verification": "profile",
+        "reason": "Thrust-class specific experience is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience designing turbine or engine components for metal additive manufacturing, linked with practical knowledge of metal 3D printing processes and constraints.",
+        "source_quote": "Experience designing turbine/engine components for metal additive manufacturing (DfAM), and practical knowledge of metal 3D printing processes and constraints",
+        "verification": "profile",
+        "reason": "Specific AM design practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience integrating propulsion systems into airframes.",
+        "source_quote": "Experience integrating propulsion systems into airframes (flying wing or similar unconventional platforms is a strong plus)",
+        "verification": "profile",
+        "reason": "Airframe integration experience rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Knowledge of design requirements for extreme operating environments, including temperature extremes, precipitation, and icing.",
+        "source_quote": "Knowledge of design requirements for extreme operating environments (temperature extremes, precipitation, icing)",
+        "verification": "profile",
+        "reason": "Environmental design requirements knowledge rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Minimum 8 years of experience in jet engine / gas turbine design, with a proven track record of having designed and delivered engine models (not just component-level work)",
+      "effective_requirement": "8+ years of jet engine or gas turbine design experience.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P5",
+      "source_quote": "Minimum 8 years of experience in jet engine / gas turbine design, with a proven track record of having designed and delivered engine models (not just component-level work)",
+      "effective_requirement": "Minimum 8 years of jet engine or gas turbine design experience, with a proven track record of designing and delivering engine models rather than only components.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

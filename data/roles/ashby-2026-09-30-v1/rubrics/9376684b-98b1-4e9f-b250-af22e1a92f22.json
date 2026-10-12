@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "role_id": "9376684b-98b1-4e9f-b250-af22e1a92f22",
+  "snapshot_sha256": "4acb1c727658a02f9d8521b8800be9254e4ba5aa80e9464629509aba4d1a673c",
+  "input_sha256": "52d40e8a6be5d528aadb715cfbe2e6cb43a09ad2c1c9db7bb9f60173feb24351",
+  "rubric_sha256": "2a2fc6e28953777ba88da254e822778bdb9a8947784b97974387077e086cdbd3",
+  "rubric": {
+    "role_summary": "Industrial engineer designing and validating shipyard manufacturing layouts, material flow, space requirements, and capacity models for autonomous maritime platform production.",
+    "search_query": "Find candidates for this role:\nIndustrial engineer designing and validating shipyard manufacturing layouts, material flow, space requirements, and capacity models for autonomous maritime platform production.\nMandatory professional qualifications:\n- Bachelor’s degree in Industrial Engineering, Manufacturing Engineering, Systems Engineering, or a similar field.\n- At least 5 years of experience in industrial facility layout or manufacturing system design.\n- Understanding of material flow optimization and bottleneck analysis.\nPreferred, not mandatory:\n- Heavy manufacturing experience.\n- Greenfield facility design exposure.\n- Experience in 3D facility modeling.\n- Familiarity with automation-enabled production systems.\n- Experience working closely with both design teams and shop-floor operations.\nWork location and geographic eligibility:\nLocation: Greater Brownsville, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor’s degree in Industrial Engineering, Manufacturing Engineering, Systems Engineering, or a similar field.",
+        "source_quote": "Bachelor’s degree in Industrial Engineering, Manufacturing Engineering, Systems Engineering, or similar",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "At least 5 years of experience in industrial facility layout or manufacturing system design.",
+        "source_quote": "5+ years of experience in industrial facility layout or manufacturing system design",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Understanding of material flow optimization and bottleneck analysis.",
+        "source_quote": "Strong understanding of material flow optimization and bottleneck analysis",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Heavy manufacturing experience.",
+        "source_quote": "Heavy manufacturing experience",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Greenfield facility design exposure.",
+        "source_quote": "Greenfield facility design exposure",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience in 3D facility modeling.",
+        "source_quote": "Experience in 3D Facility modeling",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with automation-enabled production systems.",
+        "source_quote": "Familiarity with automation-enabled production systems",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience working closely with both design teams and shop-floor operations.",
+        "source_quote": "Experience working closely with both design teams and shop-floor operations",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Brownsville, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Brownsville, TX area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Brownsville, TX",
+        "Austin, TX",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "4acb1c727658a02f9d8521b8800be9254e4ba5aa80e9464629509aba4d1a673c",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:30.760402+00:00",
+    "response_id": "chatcmpl-ETyRrN9aKpXojSgjlLAp2BJClKk5h",
+    "usage": {
+      "prompt_tokens": 2121,
+      "completion_tokens": 767,
+      "total_tokens": 2888,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 875,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Brownsville is the primary location and the shipyard site."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "For this US-based role, meet the posting’s “U.S. Person” status requirement for access to export-controlled information or items; the posting includes U.S. citizens, legal permanent residents, and certain protected classes of asylees and refugees.",
+        "source_quote": "If this role is based in the United States, it requires access to export-controlled information or items that require “U.S. Person” status. As defined by U.S. law, individuals who are any one of the following are considered to be a “U.S. Person”: (1) U.S. citizens, (2) legal permanent residents (a.k.a. green card holders), and (3) certain protected classes of asylees and refugees, as defined in 8 U.S.C. 1324b(a)(3)",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "5+ years of experience in industrial facility layout or manufacturing system design",
+      "effective_requirement": "At least 5 years of experience in industrial facility layout or manufacturing system design.",
+      "kind": "mandatory"
+    }
+  ]
+}

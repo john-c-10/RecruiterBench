@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "role_id": "9641fcee-f22a-42e9-a239-2deba2a38e0f",
+  "snapshot_sha256": "184aa87ce62c8e1ad2403ad27b66ead97ffa5671c8f3c68c8cf5d0229b8ca44e",
+  "input_sha256": "4c2e423b46c9442038317975e093311d74bab1781a64e4f2da3169af7004fb73",
+  "rubric_sha256": "dfd45ff915b9d86dfea8be45cbd1287197d46e17058b5553cd6dfbb4c8f1c2ff",
+  "rubric": {
+    "role_summary": "Hands-on electrical field leader for rapid-deployment utility-scale solar and battery infrastructure in Texas, responsible for permits, crew oversight, grid interconnections, commissioning, and electrical safety.",
+    "search_query": "Find candidates for this role:\nHands-on electrical field leader for rapid-deployment utility-scale solar and battery infrastructure in Texas, responsible for permits, crew oversight, grid interconnections, commissioning, and electrical safety.\nMandatory professional qualifications:\n- 7+ years of professional hands-on experience in industrial, commercial, or utility-scale electrical construction.\n- Experience leading electrical crews.\n- Knowledge of the NEC.\n- Ability to read, interpret, and redline complex electrical schematics, three-line diagrams, and instrumentation drawings.\nPreferred, not mandatory:\n- Hands-on installation experience with utility-scale solar fields, commercial solar microgrids, or utility-scale BESS.\n- Familiarity with high-voltage DC system hazards, lithium-ion battery management systems, and central inverter technologies.\n- Experience in fast-paced, high-stakes operational environments.\n- Active OSHA 30 and heavy equipment operation certifications.\n- Experience leading electrical crews, managing field subcontractors, and collaborating directly with building inspectors and utility engineers.\n- Expert-level knowledge of the NEC, NFPA 70E, and local Texas utility interconnection frameworks.\n- Ability to author technical instructions, safety protocols, and field reports.\nWork location and geographic eligibility:\nLocation: Greater El Paso, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "7+ years of professional hands-on experience in industrial, commercial, or utility-scale electrical construction.",
+        "source_quote": "7+ years of professional hands-on experience in industrial, commercial, or utility-scale electrical construction.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience leading electrical crews.",
+        "source_quote": "Proven track record leading electrical crews, managing field sub-contractors, and collaborating directly with building inspectors and utility engineers.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Knowledge of the NEC.",
+        "source_quote": "Expert-level knowledge of the National Electrical Code (NEC), NFPA 70E, and local Texas utility interconnection frameworks.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Ability to read, interpret, and redline complex electrical schematics, three-line diagrams, and instrumentation drawings.",
+        "source_quote": "Mastery in reading, interpreting, and redlining complex electrical schematics, three-line diagrams, and instrumentation drawings.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Hands-on installation experience with utility-scale solar fields, commercial solar microgrids, or utility-scale BESS.",
+        "source_quote": "Deep, hands-on experience installing utility-scale solar fields, commercial solar microgrids, or utility-scale Battery Energy Storage Systems (BESS).",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with high-voltage DC system hazards, lithium-ion battery management systems, and central inverter technologies.",
+        "source_quote": "Familiarity with high-voltage DC system hazards, lithium-ion battery management systems, and central inverter technologies.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience in fast-paced, high-stakes operational environments.",
+        "source_quote": "Experience in fast-paced, high-stakes operational environments (e.g., aerospace test complexes, automotive assembly plants, or industrial automation facilities).",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Active OSHA 30 and heavy equipment operation certifications.",
+        "source_quote": "Active certifications in OSHA 30 and heavy equipment operation (forklifts, telehandlers, skid steers).",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience leading electrical crews, managing field subcontractors, and collaborating directly with building inspectors and utility engineers.",
+        "source_quote": "Proven track record leading electrical crews, managing field sub-contractors, and collaborating directly with building inspectors and utility engineers.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Expert-level knowledge of the NEC, NFPA 70E, and local Texas utility interconnection frameworks.",
+        "source_quote": "Expert-level knowledge of the National Electrical Code (NEC), NFPA 70E, and local Texas utility interconnection frameworks.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Ability to author technical instructions, safety protocols, and field reports.",
+        "source_quote": "the ability to author technical instructions, safety protocols, and field reports in English.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater El Paso, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater El Paso, TX area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "El Paso, TX",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional physical stamina and extreme attention to detail.",
+      "Comfort working with urgency in a fast-paced field environment."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "184aa87ce62c8e1ad2403ad27b66ead97ffa5671c8f3c68c8cf5d0229b8ca44e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:43.170065+00:00",
+    "response_id": "chatcmpl-ETyRz2r1oHZ8dI4bcly0kCyPROgYK",
+    "usage": {
+      "prompt_tokens": 2284,
+      "completion_tokens": 1434,
+      "total_tokens": 3718,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1038,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 47,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Valid State of Texas Master Electrician License in good standing.",
+        "source_quote": "Valid State of Texas Master Electrician License in good standing.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to work actively in extreme outdoor desert conditions, stand or walk for a shift, and lift up to 50 lbs unassisted.",
+        "source_quote": "Ability to work actively in extreme outdoor desert environments (sun, heat, dust, wind), stand or walk for the duration of a shift, and lift up to 50 lbs unassisted.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to support field teams across 1st and 2nd shifts and work extended hours or weekends when critical deployment milestones dictate.",
+        "source_quote": "Must be willing to support field teams across 1st and 2nd shifts and work extended hours or weekends as critical deployment milestones dictate.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to verify identity and eligibility to work in the United States and complete the required employment eligibility verification form upon hire.",
+        "source_quote": "ALL PERSONS HIRED WILL BE REQUIRED TO VERIFY IDENTITY AND ELIGIBILITY TO WORK IN THE UNITED STATES AND TO COMPLETE THE REQUIRED EMPLOYMENT ELIGIBILITY VERIFICATION FORM UPON HIRE.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "red_flags",
+        "requirement": "Requires employment visa sponsorship from the company.",
+        "source_quote": "THE COMPANY IS UNABLE TO SPONSOR EMPLOYMENT VISAS AT THIS TIME.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Ability to author technical instructions, safety protocols, and field reports in English.",
+        "effective_requirement": "Ability to author technical instructions, safety protocols, and field reports.",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience leading electrical crews, managing field subcontractors, and collaborating directly with building inspectors and utility engineers.",
+        "effective_requirement": "Experience leading electrical crews.",
+        "reason": "Crew leadership is implied by foreman/master titles; inspector/utility collaboration is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Expert-level knowledge of the NEC, NFPA 70E, and local Texas utility interconnection frameworks.",
+        "effective_requirement": "Knowledge of the NEC.",
+        "reason": "NEC knowledge is implied by master electrician licensure; NFPA 70E and Texas interconnection are not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to author technical instructions, safety protocols, and field reports.",
+        "source_quote": "the ability to author technical instructions, safety protocols, and field reports in English.",
+        "verification": "profile",
+        "reason": "Technical writing is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "7+ years of professional hands-on experience in industrial, commercial, or utility-scale electrical construction.",
+      "effective_requirement": "7+ years of professional hands-on experience in industrial, commercial, or utility-scale electrical construction.",
+      "kind": "mandatory"
+    }
+  ]
+}

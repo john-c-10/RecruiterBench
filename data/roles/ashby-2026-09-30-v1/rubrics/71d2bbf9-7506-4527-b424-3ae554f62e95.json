@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "role_id": "71d2bbf9-7506-4527-b424-3ae554f62e95",
+  "snapshot_sha256": "a4480e86f20cd7063975fdd27b1faee2214cdb0fb90dbbfc53ed3fcb7c4a0a98",
+  "input_sha256": "b05afcc8630eefc725e6783a8b35149114ff183e9e5857b071746eb00da27980",
+  "rubric_sha256": "f0fbfe83847f7014a93f68c936c500613ce7e0017034e817854769f846595429",
+  "rubric": {
+    "role_summary": "Data Analyst for a wealth-management fintech, building analytics pipelines, data models, dashboards, and reporting to support decisions across Product, Finance, and Operations.",
+    "search_query": "Find candidates for this role:\nData Analyst for a wealth-management fintech, building analytics pipelines, data models, dashboards, and reporting to support decisions across Product, Finance, and Operations.\nMandatory professional qualifications:\n- Background in a startup, fintech, or similarly fast-paced, high-growth environment.\n- Strong SQL proficiency.\n- Experience designing and maintaining ETL workflows connecting multiple data sources and ensuring data integrity.\n- Scripting experience, such as Python or SQL scripts.\nPreferred, not mandatory:\n- Experience analyzing and visualizing finance and accounting data.\n- Strong SQL proficiency, including data modeling, query optimization, and performance tuning in Redshift.\n- Experience working with NoSQL data and integrating it into analytics pipelines.\n- Familiarity with AWS ecosystem services and data storage, transformation, and access best practices.\n- Scripting experience and familiarity with version control; Python, SQL scripts, and Git are examples, not individually required tools.\n- Experience working with cross-functional teams to identify business opportunities and deliver measurable impact.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Background in a startup, fintech, or similarly fast-paced, high-growth environment.",
+        "source_quote": "Must come from a startup, fintech, or similarly fast-paced, high-growth environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Strong SQL proficiency.",
+        "source_quote": "Strong proficiency in SQL, with a deep understanding of data modeling, query optimization, and performance tuning in Redshift.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience designing and maintaining ETL workflows connecting multiple data sources and ensuring data integrity.",
+        "source_quote": "Experience designing and maintaining ETL workflows that connect multiple data sources and ensure data integrity.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Scripting experience, such as Python or SQL scripts.",
+        "source_quote": "Scripting experience (e.g., Python, SQL scripts) and familiarity with version control (e.g., Git).",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience analyzing and visualizing finance and accounting data.",
+        "source_quote": "Experience analyzing and visualizing finance and accounting data preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Strong SQL proficiency, including data modeling, query optimization, and performance tuning in Redshift.",
+        "source_quote": "Strong proficiency in SQL, with a deep understanding of data modeling, query optimization, and performance tuning in Redshift.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience working with NoSQL data and integrating it into analytics pipelines.",
+        "source_quote": "Comfortable working with NoSQL data and integrating it into analytics pipelines.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with AWS ecosystem services and data storage, transformation, and access best practices.",
+        "source_quote": "Familiarity with AWS ecosystem services and best practices for data storage, transformation, and access.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Scripting experience and familiarity with version control; Python, SQL scripts, and Git are examples, not individually required tools.",
+        "source_quote": "Scripting experience (e.g., Python, SQL scripts) and familiarity with version control (e.g., Git).",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Experience working with cross-functional teams to identify business opportunities and deliver measurable impact.",
+        "source_quote": "Skilled at working with cross-functional teams to identify business opportunities and deliver measurable impact.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "unspecified",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York ",
+        "Built in person, in the trenches. We're a high-touch, high-tempo group that works side by side."
+      ]
+    },
+    "soft_requirements": [
+      "Strong communication and data storytelling skills; ability to make complex analyses clear and actionable."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "a4480e86f20cd7063975fdd27b1faee2214cdb0fb90dbbfc53ed3fcb7c4a0a98",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:52.485453+00:00",
+    "response_id": "chatcmpl-ETyT9izJHdxEijS5DWDHZfyuRE2SI",
+    "usage": {
+      "prompt_tokens": 2332,
+      "completion_tokens": 902,
+      "total_tokens": 3234,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1086,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 52,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Strong SQL proficiency, including data modeling, query optimization, and performance tuning in Redshift.",
+        "effective_requirement": "Strong SQL proficiency.",
+        "reason": "SQL is commonly listed; optimization/tuning in Redshift specifically is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Scripting experience and familiarity with version control; Python, SQL scripts, and Git are examples, not individually required tools.",
+        "effective_requirement": "Scripting experience, such as Python or SQL scripts.",
+        "reason": "Scripting languages are commonly listed; version control is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience working with NoSQL data and integrating it into analytics pipelines.",
+        "source_quote": "Comfortable working with NoSQL data and integrating it into analytics pipelines.",
+        "verification": "profile",
+        "reason": "NoSQL integration is a secondary technology rarely listed by analysts."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with AWS ecosystem services and data storage, transformation, and access best practices.",
+        "source_quote": "Familiarity with AWS ecosystem services and best practices for data storage, transformation, and access.",
+        "verification": "profile",
+        "reason": "AWS best-practice familiarity is secondary and often unstated for analysts."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience working with cross-functional teams to identify business opportunities and deliver measurable impact.",
+        "source_quote": "Skilled at working with cross-functional teams to identify business opportunities and deliver measurable impact.",
+        "verification": "profile",
+        "reason": "Cross-functional impact is an outcome/soft-skill claim."
+      }
+    ]
+  },
+  "experience_context": []
+}

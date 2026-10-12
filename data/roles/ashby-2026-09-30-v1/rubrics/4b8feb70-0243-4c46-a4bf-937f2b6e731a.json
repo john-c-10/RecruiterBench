@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "role_id": "4b8feb70-0243-4c46-a4bf-937f2b6e731a",
+  "snapshot_sha256": "c8a09278868ebc1825faa16aa99c22d071a207913d53cb889e42b70cea928270",
+  "input_sha256": "f58d5fbaf64e713e75b4982ed489f6d9dac7bb476f733b84e9e849e039a220df",
+  "rubric_sha256": "7a6ef120d22ff2b12c7ad9b104d9a6a760c9f771172a60a4b3ae15d622d972da",
+  "rubric": {
+    "role_summary": "Principal-level, hands-on pharmacology scientist leading quantitative molecular biology assays and studies of RNA therapeutic candidates, from study design through interpretation of pharmacokinetic, pharmacodynamic, biodistribution, target-engagement, and activity data.",
+    "search_query": "Find candidates for this role:\nPrincipal-level, hands-on pharmacology scientist leading quantitative molecular biology assays and studies of RNA therapeutic candidates, from study design through interpretation of pharmacokinetic, pharmacodynamic, biodistribution, target-engagement, and activity data.\nMandatory professional qualifications:\n- PhD in Molecular Biology, Biochemistry, Genetics, Pharmacology, Bioengineering, or a related field, OR an equivalent combination of advanced training and relevant industry experience.\n- Hands-on experience with quantitative PCR methods and molecular assay development.\n- Experience designing pharmacology studies and interpreting PK/PD readouts.\n- Experience with RNA therapeutic development.\nPreferred, not mandatory:\n- Deep hands-on experience with quantitative PCR methods and molecular assay development, including work with complex tissue or biofluid samples.\n- Ability to design pharmacology studies, interpret pharmacokinetic and pharmacodynamic readouts, and integrate molecular results with cross-functional datasets.\n- Experience with RNA therapeutic development, including preclinical pharmacology data preparation and presentation for scientific and regulatory interactions.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "PhD in Molecular Biology, Biochemistry, Genetics, Pharmacology, Bioengineering, or a related field, OR an equivalent combination of advanced training and relevant industry experience.",
+        "source_quote": "PhD in Molecular Biology, Biochemistry, Genetics, Pharmacology, Bioengineering, or a related field, or an equivalent combination of advanced training and relevant industry experience",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience with quantitative PCR methods and molecular assay development.",
+        "source_quote": "Deep hands-on experience with quantitative PCR methods and molecular assay development, including work with complex tissue or biofluid samples",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience designing pharmacology studies and interpreting PK/PD readouts.",
+        "source_quote": "Demonstrated ability to design pharmacology studies, interpret pharmacokinetic and pharmacodynamic readouts, and integrate molecular results with cross-functional datasets",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with RNA therapeutic development.",
+        "source_quote": "Experience with RNA therapeutic development including preclinical pharmacology data preparation and presentation for scientific and regulatory interactions.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Deep hands-on experience with quantitative PCR methods and molecular assay development, including work with complex tissue or biofluid samples.",
+        "source_quote": "Deep hands-on experience with quantitative PCR methods and molecular assay development, including work with complex tissue or biofluid samples",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Ability to design pharmacology studies, interpret pharmacokinetic and pharmacodynamic readouts, and integrate molecular results with cross-functional datasets.",
+        "source_quote": "Demonstrated ability to design pharmacology studies, interpret pharmacokinetic and pharmacodynamic readouts, and integrate molecular results with cross-functional datasets",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with RNA therapeutic development, including preclinical pharmacology data preparation and presentation for scientific and regulatory interactions.",
+        "source_quote": "Experience with RNA therapeutic development including preclinical pharmacology data preparation and presentation for scientific and regulatory interactions.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Alameda",
+        "OnSite",
+        "Ability to work on site in our laboratory at Research Park at Marina Village in Alameda, California"
+      ]
+    },
+    "soft_requirements": [
+      "Setting technical direction and solving ambiguous scientific problems.",
+      "Working effectively across pharmacology, discovery biology, chemistry, and data science.",
+      "Scientific leadership, mentoring, and clear presentation of data and recommendations."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "c8a09278868ebc1825faa16aa99c22d071a207913d53cb889e42b70cea928270",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:06.994697+00:00",
+    "response_id": "chatcmpl-ETySROFMtQsGVESudj9xlPaQeYcff",
+    "usage": {
+      "prompt_tokens": 2205,
+      "completion_tokens": 701,
+      "total_tokens": 2906,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 959,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to work on site in the Alameda, California laboratory.",
+        "source_quote": "Ability to work on site in our laboratory at Research Park at Marina Village in Alameda, California",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Deep hands-on experience with quantitative PCR methods and molecular assay development, including work with complex tissue or biofluid samples.",
+        "effective_requirement": "Hands-on experience with quantitative PCR methods and molecular assay development.",
+        "reason": "qPCR and assay development are commonly stated; sample-type detail is rarely mentioned."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Ability to design pharmacology studies, interpret pharmacokinetic and pharmacodynamic readouts, and integrate molecular results with cross-functional datasets.",
+        "effective_requirement": "Experience designing pharmacology studies and interpreting PK/PD readouts.",
+        "reason": "Pharmacology/PK-PD work is visible from titles; cross-functional data integration is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience with RNA therapeutic development, including preclinical pharmacology data preparation and presentation for scientific and regulatory interactions.",
+        "effective_requirement": "Experience with RNA therapeutic development.",
+        "reason": "RNA therapeutics work is visible from employers/titles; regulatory data preparation is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

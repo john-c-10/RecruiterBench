@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "role_id": "de8f9832-2941-4630-b962-1bc3961dbd1e",
+  "snapshot_sha256": "bd42f3e01b1a2d6412173e152eb0a0c0a893a7e2e6d7985cc4533480ff34080c",
+  "input_sha256": "092aa8e0d929f6233150d9ad85ed43533774f77c5c2e9c1b0480e5d907af61a7",
+  "rubric_sha256": "cb0eff076b22f76d99d1411a07e4cc320ca665be19413a005b592b91f143bd24",
+  "rubric": {
+    "role_summary": "Growth engineer building backend services, internal tools, automations, and analytics for a social platform’s expansion, monetization, and operations.",
+    "search_query": "Find candidates for this role:\nGrowth engineer building backend services, internal tools, automations, and analytics for a social platform’s expansion, monetization, and operations.\nMandatory professional qualifications:\n- 2+ years of backend-heavy software engineering experience in growth, infrastructure, or product engineering.\n- Backend engineering experience with hands-on cloud services experience.\nPreferred, not mandatory:\n- Experience building technical systems or products from 0→1 in fast-paced environments.\n- Backend fundamentals in data modeling, API design, queues, background jobs, and caching, with hands-on experience architecting and operating cloud services.\n- Ability to work deeply with analytics.\n- Proficiency with AI coding tools and ability to read, review, and debug their output.\n- Knowledge of the psychology of social products.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of backend-heavy software engineering experience in growth, infrastructure, or product engineering.",
+        "source_quote": "2+ years of experience in backend-heavy software engineering (growth, infra, or product-engineering)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Backend engineering experience with hands-on cloud services experience.",
+        "source_quote": "Strong backend fundamentals: data modeling, API design, queues, background jobs, caching — with hands-on experience architecting and operating services in a cloud environment (GCP, AWS, Azure)",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience building technical systems or products from 0→1 in fast-paced environments.",
+        "source_quote": "Proven track record of building technical systems or products from 0→1 in fast-paced environments",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Backend fundamentals in data modeling, API design, queues, background jobs, and caching, with hands-on experience architecting and operating cloud services.",
+        "source_quote": "Strong backend fundamentals: data modeling, API design, queues, background jobs, caching — with hands-on experience architecting and operating services in a cloud environment (GCP, AWS, Azure)",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Ability to work deeply with analytics.",
+        "source_quote": "Highly data-driven, with the ability to dive deep into analytics while also shaping strategic outcomes",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Proficiency with AI coding tools and ability to read, review, and debug their output.",
+        "source_quote": "Fluent with AI coding tools, and able to read, review, and debug what they produce.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Knowledge of the psychology of social products.",
+        "source_quote": "Strong grasp on the psychology of social products and a passion for building authentic experiences for Gen-Z",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York",
+        "This is an onsite role based out of our New York, NY (Soho) office."
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional communication skills to translate between technical and non-technical stakeholders.",
+      "Highly data-driven approach and ability to shape strategic outcomes.",
+      "Passion for building authentic experiences for Gen-Z."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "bd42f3e01b1a2d6412173e152eb0a0c0a893a7e2e6d7985cc4533480ff34080c",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:33.213359+00:00",
+    "response_id": "chatcmpl-ETyQwDQtIUSvT3H0s9EsCsX1J0DkM",
+    "usage": {
+      "prompt_tokens": 2329,
+      "completion_tokens": 687,
+      "total_tokens": 3016,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1083,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 67,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Backend fundamentals in data modeling, API design, queues, background jobs, and caching, with hands-on experience architecting and operating cloud services.",
+        "effective_requirement": "Backend engineering experience with hands-on cloud services experience.",
+        "reason": "Backend and cloud experience are observable; the specific fundamentals list is rarely enumerated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience building technical systems or products from 0→1 in fast-paced environments.",
+        "source_quote": "Proven track record of building technical systems or products from 0→1 in fast-paced environments",
+        "verification": "profile",
+        "reason": "0-to-1 building in fast-paced environments is rarely stated explicitly."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to work deeply with analytics.",
+        "source_quote": "Highly data-driven, with the ability to dive deep into analytics while also shaping strategic outcomes",
+        "verification": "profile",
+        "reason": "Ability to work deeply with analytics is not observable."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Proficiency with AI coding tools and ability to read, review, and debug their output.",
+        "source_quote": "Fluent with AI coding tools, and able to read, review, and debug what they produce.",
+        "verification": "profile",
+        "reason": "AI coding tool proficiency is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Knowledge of the psychology of social products.",
+        "source_quote": "Strong grasp on the psychology of social products and a passion for building authentic experiences for Gen-Z",
+        "verification": "profile",
+        "reason": "Psychology of social products is knowledge not observable on profiles."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2+ years of experience in backend-heavy software engineering (growth, infra, or product-engineering)",
+      "effective_requirement": "2+ years of backend-heavy software engineering experience in growth, infrastructure, or product engineering.",
+      "kind": "mandatory"
+    }
+  ]
+}

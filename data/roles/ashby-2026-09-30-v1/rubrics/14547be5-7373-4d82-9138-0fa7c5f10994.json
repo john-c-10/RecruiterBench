@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "role_id": "14547be5-7373-4d82-9138-0fa7c5f10994",
+  "snapshot_sha256": "2ed526c4abd72b212691f4928def0392bd18f3908aacb55d7206c058632b1768",
+  "input_sha256": "ea031074d58cefc2c265081a5fb06c8358c87d8a49cea1c9229e69280321f9d2",
+  "rubric_sha256": "26d05b343bb0afa71e85ae1b67fd9491b98867cca9cc5e2d9ad1c70e9c40846d",
+  "rubric": {
+    "role_summary": "Experienced mobile-game producer for an R&D team working on puzzle and casual games. The role oversees a product-development area, researches the market, analyzes product metrics, and develops and executes a product roadmap.",
+    "search_query": "Find candidates for this role:\nExperienced mobile-game producer for an R&D team working on puzzle and casual games. The role oversees a product-development area, researches the market, analyzes product metrics, and develops and executes a product roadmap.\nMandatory professional qualifications:\n- Experience in mobile game development as a Senior/Lead Game Designer or a Producer/Product Manager.\nPreferred, not mandatory:\n- Experience developing casual or puzzle games.\n- Knowledge of mobile-game trends and features.\n- Knowledge of game/product design.\n- Ability to analyze the market.\n- Knowledge of monetization trends.\nWork location and geographic eligibility:\nLocation: Poland (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience in mobile game development as a Senior/Lead Game Designer or a Producer/Product Manager.",
+        "source_quote": "Solid and successful experience in mobile gamedev as a Senior/Lead Game Designer, Producer/Product Manager",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience developing casual or puzzle games.",
+        "source_quote": "casual/puzzle games development is a plus",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Knowledge of mobile-game trends and features.",
+        "source_quote": "Solid knowledge of mobile games trends and features",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Knowledge of game/product design.",
+        "source_quote": "Solid knowledge of game/product design",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Ability to analyze the market.",
+        "source_quote": "Ability to analyze the market",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Knowledge of monetization trends.",
+        "source_quote": "Knowledge of monetization trends",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Poland (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "Poland"
+      ],
+      "remote_scope": "Poland",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Poland",
+        "Remote",
+        "🌐 Remote work"
+      ]
+    },
+    "soft_requirements": [
+      "Strong analytical skills.",
+      "Exceptional organizational and work-structuring skills."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "2ed526c4abd72b212691f4928def0392bd18f3908aacb55d7206c058632b1768",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:58.885588+00:00",
+    "response_id": "chatcmpl-ETyUFm8zBTJnzrtJERg3YlzC5W0yS",
+    "usage": {
+      "prompt_tokens": 1773,
+      "completion_tokens": 754,
+      "total_tokens": 2527,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 527,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 79,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "English proficiency at B1 level or higher.",
+        "source_quote": "English proficiency at B1 level or higher",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Fluent Russian.",
+        "source_quote": "Russian fluent",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Knowledge of mobile-game trends and features.",
+        "source_quote": "Solid knowledge of mobile games trends and features",
+        "verification": "profile",
+        "reason": "Trend knowledge is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Knowledge of game/product design.",
+        "source_quote": "Solid knowledge of game/product design",
+        "verification": "profile",
+        "reason": "Design knowledge is unstated beyond the kept role experience."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to analyze the market.",
+        "source_quote": "Ability to analyze the market",
+        "verification": "profile",
+        "reason": "Market analysis ability is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Knowledge of monetization trends.",
+        "source_quote": "Knowledge of monetization trends",
+        "verification": "profile",
+        "reason": "Monetization trend knowledge is unstated."
+      }
+    ]
+  },
+  "experience_context": []
+}

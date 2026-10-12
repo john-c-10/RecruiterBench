@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "role_id": "60ac4e8a-b7de-4772-a3b3-04ad7105d0eb",
+  "snapshot_sha256": "8e25f9206a0d0732de69a77b52dde990bd36e65797d436784650679de3d5af6e",
+  "input_sha256": "b434323d83bfa28a8731cb07ca1e1faf1257f50a8411a3a356ee4657c674ac15",
+  "rubric_sha256": "cfba85be037e4df556f05406517b2af7e3bdda7363475448964ac72b612c0c5f",
+  "rubric": {
+    "role_summary": "Director-level channel sales operations role supporting B2B SaaS portfolio companies. Develop channel sales practices, advise channel leaders on revenue growth, and assess channel organizations during due diligence.",
+    "search_query": "Find candidates for this role:\nDirector-level channel sales operations role supporting B2B SaaS portfolio companies. Develop channel sales practices, advise channel leaders on revenue growth, and assess channel organizations during due diligence.\nMandatory professional qualifications:\n- 8+ years of B2B software/SaaS channel sales experience, including 3+ years in a leadership capacity.\nPreferred, not mandatory:\n- Deep knowledge of AI applications for software sales.\n- Experience analyzing channel sales funnels and developing actionable insights from the data.\n- Experience across SMB, mid-market, and enterprise end-customer segments and both high-velocity and enterprise channel sales cycles.\n- Understanding of how hiring, team composition, and organizational design help grow a scaling channel sales organization.\n- Experience creating predictability in channel sales organizations they have led through organizational design and process best practices.\n- Familiarity with generating pipeline through inbound, outbound (BDR-sourced and AE-sourced), and channel sources.\n- Project management, organizational, and process management skills.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "8+ years of B2B software/SaaS channel sales experience, including 3+ years in a leadership capacity.",
+        "source_quote": "8-10 years of experience in a high-performing B2B software/ SaaS channel sales environment, with 3+ years in a leadership capacity",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Deep knowledge of AI applications for software sales.",
+        "source_quote": "Nice to have: deep knowledge of AI applications for software sales",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience analyzing channel sales funnels and developing actionable insights from the data.",
+        "source_quote": "specific depth on analyzing Channel sales funnels and developing actionable insights from the data",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience across SMB, mid-market, and enterprise end-customer segments and both high-velocity and enterprise channel sales cycles.",
+        "source_quote": "Experience across all end-customer segments (SMB, Mid-Market, Enterprise) and Channel sales cycles (High Velocity and Enterprise)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Understanding of how hiring, team composition, and organizational design help grow a scaling channel sales organization.",
+        "source_quote": "Deep understanding of the critical elements to grow a Channel sales organization as a company scales such as hiring, team composition, and org structure/design",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience creating predictability in channel sales organizations they have led through organizational design and process best practices.",
+        "source_quote": "Proven ability to create predictability in Channel sales orgs you’ve led, through a combination of org structure design and implementing process best practices",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Familiarity with generating pipeline through inbound, outbound (BDR-sourced and AE-sourced), and channel sources.",
+        "source_quote": "Familiarity with how to drive pipeline from multiple sources: Inbound, Outbound (BDR-sourced, AE-sourced), Channel",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Project management, organizational, and process management skills.",
+        "source_quote": "Strong project management, organizational skills, and process management",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco, CA",
+        "San Francisco, hybrid work model"
+      ]
+    },
+    "soft_requirements": [
+      "High-performing sales environment.",
+      "Deeply data-oriented approach."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "8e25f9206a0d0732de69a77b52dde990bd36e65797d436784650679de3d5af6e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:35.120204+00:00",
+    "response_id": "chatcmpl-ETySt7ZV04wNUQe5jAu6n6k0nZIbw",
+    "usage": {
+      "prompt_tokens": 2424,
+      "completion_tokens": 792,
+      "total_tokens": 3216,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1178,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 41,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience analyzing channel sales funnels and developing actionable insights from the data.",
+        "source_quote": "specific depth on analyzing Channel sales funnels and developing actionable insights from the data",
+        "verification": "profile",
+        "reason": "Funnel analysis is a practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience across SMB, mid-market, and enterprise end-customer segments and both high-velocity and enterprise channel sales cycles.",
+        "source_quote": "Experience across all end-customer segments (SMB, Mid-Market, Enterprise) and Channel sales cycles (High Velocity and Enterprise)",
+        "verification": "profile",
+        "reason": "Coverage of every segment and cycle type is rarely itemized."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Understanding of how hiring, team composition, and organizational design help grow a scaling channel sales organization.",
+        "source_quote": "Deep understanding of the critical elements to grow a Channel sales organization as a company scales such as hiring, team composition, and org structure/design",
+        "verification": "profile",
+        "reason": "Understanding of org design for growth is not observable."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience creating predictability in channel sales organizations they have led through organizational design and process best practices.",
+        "source_quote": "Proven ability to create predictability in Channel sales orgs you’ve led, through a combination of org structure design and implementing process best practices",
+        "verification": "profile",
+        "reason": "Creating predictability is an outcome claim rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with generating pipeline through inbound, outbound (BDR-sourced and AE-sourced), and channel sources.",
+        "source_quote": "Familiarity with how to drive pipeline from multiple sources: Inbound, Outbound (BDR-sourced, AE-sourced), Channel",
+        "verification": "profile",
+        "reason": "Pipeline generation sources are rarely itemized."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Project management, organizational, and process management skills.",
+        "source_quote": "Strong project management, organizational skills, and process management",
+        "verification": "profile",
+        "reason": "Organizational and process skills are soft skills."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "8-10 years of experience in a high-performing B2B software/ SaaS channel sales environment, with 3+ years in a leadership capacity",
+      "effective_requirement": "8+ years of B2B software/SaaS channel sales experience, including 3+ years in a leadership capacity.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "role_id": "68825129-287f-4c65-b589-378a4b1f06b2",
+  "snapshot_sha256": "154acbf8e7cf5a6eff22ea6bd609cc188b0446d43fbf0e5cd65229f5f35576e4",
+  "input_sha256": "5a804f92dcbd9779a53f831923dc672c9865032bd915aff7c553c3c1b0b5ebf8",
+  "rubric_sha256": "9394c66c4b26c75312e063e6a4f343c6acc931e713a91fd2b42e22abdd445cfa",
+  "rubric": {
+    "role_summary": "Product Manager for a restaurant-technology hardware portfolio, managing product lifecycles, business cases, requirements, roadmaps, and cross-functional launches.",
+    "search_query": "Find candidates for this role:\nProduct Manager for a restaurant-technology hardware portfolio, managing product lifecycles, business cases, requirements, roadmaps, and cross-functional launches.\nMandatory professional qualifications:\n- 3+ years of Product Management experience in hardware, technology, retail technology, hospitality technology, or related industries.\n- Experience managing products through the full product lifecycle.\n- Experience building business cases and product requirements.\n- Bachelor's degree in Business, Engineering, Computer Science, or related field.\nPreferred, not mandatory:\n- Experience with POS systems, restaurant technology, kiosks, mobility solutions, payments hardware, or enterprise hardware products.\n- Experience with IOT products.\n- Knowledge of manufacturing, supply chain, hardware development lifecycles, and quality processes.\n- Experience working with ODM/OEM partners.\n- Familiarity with financial modeling, pricing strategies, and product P&L management.\n- MBA or advanced degree.\nWork location and geographic eligibility:\nLocation: any of these: New York State; Texas; Greater Philadelphia, Pennsylvania area; Florida; North Carolina; Minnesota; Colorado; Georgia; Illinois (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years of Product Management experience in hardware, technology, retail technology, hospitality technology, or related industries.",
+        "source_quote": "3-7 years of Product Management experience in hardware, technology, retail technology, hospitality technology, or related industries.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience managing products through the full product lifecycle.",
+        "source_quote": "Experience managing products through the full product lifecycle.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience building business cases and product requirements.",
+        "source_quote": "Experience building business cases and product requirements.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Bachelor's degree in Business, Engineering, Computer Science, or related field.",
+        "source_quote": "Bachelor's degree in Business, Engineering, Computer Science, or related field.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience with POS systems, restaurant technology, kiosks, mobility solutions, payments hardware, or enterprise hardware products.",
+        "source_quote": "Experience with POS systems, restaurant technology, kiosks, mobility solutions, payments hardware, or enterprise hardware products.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with IOT products.",
+        "source_quote": "Experience with IOT products",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Knowledge of manufacturing, supply chain, hardware development lifecycles, and quality processes.",
+        "source_quote": "Knowledge of manufacturing, supply chain, hardware development lifecycles, and quality processes.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience working with ODM/OEM partners.",
+        "source_quote": "Experience working with ODM/OEM partners.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Familiarity with financial modeling, pricing strategies, and product P&L management.",
+        "source_quote": "Familiarity with financial modeling, pricing strategies, and product P&L management.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "MBA or advanced degree.",
+        "source_quote": "MBA or advanced degree a plus.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: any of these: New York State; Texas; Greater Philadelphia, Pennsylvania area; Florida; North Carolina; Minnesota; Colorado; Georgia; Illinois (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "New York State",
+        "Texas",
+        "Greater Philadelphia, Pennsylvania area",
+        "Florida",
+        "North Carolina",
+        "Minnesota",
+        "Colorado",
+        "Georgia",
+        "Illinois"
+      ],
+      "remote_scope": "New York State OR Texas OR Greater Philadelphia, Pennsylvania area OR Florida OR North Carolina OR Minnesota OR Colorado OR Georgia OR Illinois",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote - Texas",
+        "Remote - Colorado",
+        "Remote - Georgia",
+        "Remote - North Carolina",
+        "Remote - Minnesota",
+        "Remote - Pennsylvania",
+        "Remote - New York",
+        "Remote - Illinois",
+        "Remote - Florida",
+        "Remote - New York, Texas, Philadelphia, Florida, North Carolina, Minnesota, Colorado, Georgia, Illinois"
+      ]
+    },
+    "soft_requirements": [
+      "Strong analytical and problem-solving skills.",
+      "Ability to work effectively across technical and non-technical teams.",
+      "Excellent communication and presentation skills."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "154acbf8e7cf5a6eff22ea6bd609cc188b0446d43fbf0e5cd65229f5f35576e4",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:59.630629+00:00",
+    "response_id": "chatcmpl-ETyRKFj37fFSIbbFtTmK3e2dpVoI7",
+    "usage": {
+      "prompt_tokens": 2779,
+      "completion_tokens": 1152,
+      "total_tokens": 3931,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1533,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote within the listed states; keeps the earlier Greater Philadelphia decision."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to travel 5-15%.",
+        "source_quote": "Ability to travel 5-15%",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3-7 years of Product Management experience in hardware, technology, retail technology, hospitality technology, or related industries.",
+      "effective_requirement": "3+ years of Product Management experience in hardware, technology, retail technology, hospitality technology, or related industries.",
+      "kind": "mandatory"
+    }
+  ]
+}

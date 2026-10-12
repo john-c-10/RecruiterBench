@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "role_id": "96d94df7-b766-4e8c-b8f9-33e1ee7168ad",
+  "snapshot_sha256": "939c7325224cbe516e87fa79ceab6e730eaa6475b852708c306ef277c780ebbd",
+  "input_sha256": "a20a61a1698ac237982bc723669b6f6d342cd1a433922a95b8baeb4b94bb0515",
+  "rubric_sha256": "5a315ae9fd62119e0a89cc6da1c5dac5d3a0a6cc9fe418f8ed4281d2d9eb2331",
+  "rubric": {
+    "role_summary": "Remote U.S. personal-lines Property & Casualty insurance sales role serving inbound customers through quoting, comparing, binding, and servicing policies. Level II has additional experience and multi-carrier agency requirements.",
+    "search_query": "Find candidates for this role:\nRemote U.S. personal-lines Property & Casualty insurance sales role serving inbound customers through quoting, comparing, binding, and servicing policies. Level II has additional experience and multi-carrier agency requirements.\nMandatory professional qualifications:\n- Minimum 1 year of experience as a P&C insurance agent; 3+ years for Level II.\n- High school diploma or equivalent.\n- Familiarity with personal-lines insurance carriers and their underwriting processes.\n- Experience quoting, selling, and servicing personal-lines insurance products.\n- Understanding of relevant insurance products and regulations.\nPreferred, not mandatory:\n- For Level I, an independent-agency or similar personal-lines background with demonstrated success quoting and binding across a multi-carrier marketplace.\n- Previous experience in sales or customer service.\n- For Level II, an independent-agency or similar personal-lines background with demonstrated success quoting and binding across a multi-carrier marketplace.\n- Proficiency in CRM tools, email platforms, and quoting software.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Minimum 1 year of experience as a P&C insurance agent; 3+ years for Level II.",
+        "source_quote": "Minimum of 1 year experience as a P&C insurance agent; 3-5+ years for Level II agent",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "High school diploma or equivalent.",
+        "source_quote": "High school diploma or equivalent",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Familiarity with personal-lines insurance carriers and their underwriting processes.",
+        "source_quote": "Familiarity with personal lines insurance carriers and their underwriting processes",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience quoting, selling, and servicing personal-lines insurance products.",
+        "source_quote": "Experience quoting, selling, and servicing personal lines insurance products",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Understanding of relevant insurance products and regulations.",
+        "source_quote": "Understanding of relevant insurance products and regulations",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "For Level I, an independent-agency or similar personal-lines background with demonstrated success quoting and binding across a multi-carrier marketplace.",
+        "source_quote": "Independent agency (or similar) background in personal lines, with demonstrated success quoting/binding across a multi-carrier marketplace required for Level II agent, preferred for Level I",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Previous experience in sales or customer service.",
+        "source_quote": "Previous experience in sales or customer service",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "For Level II, an independent-agency or similar personal-lines background with demonstrated success quoting and binding across a multi-carrier marketplace.",
+        "source_quote": "Independent agency (or similar) background in personal lines, with demonstrated success quoting/binding across a multi-carrier marketplace required for Level II agent, preferred for Level I",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Proficiency in CRM tools, email platforms, and quoting software.",
+        "source_quote": "Proficiency in CRM tools, email platforms, and quoting software",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "This role will be remote (based in the U.S.)."
+      ]
+    },
+    "soft_requirements": [
+      "Strong written and verbal communication",
+      "Customer service and relationship-building",
+      "Sales acumen and persuasive abilities",
+      "Strong organizational skills and attention to detail",
+      "Problem-solving and claims resolution"
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "939c7325224cbe516e87fa79ceab6e730eaa6475b852708c306ef277c780ebbd",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:00.806721+00:00",
+    "response_id": "chatcmpl-ETyTJanbvVomKuoMZh4wvUxOGwdKd",
+    "usage": {
+      "prompt_tokens": 2867,
+      "completion_tokens": 772,
+      "total_tokens": 3639,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1621,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Active Property and Casualty Insurance License.",
+        "source_quote": "Active Property and Casualty Insurance License",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "For Level II, an independent-agency or similar personal-lines background with demonstrated success quoting and binding across a multi-carrier marketplace.",
+        "source_quote": "Independent agency (or similar) background in personal lines, with demonstrated success quoting/binding across a multi-carrier marketplace required for Level II agent, preferred for Level I",
+        "verification": "profile",
+        "reason": "Level II-only condition with demonstrated multi-carrier success is a performance claim not applicable to all hires."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Proficiency in CRM tools, email platforms, and quoting software.",
+        "source_quote": "Proficiency in CRM tools, email platforms, and quoting software",
+        "verification": "profile",
+        "reason": "Generic CRM/email/quoting tool proficiency is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Minimum of 1 year experience as a P&C insurance agent; 3-5+ years for Level II agent",
+      "effective_requirement": "Minimum 1 year of experience as a P&C insurance agent; 3+ years for Level II.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "role_id": "23151982-6b94-400d-80c0-2aca66b68552",
+  "snapshot_sha256": "cbf2d84d8a2f9da403a28a47f20854271b7d8978680cce61f21cfce5ccab80aa",
+  "input_sha256": "14b279d117e094cb0ca4b961aa81ca1aae1ce702976e378bfffcd451a8aaad18",
+  "rubric_sha256": "e9c14f0a8fe549bd62caaa933a7231ecb50c41d2bafb433a561b61f6efacdba2",
+  "rubric": {
+    "role_summary": "Chief of Staff partnering with the CEO on strategic projects, executive alignment, cross-functional execution, and confidential communications at a construction-focused AI company.",
+    "search_query": "Find candidates for this role:\nChief of Staff partnering with the CEO on strategic projects, executive alignment, cross-functional execution, and confidential communications at a construction-focused AI company.\nMandatory professional qualifications:\n- 4+ years of aggregate experience spanning both management consulting or financial services (private equity, investment banking, or venture capital) AND strategy and operations at a high-growth startup.\n- Proficiency with Excel and other data tools.\nPreferred, not mandatory:\n- Experience developing operational strategy, improving efficiency, and driving growth.\n- Experience implementing and executing key initiatives in fast-paced, ambiguous environments.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "4+ years of aggregate experience spanning both management consulting or financial services (private equity, investment banking, or venture capital) AND strategy and operations at a high-growth startup.",
+        "source_quote": "Dual-track background: 4+ years of aggregate experience across top-tier management consulting or financial services (private equity, investment banking, or venture capital) and strategy and operations at a high-growth startup. Both legs are required.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Proficiency with Excel and other data tools.",
+        "source_quote": "Analytical: we are a data-driven company. You are very comfortable in Excel and other data tools.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience developing operational strategy, improving efficiency, and driving growth.",
+        "source_quote": "Strategic operator: proven experience in operational strategy development, with a track record of improving efficiency and driving growth.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience implementing and executing key initiatives in fast-paced, ambiguous environments.",
+        "source_quote": "Execution-oriented: proven experience implementing and executing key initiatives in fast-paced, ambiguous environments.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York City, NY",
+        "Hybrid",
+        "Our HQ is in New York City with a hybrid schedule (3 in-office days per week). We prefer NYC-based candidates or those open to relocation.",
+        "Hybrid in NYC: in office Monday, Wednesday, and Friday in our Manhattan office."
+      ]
+    },
+    "soft_requirements": [
+      "Problem-solving ability, adaptability, operational agility, and sound decisions under ambiguity.",
+      "Concise written communication that explains reasoning and analysis clearly.",
+      "Strong work ethic, drive, and willingness to take on substantial responsibility alongside the CEO.",
+      "Collaborative, team-oriented approach."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "cbf2d84d8a2f9da403a28a47f20854271b7d8978680cce61f21cfce5ccab80aa",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-10-01T00:00:20.026124+00:00",
+    "response_id": "chatcmpl-ETyVXUQYzJ3jcX7nMvjxOrUWcMUgi",
+    "usage": {
+      "prompt_tokens": 2435,
+      "completion_tokens": 766,
+      "total_tokens": 3201,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1189,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 66,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience developing operational strategy, improving efficiency, and driving growth.",
+        "source_quote": "Strategic operator: proven experience in operational strategy development, with a track record of improving efficiency and driving growth.",
+        "verification": "profile",
+        "reason": "Outcome-oriented practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience implementing and executing key initiatives in fast-paced, ambiguous environments.",
+        "source_quote": "Execution-oriented: proven experience implementing and executing key initiatives in fast-paced, ambiguous environments.",
+        "verification": "profile",
+        "reason": "Work-environment requirement."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Dual-track background: 4+ years of aggregate experience across top-tier management consulting or financial services (private equity, investment banking, or venture capital) and strategy and operations at a high-growth startup. Both legs are required.",
+      "effective_requirement": "4+ years of aggregate experience spanning both management consulting or financial services (private equity, investment banking, or venture capital) AND strategy and operations at a high-growth startup.",
+      "kind": "mandatory"
+    }
+  ]
+}

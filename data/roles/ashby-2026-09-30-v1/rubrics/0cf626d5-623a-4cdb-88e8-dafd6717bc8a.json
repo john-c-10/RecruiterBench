@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "role_id": "0cf626d5-623a-4cdb-88e8-dafd6717bc8a",
+  "snapshot_sha256": "e00dc99bbcc62038cf0158c2bea6f07ac56dbd67ca170afccbfbac1bc5b292fd",
+  "input_sha256": "e5d9d709ab312ace0682448696cfbebecae632f0fe720cfac0de4e4f167688ea",
+  "rubric_sha256": "6dd89dc88ca500afd856a5f123deaf29329cc9104de6148dcb8cd30ae1f18b38",
+  "rubric": {
+    "role_summary": "Full-cycle Account Executive selling fund administration and software solutions to private equity real estate and real assets investment managers, with responsibility for new business and account growth.",
+    "search_query": "Find candidates for this role:\nFull-cycle Account Executive selling fund administration and software solutions to private equity real estate and real assets investment managers, with responsibility for new business and account growth.\nMandatory professional qualifications:\n- 5+ years of B2B, full-cycle, quota-carrying sales experience.\n- Experience selling fund administration services, FinTech solutions, SaaS products, or comparable offerings.\nPreferred, not mandatory:\n- Knowledge of or experience within the CRE ecosystem.\n- Proficiency with sales tools; Salesforce, Outreach, and Gong are examples, not individually required tools.\n- Project management skills involving leading and coordinating across multiple stakeholders.\nWork location and geographic eligibility:\nLocation: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of B2B, full-cycle, quota-carrying sales experience.",
+        "source_quote": "5+ years of B2B, full-cycle, quota-carrying sales experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience selling fund administration services, FinTech solutions, SaaS products, or comparable offerings.",
+        "source_quote": "Experience selling fund administration services, FinTech solutions, SaaS products, or comparable offerings.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Knowledge of or experience within the CRE ecosystem.",
+        "source_quote": "Knowledge of or experience within the CRE ecosystem is a strong preference",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Proficiency with sales tools; Salesforce, Outreach, and Gong are examples, not individually required tools.",
+        "source_quote": "Proficiency with sales tools such as Salesforce, Outreach, and Gong.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Project management skills involving leading and coordinating across multiple stakeholders.",
+        "source_quote": "Strong project management skills with the ability to lead and coordinate across multiple stakeholders.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States",
+        "Canada"
+      ],
+      "remote_scope": "United States OR Canada",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco",
+        "Americas (USA or Canada)",
+        "Juniper Square offers employees a variety of ways to work, ranging from a fully remote experience to working full-time in one of our physical offices.",
+        "We also have physical offices in San Francisco, New York City, Mumbai and Bangalore for employees who prefer to work in an office some or all of the time."
+      ]
+    },
+    "soft_requirements": [
+      "Curiosity and eagerness to understand the market and customer needs.",
+      "Integrity, ethics, and alignment with company values.",
+      "Excellent written and verbal communication, including comfort presenting to different audiences.",
+      "Ability to prioritize outcomes that deliver commercial success and customer value."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "e00dc99bbcc62038cf0158c2bea6f07ac56dbd67ca170afccbfbac1bc5b292fd",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:12.671610+00:00",
+    "response_id": "chatcmpl-ETyTTcwRULy0TAvxiEYvAKurFEdKp",
+    "usage": {
+      "prompt_tokens": 2536,
+      "completion_tokens": 872,
+      "total_tokens": 3408,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1290,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 107,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Fully remote within the USA or Canada is offered."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Proficiency with sales tools; Salesforce, Outreach, and Gong are examples, not individually required tools.",
+        "source_quote": "Proficiency with sales tools such as Salesforce, Outreach, and Gong.",
+        "verification": "profile",
+        "reason": "Generic sales-tool proficiency is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Project management skills involving leading and coordinating across multiple stakeholders.",
+        "source_quote": "Strong project management skills with the ability to lead and coordinate across multiple stakeholders.",
+        "verification": "profile",
+        "reason": "Project management skills are largely unstated for AEs."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years of B2B, full-cycle, quota-carrying sales experience.",
+      "effective_requirement": "5+ years of B2B, full-cycle, quota-carrying sales experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

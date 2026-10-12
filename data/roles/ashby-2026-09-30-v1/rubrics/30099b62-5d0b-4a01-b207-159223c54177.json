@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "role_id": "30099b62-5d0b-4a01-b207-159223c54177",
+  "snapshot_sha256": "393b790ba5d0cc5ebe469204808a49eae33a4be0096cad378f7ca812b903533f",
+  "input_sha256": "933a933c272fd87db792b1700fbfb540942abcf58162f9860fb24a107eec4b3a",
+  "rubric_sha256": "8d1ecee0972b171565f886dd8a0c666db392b69918e7c6d8b8b306686722658b",
+  "rubric": {
+    "role_summary": "U.S. agritech product specialist working with ranchers, commercial teams, and product and engineering teams to improve cattle-collar and virtual-fencing products and lead product-development projects.",
+    "search_query": "Find candidates for this role:\nU.S. agritech product specialist working with ranchers, commercial teams, and product and engineering teams to improve cattle-collar and virtual-fencing products and lead product-development projects.\nMandatory professional qualifications:\n- Ranching experience.\nPreferred, not mandatory:\n- Experience leading cross-functional projects or running research trials.\nWork location and geographic eligibility:\nLocation: Greater Boulder, CO area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Ranching experience.",
+        "source_quote": "Ranching experience is a must-have",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience leading cross-functional projects or running research trials.",
+        "source_quote": "Experience in leading cross-functional projects or running research trials.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Boulder, CO area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Boulder, CO area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Boulder, CO",
+        "OnSite"
+      ]
+    },
+    "soft_requirements": [
+      "Interest in agri-tech, comfort learning the product’s technical details, and enthusiasm for animals and agriculture.",
+      "Teamwork, a constructive attitude, and ability to overcome challenges.",
+      "Ability to learn quickly, think critically, and develop innovative conclusions.",
+      "Comfort with autonomy, a fast-paced environment, and ambiguity."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "393b790ba5d0cc5ebe469204808a49eae33a4be0096cad378f7ca812b903533f",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:46.030041+00:00",
+    "response_id": "chatcmpl-ETyU4bSretGmk9YZJrlVsX9u64fHS",
+    "usage": {
+      "prompt_tokens": 2987,
+      "completion_tokens": 516,
+      "total_tokens": 3503,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1741,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to travel for work domestically and internationally, including on weekends.",
+        "source_quote": "Willing to travel for work (domestic and international) as well as weekends",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience leading cross-functional projects or running research trials.",
+        "source_quote": "Experience in leading cross-functional projects or running research trials.",
+        "verification": "profile",
+        "reason": "Cross-functional projects or trials are rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

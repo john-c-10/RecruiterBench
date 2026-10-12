@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "role_id": "6c3bc686-3a58-45b7-850d-ef9090ac1ec2",
+  "snapshot_sha256": "cbafecc79e8a32da672303355fbf233bda8e3f9cbf35e9da96f745decb644234",
+  "input_sha256": "8927a898de89115165c82bea38ee20056e63ff495bf20e1241cc7a62b35203be",
+  "rubric_sha256": "70b164597df21b3bd81df746c0fee59dc7094149d641f677c9ebad4ce248e11c",
+  "rubric": {
+    "role_summary": "Content coordination role at an EdTech company, managing content updates, freelance contributors, feedback, rights and permissions, and operational tracking across content, product, and technology teams.",
+    "search_query": "Find candidates for this role:\nContent coordination role at an EdTech company, managing content updates, freelance contributors, feedback, rights and permissions, and operational tracking across content, product, and technology teams.\nMandatory professional qualifications:\n- Background in content coordination, project coordination, or operations.\nPreferred, not mandatory:\n- Background within tech, product, digital publishing, or EdTech.\n- Experience building a tracker or system to manage competing priorities.\n- Proven ability to keep multiple workstreams organized and moving.\n- Skill in turning scattered information into patterns and concrete recommendations.\n- Experience using AI tools to enhance creativity, decisions, and execution.\nWork location and geographic eligibility:\nLocation: Sweden. This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Background in content coordination, project coordination, or operations.",
+        "source_quote": "Background in content coordination, project coordination or operations, ideally within tech, product, digital publishing or EdTech.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Background within tech, product, digital publishing, or EdTech.",
+        "source_quote": "ideally within tech, product, digital publishing or EdTech",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience building a tracker or system to manage competing priorities.",
+        "source_quote": "ideally with a tracker or system you've built to manage competing priorities",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Proven ability to keep multiple workstreams organized and moving.",
+        "source_quote": "Proven ability to keep multiple workstreams organised and moving, ideally with a tracker or system you've built to manage competing priorities.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Skill in turning scattered information into patterns and concrete recommendations.",
+        "source_quote": "Skilled at turning scattered information, such as feedback threads or contractor performance notes, into clear improvements patterns and concrete recommendations.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience using AI tools to enhance creativity, decisions, and execution.",
+        "source_quote": "Experience leveraging AI tools to enhance creativity, decisions, and execution",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Sweden. This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Sweden"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Sweden",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Strong communication skills, including adjusting tone and detail for different stakeholders.",
+      "Learns new tools, platforms, and content systems quickly with minimal repeated guidance."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "cbafecc79e8a32da672303355fbf233bda8e3f9cbf35e9da96f745decb644234",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:10.795492+00:00",
+    "response_id": "chatcmpl-ETyUS2FcwrJ43Hexb2NXDygXKgXa2",
+    "usage": {
+      "prompt_tokens": 2099,
+      "completion_tokens": 682,
+      "total_tokens": 2781,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 853,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 30,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Proven ability to keep multiple workstreams organized and moving.",
+        "source_quote": "Proven ability to keep multiple workstreams organised and moving, ideally with a tracker or system you've built to manage competing priorities.",
+        "verification": "profile",
+        "reason": "Organizational ability is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Skill in turning scattered information into patterns and concrete recommendations.",
+        "source_quote": "Skilled at turning scattered information, such as feedback threads or contractor performance notes, into clear improvements patterns and concrete recommendations.",
+        "verification": "profile",
+        "reason": "Synthesis ability is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using AI tools to enhance creativity, decisions, and execution.",
+        "source_quote": "Experience leveraging AI tools to enhance creativity, decisions, and execution",
+        "verification": "profile",
+        "reason": "AI tool use is rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

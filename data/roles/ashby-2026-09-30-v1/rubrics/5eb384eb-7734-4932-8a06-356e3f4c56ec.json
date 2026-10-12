@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "role_id": "5eb384eb-7734-4932-8a06-356e3f4c56ec",
+  "snapshot_sha256": "d2986622144c6289a732c433cdfd801f5332cb27eb6c5b2ed8b2f7b863c89049",
+  "input_sha256": "4dc56c10df1f6c4c0c5bbbd15e7be4d840a5fc44e48fcef8232fc3b3e7eb31d6",
+  "rubric_sha256": "367b8109f827c4c7582e02fcf50c1143f4d31eb8d0da88ff816a09e278ee8d55",
+  "rubric": {
+    "role_summary": "Remote US-based learning consultant supporting organizations with digital learning platform adoption, instructional strategy, change management, training, and use of Canvas and other Instructure products.",
+    "search_query": "Find candidates for this role:\nRemote US-based learning consultant supporting organizations with digital learning platform adoption, instructional strategy, change management, training, and use of Canvas and other Instructure products.\nMandatory professional qualifications:\n- At least three years of teaching or consulting experience, including experience with a digital learning environment.\n- At least two years of Canvas experience.\n- At least one year in an educational leadership position.\n- Experience delivering presentations in an educational environment.\n- Bachelor’s Degree in Instructional Technology or equivalent.\nPreferred, not mandatory:\n- More than two years of Canvas experience.\n- Experience with other Instructure tools, including Studio, Catalog, Credentials, or Impact.\n- More than one year in the specified educational leadership position.\n- Master’s Degree in Educational Leadership or Instructional Technology.\n- At least two years of Canvas experience, including creating Canvas courses responsive to and inclusive of teaching and learning needs in a digital learning environment.\n- At least one year in an educational leadership position overseeing a team supporting pedagogical use of a learning and assessment management system.\n- Experience leading change, building relationships, developing effective professional development programs, and rolling out a technology platform to a large organization.\n- Current knowledge of technology adoption strategies, professional development protocols, and educational technology best practices.\nWork location and geographic eligibility:\nLocation: US (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least three years of teaching or consulting experience, including experience with a digital learning environment.",
+        "source_quote": "At least three years of teaching, or consulting experience, including experience with a digital learning environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "At least two years of Canvas experience.",
+        "source_quote": "At least two years of Canvas experience is required, more preferred, including making awesome and engaging Canvas courses that are responsive to and inclusive of teaching and learning needs in a digital learning environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "At least one year in an educational leadership position.",
+        "source_quote": "At least one year in an educational leadership position overseeing a team that supports the use of a learning and assessment management system for pedagogical purposes, more preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience delivering presentations in an educational environment.",
+        "source_quote": "Experience with delivering awe-inspiring presentations in an educational environment and the ability to keep consulting sessions fresh, fun, effective, and relevant.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Bachelor’s Degree in Instructional Technology or equivalent.",
+        "source_quote": "Bachelor’s Degree in Instructional Technology or equivalent.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "More than two years of Canvas experience.",
+        "source_quote": "At least two years of Canvas experience is required, more preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with other Instructure tools, including Studio, Catalog, Credentials, or Impact.",
+        "source_quote": "Additional experience with other Instructure tools is a plus, including, Studio, Catalog, Credentials, or Impact.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "More than one year in the specified educational leadership position.",
+        "source_quote": "At least one year in an educational leadership position overseeing a team that supports the use of a learning and assessment management system for pedagogical purposes, more preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Master’s Degree in Educational Leadership or Instructional Technology.",
+        "source_quote": "Master’s Degree in Educational Leadership or Instructional Technology a plus.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "At least two years of Canvas experience, including creating Canvas courses responsive to and inclusive of teaching and learning needs in a digital learning environment.",
+        "source_quote": "At least two years of Canvas experience is required, more preferred, including making awesome and engaging Canvas courses that are responsive to and inclusive of teaching and learning needs in a digital learning environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "At least one year in an educational leadership position overseeing a team supporting pedagogical use of a learning and assessment management system.",
+        "source_quote": "At least one year in an educational leadership position overseeing a team that supports the use of a learning and assessment management system for pedagogical purposes, more preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience leading change, building relationships, developing effective professional development programs, and rolling out a technology platform to a large organization.",
+        "source_quote": "Experience leading change, building strong relationships, effective professional development programs, and rolling out a technology platform to a large organization.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Current knowledge of technology adoption strategies, professional development protocols, and educational technology best practices.",
+        "source_quote": "Current knowledge of technology adoption strategies, professional development protocols, and educational technology best practices.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: US (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "US"
+      ],
+      "remote_scope": "US",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "US-REMOTE",
+        "Remote",
+        "Willingness to travel to client sites is required. Future assignments may require additional travel and extended onsite engagements in other locations."
+      ]
+    },
+    "soft_requirements": [
+      "Executive leadership presence; verbal, written, and interpersonal communication.",
+      "Creative thinking, problem-solving, attention to detail, and ability to gain cooperation across groups.",
+      "Ability to prioritize under pressure, work with ambiguity, and adapt to project changes.",
+      "Ability to make consulting sessions engaging, effective, and relevant.",
+      "Willingness to tackle tasks supporting customer rollouts."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "d2986622144c6289a732c433cdfd801f5332cb27eb6c5b2ed8b2f7b863c89049",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:13.740391+00:00",
+    "response_id": "chatcmpl-ETyUQzswe2zDKQhOvCsm4sv8NUDyi",
+    "usage": {
+      "prompt_tokens": 2757,
+      "completion_tokens": 1423,
+      "total_tokens": 4180,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1511,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to travel to client sites; future assignments may require additional travel and extended onsite engagements elsewhere.",
+        "source_quote": "Willingness to travel to client sites is required. Future assignments may require additional travel and extended onsite engagements in other locations.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "red_flags",
+        "requirement": "Failure to pass the hiring background check.",
+        "source_quote": "All employees must pass a background check as part of the hiring process.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "red_flags",
+        "requirement": "Attempting to misrepresent personal or professional information.",
+        "source_quote": "Any attempt to misrepresent personal or professional information will result in disqualification.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "At least two years of Canvas experience, including creating Canvas courses responsive to and inclusive of teaching and learning needs in a digital learning environment.",
+        "effective_requirement": "At least two years of Canvas experience.",
+        "reason": "Canvas is often listed; course-design specifics are not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "At least one year in an educational leadership position overseeing a team supporting pedagogical use of a learning and assessment management system.",
+        "effective_requirement": "At least one year in an educational leadership position.",
+        "reason": "Leadership role observable from titles; LMS-team specifics are not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience leading change, building relationships, developing effective professional development programs, and rolling out a technology platform to a large organization.",
+        "source_quote": "Experience leading change, building strong relationships, effective professional development programs, and rolling out a technology platform to a large organization.",
+        "verification": "profile",
+        "reason": "Change leadership and rollout outcomes are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Current knowledge of technology adoption strategies, professional development protocols, and educational technology best practices.",
+        "source_quote": "Current knowledge of technology adoption strategies, professional development protocols, and educational technology best practices.",
+        "verification": "profile",
+        "reason": "Current knowledge of best practices is unstated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "At least three years of teaching, or consulting experience, including experience with a digital learning environment.",
+      "effective_requirement": "At least three years of teaching or consulting experience, including experience with a digital learning environment.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "M2",
+      "source_quote": "At least two years of Canvas experience is required, more preferred, including making awesome and engaging Canvas courses that are responsive to and inclusive of teaching and learning needs in a digital learning environment.",
+      "effective_requirement": "At least two years of Canvas experience.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P5",
+      "source_quote": "At least two years of Canvas experience is required, more preferred, including making awesome and engaging Canvas courses that are responsive to and inclusive of teaching and learning needs in a digital learning environment.",
+      "effective_requirement": "At least two years of Canvas experience, including creating Canvas courses responsive to and inclusive of teaching and learning needs in a digital learning environment.",
+      "kind": "preferred_not_a_gate"
+    },
+    {
+      "criterion_id": "M3",
+      "source_quote": "At least one year in an educational leadership position overseeing a team that supports the use of a learning and assessment management system for pedagogical purposes, more preferred.",
+      "effective_requirement": "At least one year in an educational leadership position.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P6",
+      "source_quote": "At least one year in an educational leadership position overseeing a team that supports the use of a learning and assessment management system for pedagogical purposes, more preferred.",
+      "effective_requirement": "At least one year in an educational leadership position overseeing a team supporting pedagogical use of a learning and assessment management system.",
+      "kind": "preferred_not_a_gate"
+    },
+    {
+      "criterion_id": "P1",
+      "source_quote": "At least two years of Canvas experience is required, more preferred",
+      "effective_requirement": "More than two years of Canvas experience.",
+      "kind": "preferred_not_a_gate"
+    },
+    {
+      "criterion_id": "P3",
+      "source_quote": "At least one year in an educational leadership position overseeing a team that supports the use of a learning and assessment management system for pedagogical purposes, more preferred.",
+      "effective_requirement": "More than one year in the specified educational leadership position.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

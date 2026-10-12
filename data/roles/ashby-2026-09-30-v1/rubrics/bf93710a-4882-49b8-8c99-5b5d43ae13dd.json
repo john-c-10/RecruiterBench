@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "role_id": "bf93710a-4882-49b8-8c99-5b5d43ae13dd",
+  "snapshot_sha256": "9edcc48a873a27ec76bbd48bee9cf7a974bf62639d6457100c9c0805b779d93d",
+  "input_sha256": "3f27d278d93604d352857eff62dcac220a3e97c4b76b9ece4d2167a9c4c8e492",
+  "rubric_sha256": "73c3dd9951e91051eb945a7c0d41015044bcebf3a2526a63d7d864f9775461d4",
+  "rubric": {
+    "role_summary": "Electrical engineer owning an LFP battery pack and battery management system for a power-storage product, from cell selection and design through integration, testing, and safety protection.",
+    "search_query": "Find candidates for this role:\nElectrical engineer owning an LFP battery pack and battery management system for a power-storage product, from cell selection and design through integration, testing, and safety protection.\nMandatory professional qualifications:\n- Experience with large-format or stationary storage, EV packs, or microgrids.\nPreferred, not mandatory:\n- Familiarity with UN 38.3, UL 1973 or UL 9540, or maritime battery standards.\n- A background in cell sourcing and vendor qualification.\nWork location and geographic eligibility:\nLocation: Greater Austin, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience with large-format or stationary storage, EV packs, or microgrids.",
+        "source_quote": "Experience with large-format or stationary storage, EV packs, or microgrids.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Familiarity with UN 38.3, UL 1973 or UL 9540, or maritime battery standards.",
+        "source_quote": "Familiarity with UN 38.3, UL 1973 or UL 9540, or maritime battery standards.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "A background in cell sourcing and vendor qualification.",
+        "source_quote": "A background in cell sourcing and vendor qualification.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Austin, TX area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Austin, TX area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "On-site · Austin, TX"
+      ]
+    },
+    "soft_requirements": [],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "9edcc48a873a27ec76bbd48bee9cf7a974bf62639d6457100c9c0805b779d93d",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:56.671520+00:00",
+    "response_id": "chatcmpl-ETySIznGcbvxzLzlbqLczRWIwrpI6",
+    "usage": {
+      "prompt_tokens": 2110,
+      "completion_tokens": 572,
+      "total_tokens": 2682,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 864,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Must be a U.S. citizen, lawful permanent resident, or protected individual as defined by 8 U.S.C. 1324b(a)(3).",
+        "source_quote": "applicants must be a U.S. citizen, lawful permanent resident, or protected individual as defined by 8 U.S.C. 1324b(a)(3).",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Must be eligible to obtain and maintain a U.S. security clearance; active clearance not required.",
+        "source_quote": "Candidates must be eligible to obtain and maintain a U.S. security clearance; active clearance not required.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with UN 38.3, UL 1973 or UL 9540, or maritime battery standards.",
+        "source_quote": "Familiarity with UN 38.3, UL 1973 or UL 9540, or maritime battery standards.",
+        "verification": "profile",
+        "reason": "Familiarity with specific battery certification standards is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "A background in cell sourcing and vendor qualification.",
+        "source_quote": "A background in cell sourcing and vendor qualification.",
+        "verification": "profile",
+        "reason": "Cell sourcing and vendor qualification are rarely stated for electrical engineers."
+      }
+    ]
+  },
+  "experience_context": []
+}

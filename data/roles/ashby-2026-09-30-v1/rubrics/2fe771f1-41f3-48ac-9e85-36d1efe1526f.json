@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "role_id": "2fe771f1-41f3-48ac-9e85-36d1efe1526f",
+  "snapshot_sha256": "ee5f1437c7be416332b82cb1aca55009ecdb5ad51dcb5d38c2d5ac67220f591d",
+  "input_sha256": "a5a8d7a6249bb669f2f4134b1a43f8a24fc493114c4a98f4f33038958a5c04bc",
+  "rubric_sha256": "0273ebcdb78dab98a559856137895351974b7e0003ae532fc78c1e9e5cb36fe9",
+  "rubric": {
+    "role_summary": "Staff-level manufacturing engineer scaling electrode manufacturing equipment for iron-air batteries, focused on calendering, drying, and slitting; works with suppliers through equipment design, acceptance testing, and commissioning.",
+    "search_query": "Find candidates for this role:\nStaff-level manufacturing engineer scaling electrode manufacturing equipment for iron-air batteries, focused on calendering, drying, and slitting; works with suppliers through equipment design, acceptance testing, and commissioning.\nMandatory professional qualifications:\n- 7+ years of manufacturing engineering experience in a pilot line or fast-paced manufacturing environment, such as NPI or scale-up.\n- Hands-on experience with electrode manufacturing processes such as calendering, drying, or slitting.\n- Experience commissioning or testing manufacturing equipment.\n- Bachelor’s degree in Chemical Engineering, Mechanical Engineering, Materials Science, Manufacturing Engineering, or a related field.\nPreferred, not mandatory:\n- Hands-on experience with calendering, drying, and slitting processes.\n- Demonstrated track record of equipment purchasing, commissioning, and testing.\n- Proficiency with statistical methods and tools for process-development decisions, using JMP, Minitab, or an equivalent.\n- Experience authoring process, safety, and quality documentation.\nWork location and geographic eligibility:\nLocation: United States. The role is onsite in Weirton, West Virginia (near Pittsburgh), and relocation is provided, so candidates anywhere in the United States qualify; current residence near the office is not required. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "7+ years of manufacturing engineering experience in a pilot line or fast-paced manufacturing environment, such as NPI or scale-up.",
+        "source_quote": "7+ years of experience with manufacturing engineering in a pilot line or fast-paced manufacturing environment, such as NPI or scale-up.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience with electrode manufacturing processes such as calendering, drying, or slitting.",
+        "source_quote": "Hands on experience with calendering, drying and slitting processes.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience commissioning or testing manufacturing equipment.",
+        "source_quote": "Demonstrated track record of equipment purchasing, commissioning and testing and desire to roll up your sleeves and fill the gaps where necessary.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Bachelor’s degree in Chemical Engineering, Mechanical Engineering, Materials Science, Manufacturing Engineering, or a related field.",
+        "source_quote": "Bachelor’s degree in Chemical Engineering, Mechanical Engineering, Materials Science, Manufacturing Engineering, or a related field.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Hands-on experience with calendering, drying, and slitting processes.",
+        "source_quote": "Hands on experience with calendering, drying and slitting processes.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Demonstrated track record of equipment purchasing, commissioning, and testing.",
+        "source_quote": "Demonstrated track record of equipment purchasing, commissioning and testing and desire to roll up your sleeves and fill the gaps where necessary.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Proficiency with statistical methods and tools for process-development decisions, using JMP, Minitab, or an equivalent.",
+        "source_quote": "Proficiency with statistical methods and tools for making process development decisions (using JMP, Minitab, or equivalent).",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience authoring process, safety, and quality documentation.",
+        "source_quote": "Excellent communication and organizational skills, and experience authoring process, safety, and quality documentation for best-in-class practices.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States. The role is onsite in Weirton, West Virginia (near Pittsburgh), and relocation is provided, so candidates anywhere in the United States qualify; current residence near the office is not required. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": null,
+      "relocation": "offered",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Weirton, WV",
+        "OnSite",
+        "This role will be located at Form Factory 1 https://formenergy.com/form-factory-1/ in Weirton, WV, which is just a short drive outside of Pittsburgh, PA. Relocation assistance is available."
+      ]
+    },
+    "soft_requirements": [
+      "Desire to roll up your sleeves and fill gaps where necessary.",
+      "Excellent communication and organizational skills.",
+      "Commitment to best-in-class practices in documentation."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "ee5f1437c7be416332b82cb1aca55009ecdb5ad51dcb5d38c2d5ac67220f591d",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:52.799774+00:00",
+    "response_id": "chatcmpl-ETySEk30gebGE79hOorqXVODmMkYo",
+    "usage": {
+      "prompt_tokens": 2639,
+      "completion_tokens": 721,
+      "total_tokens": 3360,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1393,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "country",
+      "reason": "Relocation to the office is offered, so a hire from anywhere in the country is realistic."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on experience with calendering, drying, and slitting processes.",
+        "effective_requirement": "Hands-on experience with electrode manufacturing processes such as calendering, drying, or slitting.",
+        "reason": "Electrode process work is implied by battery manufacturing roles; requiring all three named steps is unrealistic."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Demonstrated track record of equipment purchasing, commissioning, and testing.",
+        "effective_requirement": "Experience commissioning or testing manufacturing equipment.",
+        "reason": "Equipment work is reasonably implied by manufacturing engineering; a purchasing+commissioning+testing track record is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Proficiency with statistical methods and tools for process-development decisions, using JMP, Minitab, or an equivalent.",
+        "source_quote": "Proficiency with statistical methods and tools for making process development decisions (using JMP, Minitab, or equivalent).",
+        "verification": "profile",
+        "reason": "Statistical tool use (JMP/Minitab) is rarely stated and not reliably implied."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience authoring process, safety, and quality documentation.",
+        "source_quote": "Excellent communication and organizational skills, and experience authoring process, safety, and quality documentation for best-in-class practices.",
+        "verification": "profile",
+        "reason": "Authoring process, safety and quality documentation is rarely mentioned on profiles."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "7+ years of experience with manufacturing engineering in a pilot line or fast-paced manufacturing environment, such as NPI or scale-up.",
+      "effective_requirement": "7+ years of manufacturing engineering experience in a pilot line or fast-paced manufacturing environment, such as NPI or scale-up.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "role_id": "af17da5e-23ca-4802-854d-5f0546e1ed32",
+  "snapshot_sha256": "c0f9fc901a3e0d357c0191a9edeb40d9b173ed2ef23a885862e5cfeed510f49e",
+  "input_sha256": "85e6ddde5aa22db71f3f7b1d197eef077219cf3d7ffd3cba88794667506bcbf6",
+  "rubric_sha256": "65c78b17fe80405fb8aa4a494265fbcfb1f3e60b7c40ef67f1d8eef148c81036",
+  "rubric": {
+    "role_summary": "Engineering role focused on improving ML system performance at scale, including the throughput and latency of language and diffusion models and the container runtime.",
+    "search_query": "Find candidates for this role:\nEngineering role focused on improving ML system performance at scale, including the throughput and latency of language and diffusion models and the container runtime.\nMandatory professional qualifications:\n- 5+ years of experience writing high-performance code.\n- Experience working with PyTorch or ML inference engines such as vLLM or TensorRT.\n- Familiarity with Nvidia GPU architecture and CUDA.\n- Experience with ML performance engineering, including improving GPU performance.\nPreferred, not mandatory:\n- Familiarity with low-level operating system foundations, such as the Linux kernel, file systems, or containers.\n- Experience working with torch, high-level ML frameworks, and inference engines (vLLM or TensorRT).\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of experience writing high-performance code.",
+        "source_quote": "5+ years of experience writing high-quality, high-performance code.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience working with PyTorch or ML inference engines such as vLLM or TensorRT.",
+        "source_quote": "Experience working with torch, high-level ML frameworks, and inference engines (vLLM or TensorRT).",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Familiarity with Nvidia GPU architecture and CUDA.",
+        "source_quote": "Familiarity with Nvidia GPU architecture and CUDA.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience with ML performance engineering, including improving GPU performance.",
+        "source_quote": "Experience with ML performance engineering (tell us a story about boosting GPU performance — debugging SM occupancy issues, rewriting an algorithm to be compute-bound, eliminating host overhead, etc).",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Familiarity with low-level operating system foundations, such as the Linux kernel, file systems, or containers.",
+        "source_quote": "Nice-to-have: familiarity with low-level operating system foundations (Linux kernel, file systems, containers, etc).",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience working with torch, high-level ML frameworks, and inference engines (vLLM or TensorRT).",
+        "source_quote": "Experience working with torch, high-level ML frameworks, and inference engines (vLLM or TensorRT).",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "unspecified",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York",
+        "San Francisco"
+      ]
+    },
+    "soft_requirements": [
+      "Writes high-quality code."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "c0f9fc901a3e0d357c0191a9edeb40d9b173ed2ef23a885862e5cfeed510f49e",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:03.905778+00:00",
+    "response_id": "chatcmpl-ETyQUJO8OJEONBJYPW3jwbyKPzyju",
+    "usage": {
+      "prompt_tokens": 1838,
+      "completion_tokens": 663,
+      "total_tokens": 2501,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 592,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience working with torch, high-level ML frameworks, and inference engines (vLLM or TensorRT).",
+        "effective_requirement": "Experience working with PyTorch or ML inference engines such as vLLM or TensorRT.",
+        "reason": "ML framework/inference engine experience is observable; requiring every named category is unrealistic (0.75 strict fail)."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years of experience writing high-quality, high-performance code.",
+      "effective_requirement": "5+ years of experience writing high-performance code.",
+      "kind": "mandatory"
+    }
+  ]
+}

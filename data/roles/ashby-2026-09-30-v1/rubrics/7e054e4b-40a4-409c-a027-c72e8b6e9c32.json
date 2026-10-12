@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "role_id": "7e054e4b-40a4-409c-a027-c72e8b6e9c32",
+  "snapshot_sha256": "ef6db2d0e42bb5f1c6c17267ee03bdb6e75bd163223ab177fd3d1936dc876704",
+  "input_sha256": "7e79df0accc7650d3e6c728bbe00d9a5ca8ad2c9ed31b4e57e835f8ad00287e2",
+  "rubric_sha256": "25b842060720d102291488427d03194b1b751103ee51178a6754dccd3fed5b1b",
+  "rubric": {
+    "role_summary": "On-site field solutions technician for industrial robot automation, programming and testing solutions in Munich and commissioning, integrating, and supporting them at customer sites across Germany.",
+    "search_query": "Find candidates for this role:\nOn-site field solutions technician for industrial robot automation, programming and testing solutions in Munich and commissioning, integrating, and supporting them at customer sites across Germany.\nMandatory professional qualifications:\n- Training in automation technology, such as mechatronics technician, electronics technician, or mechatronics engineer training, or a comparable qualification.\n- Initial experience commissioning automation solutions or similar technologies.\nWork location and geographic eligibility:\nLocation: Greater Munich, Germany area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Training in automation technology, such as mechatronics technician, electronics technician, or mechatronics engineer training, or a comparable qualification.",
+        "source_quote": "Training in the field of automation technology, e.g. as a mechatronics technician, electronics technician, mechatronics engineer or a comparable qualification.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Initial experience commissioning automation solutions or similar technologies.",
+        "source_quote": "Initial experience in commissioning automation solutions or similar technologies",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Munich, Germany area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Munich, Germany area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Munich",
+        "OnSite",
+        "You will be programming, testing, and troubleshooting RoBCo solutions at our HQ prior to deploying and commissioning at the customer site",
+        "In our modern robotics laboratory in Munich",
+        "You have a driving licence and enjoy travelling, Germany-wide"
+      ]
+    },
+    "soft_requirements": [
+      "Enthusiasm for innovative technical challenges.",
+      "Customer focus and interest in understanding customer requirements.",
+      "Precise documentation and clear communication.",
+      "Enjoys working across departments and finding pragmatic, standards-conscious solutions."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "ef6db2d0e42bb5f1c6c17267ee03bdb6e75bd163223ab177fd3d1936dc876704",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:41.635297+00:00",
+    "response_id": "chatcmpl-ETyR4fvRn8lOiOPDXII8tR6pu3XcC",
+    "usage": {
+      "prompt_tokens": 2429,
+      "completion_tokens": 695,
+      "total_tokens": 3124,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1183,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 46,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "A driving licence.",
+        "source_quote": "You have a driving licence",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to travel across Germany for customer-site work.",
+        "source_quote": "You have a driving licence and enjoy travelling, Germany-wide",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Fluency in German and English.",
+        "source_quote": "Fluency in German and English.",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": []
+}

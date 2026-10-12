@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "role_id": "8da6ebe5-6ac7-42a2-a769-fcaea5b3c6c7",
+  "snapshot_sha256": "8a29f9969c3650a95ebb4261c6cfcb499943f786d27c0f7b21f7cec92b0d8a51",
+  "input_sha256": "2618fae1556ca803329fd7181a446b1eef20a17a0dcb06cb86e92a292bf89894",
+  "rubric_sha256": "4ce437e5c9b50a8dfaf5e4fa3fb0ee8184cc234a1565c04726107aca7f199898",
+  "rubric": {
+    "role_summary": "Senior mechanical engineering role focused on thermal design and performance of consumer sleep products, from concept through production, including analysis, testing, and manufacturing support.",
+    "search_query": "Find candidates for this role:\nSenior mechanical engineering role focused on thermal design and performance of consumer sleep products, from concept through production, including analysis, testing, and manufacturing support.\nMandatory professional qualifications:\n- 3+ years of experience in thermal system engineering.\n- Experience in thermal and fluid analysis and heat transfer.\n- Experience with simulation and data analysis tools.\n- Experience shipping high-volume consumer products.\n- Proficiency in CAD.\n- BSME or equivalent.\nPreferred, not mandatory:\n- MS or PhD.\n- Expertise in thermal and fluid analysis, heat transfer fundamentals, thermal instrumentation, DOEs, and root cause analysis techniques.\n- High proficiency with simulation and data analysis tools; the named tools are examples, not required individually.\n- Experience shipping high-volume consumer products, including manufacturing support in Asia.\n- Proficiency in CAD and DFM/DFA; the named CAD packages are examples.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years of experience in thermal system engineering.",
+        "source_quote": "3+ years of experience in thermal system engineering (e.g. heatsinks, heat pipes, TECs, insulation strategies, thermally conductive materials).",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience in thermal and fluid analysis and heat transfer.",
+        "source_quote": "Expertise in thermal and fluid analysis, heat transfer fundamentals, thermal instrumentation, DOEs, and root cause analysis techniques.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with simulation and data analysis tools.",
+        "source_quote": "Highly proficient with simulation (e.g. IcePak, Fluent) and data analysis tools (e.g. Python, Matlab)",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience shipping high-volume consumer products.",
+        "source_quote": "Experience shipping high-volume consumer products, including manufacturing support in Asia.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Proficiency in CAD.",
+        "source_quote": "Proficient in CAD (e.g. Solidworks, NX, Creo) and DFM/DFA.",
+        "verification": "profile"
+      },
+      {
+        "id": "M6",
+        "requirement": "BSME or equivalent.",
+        "source_quote": "BSME or equivalent (MS or PhD preferred).",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "MS or PhD.",
+        "source_quote": "BSME or equivalent (MS or PhD preferred).",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Expertise in thermal and fluid analysis, heat transfer fundamentals, thermal instrumentation, DOEs, and root cause analysis techniques.",
+        "source_quote": "Expertise in thermal and fluid analysis, heat transfer fundamentals, thermal instrumentation, DOEs, and root cause analysis techniques.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "High proficiency with simulation and data analysis tools; the named tools are examples, not required individually.",
+        "source_quote": "Highly proficient with simulation (e.g. IcePak, Fluent) and data analysis tools (e.g. Python, Matlab)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience shipping high-volume consumer products, including manufacturing support in Asia.",
+        "source_quote": "Experience shipping high-volume consumer products, including manufacturing support in Asia.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Proficiency in CAD and DFM/DFA; the named CAD packages are examples.",
+        "source_quote": "Proficient in CAD (e.g. Solidworks, NX, Creo) and DFM/DFA.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco",
+        "OnSite",
+        "The position is based out of our San Francisco office and requires ~20% travel to China to support manufacturing activities."
+      ]
+    },
+    "soft_requirements": [
+      "Comfort working in a fast-paced, high-pressure environment and taking significant ownership."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "8a29f9969c3650a95ebb4261c6cfcb499943f786d27c0f7b21f7cec92b0d8a51",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:52.339723+00:00",
+    "response_id": "chatcmpl-ETyREubk4nwuxWAmiJvUi87Wc0uZE",
+    "usage": {
+      "prompt_tokens": 2659,
+      "completion_tokens": 933,
+      "total_tokens": 3592,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1413,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 67,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness and ability to travel to China as needed, approximately 20% of the time.",
+        "source_quote": "The position is based out of our San Francisco office and requires ~20% travel to China to support manufacturing activities.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Expertise in thermal and fluid analysis, heat transfer fundamentals, thermal instrumentation, DOEs, and root cause analysis techniques.",
+        "effective_requirement": "Experience in thermal and fluid analysis and heat transfer.",
+        "reason": "Thermal analysis is implied by thermal engineer roles; DOE/RCA/instrumentation list is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "High proficiency with simulation and data analysis tools; the named tools are examples, not required individually.",
+        "effective_requirement": "Experience with simulation and data analysis tools.",
+        "reason": "Tool use is implied by thermal engineering; \"high proficiency\" qualifier is not observable."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience shipping high-volume consumer products, including manufacturing support in Asia.",
+        "effective_requirement": "Experience shipping high-volume consumer products.",
+        "reason": "Consumer hardware shipping is implied by employer; Asia manufacturing support is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Proficiency in CAD and DFM/DFA; the named CAD packages are examples.",
+        "effective_requirement": "Proficiency in CAD.",
+        "reason": "CAD is commonly listed; DFM/DFA is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3+ years of experience in thermal system engineering (e.g. heatsinks, heat pipes, TECs, insulation strategies, thermally conductive materials).",
+      "effective_requirement": "3+ years of experience in thermal system engineering.",
+      "kind": "mandatory"
+    }
+  ]
+}

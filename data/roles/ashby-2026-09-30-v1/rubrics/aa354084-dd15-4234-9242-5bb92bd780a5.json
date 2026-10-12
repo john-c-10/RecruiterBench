@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "role_id": "aa354084-dd15-4234-9242-5bb92bd780a5",
+  "snapshot_sha256": "b937387302b4e5d0f84d5a02c437bb40e53a26138b440bdaa49f3b524cbcf6d6",
+  "input_sha256": "eeb7ceded17e5f177ac4447b3b399b88fc5b41629ec955d2bfffea939b56c1f2",
+  "rubric_sha256": "23b8070df42117a07bc07e3fdd3f5b1bd94bd6c850615778f43d5e488308e16d",
+  "rubric": {
+    "role_summary": "Remote US travel support role handling booking changes, air ticketing and refunds, and customer inquiries by email, phone, and chat.",
+    "search_query": "Find candidates for this role:\nRemote US travel support role handling booking changes, air ticketing and refunds, and customer inquiries by email, phone, and chat.\nMandatory professional qualifications:\n- At least 3 years of experience using a GDS.\n- Strong knowledge of air fares, ticketing, re-issues and refunds.\nPreferred, not mandatory:\n- Travelport/Galileo or Sabre GDS experience preferred.\n- Experience with NDC systems such as Farelogix SPRK or IAG TAP strongly preferred.\n- Experience using Zendesk for customer support queries preferred.\n- Previous experience with BSP Link or knowledge of ARC preferred.\nWork location and geographic eligibility:\nLocation: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least 3 years of experience using a GDS.",
+        "source_quote": "At least 3 years worth of experience using a GDS (Travelport/Galileo or Sabre preferred)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Strong knowledge of air fares, ticketing, re-issues and refunds.",
+        "source_quote": "Strong knowledge of air fares, ticketing, re-issues and refunds",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Travelport/Galileo or Sabre GDS experience preferred.",
+        "source_quote": "At least 3 years worth of experience using a GDS (Travelport/Galileo or Sabre preferred)",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with NDC systems such as Farelogix SPRK or IAG TAP strongly preferred.",
+        "source_quote": "Experience with NDC systems such as Farelogix SPRK, IAG TAP strongly preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience using Zendesk for customer support queries preferred.",
+        "source_quote": "Experience using Zendesk for customer support queries is preferred (Voice, Chat & Email channels)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Previous experience with BSP Link or knowledge of ARC preferred.",
+        "source_quote": "Previous experience with BSP Link or ARC knowledge is preferable",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": "United States",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "United States",
+        "Remote"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to think outside the box and willingness to go the extra mile.",
+      "Customer-focused motivation to deliver exceptional customer service."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "b937387302b4e5d0f84d5a02c437bb40e53a26138b440bdaa49f3b524cbcf6d6",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:49.762699+00:00",
+    "response_id": "chatcmpl-ETyV2j5PXwj2NAgjerCzTkf6dvA3H",
+    "usage": {
+      "prompt_tokens": 2245,
+      "completion_tokens": 867,
+      "total_tokens": 3112,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 999,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 62,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Able to work Eastern OR Pacific Time business hours, with some flexibility on shift patterns.",
+        "source_quote": "The candidate must be able to work Eastern or Pacific Time business hours, with some flexibility on shift patterns.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "At least 3 years worth of experience using a GDS (Travelport/Galileo or Sabre preferred)",
+      "effective_requirement": "At least 3 years of experience using a GDS.",
+      "kind": "mandatory"
+    }
+  ]
+}

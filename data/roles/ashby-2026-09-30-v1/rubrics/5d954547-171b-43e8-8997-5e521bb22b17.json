@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "role_id": "5d954547-171b-43e8-8997-5e521bb22b17",
+  "snapshot_sha256": "9117c358b10e7c18cb6669a238b31ca4c67691749687349f0646cb8bf155f471",
+  "input_sha256": "16ceefaae91b79e47c8db6b9a79c0752326fec511133d62d0fb4ebdf1445de6f",
+  "rubric_sha256": "96a0aa784ebde1f9979b6fb4949fae0c808b7e6e6e8abc352b8b9241ac5f0f91",
+  "rubric": {
+    "role_summary": "Founding partnerships role building a developer-focused messaging API partner ecosystem, from partnership strategy and agreements to integrations, co-sell programs, and revenue or adoption growth.",
+    "search_query": "Find candidates for this role:\nFounding partnerships role building a developer-focused messaging API partner ecosystem, from partnership strategy and agreements to integrations, co-sell programs, and revenue or adoption growth.\nMandatory professional qualifications:\n- At least 4 years in partnerships, BD, or sales at a developer-focused company or VC (investing, platform, or portfolio ops).\n- Experience structuring and closing partnership agreements, not just sourcing them.\nPreferred, not mandatory:\n- Builds side projects, hacks on APIs, or has shipped something personally.\n- Previous experience building a partnerships function from scratch.\n- Existing network across VC platform teams and/or the developer tools ecosystem.\n- Familiarity with messaging APIs, CPaaS, or communications infrastructure.\n- Understanding of API ecosystems, SaaS business models, and how developers adopt infrastructure.\n- Ability to demo an API, read documentation, and discuss integration architecture with engineers.\n- Experience building programs that generate measurable revenue or adoption.\n- Experience working cross-functionally with product, engineering, and sales.\nWork location and geographic eligibility:\nLocation: United States. The role is onsite in New York City, and relocation is provided, so candidates anywhere in the United States qualify; current residence near the office is not required. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least 4 years in partnerships, BD, or sales at a developer-focused company or VC (investing, platform, or portfolio ops).",
+        "source_quote": "At least 4 years in partnerships/BD/sales at a developer-focused company or VC (investing, platform, or portfolio ops)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience structuring and closing partnership agreements, not just sourcing them.",
+        "source_quote": "Experience structuring and closing partnership agreements - not just sourcing",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Builds side projects, hacks on APIs, or has shipped something personally.",
+        "source_quote": "You build side projects, hack on APIs, or have shipped something yourself",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Previous experience building a partnerships function from scratch.",
+        "source_quote": "Previous experience building a partnerships function from scratch",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Existing network across VC platform teams and/or the developer tools ecosystem.",
+        "source_quote": "Existing network across VC platform teams and/or the developer tools ecosystem",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with messaging APIs, CPaaS, or communications infrastructure.",
+        "source_quote": "Familiarity with messaging APIs, CPaaS, or communications infrastructure",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Understanding of API ecosystems, SaaS business models, and how developers adopt infrastructure.",
+        "source_quote": "Strong understanding of API ecosystems, SaaS business models, and how developers adopt infrastructure",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Ability to demo an API, read documentation, and discuss integration architecture with engineers.",
+        "source_quote": "Technically conversational - you can demo an API, read docs, and talk integration architecture with engineers",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Experience building programs that generate measurable revenue or adoption.",
+        "source_quote": "Proven ability to build programs that generate measurable revenue or adoption",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience working cross-functionally with product, engineering, and sales.",
+        "source_quote": "Comfortable working cross-functionally with product, engineering, and sales",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States. The role is onsite in New York City, and relocation is provided, so candidates anywhere in the United States qualify; current residence near the office is not required. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "United States"
+      ],
+      "remote_scope": null,
+      "relocation": "offered",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York City",
+        "OnSite",
+        "Located in NYC or willing to relocate"
+      ]
+    },
+    "soft_requirements": [
+      "Comfort working cross-functionally.",
+      "Excellent negotiation, communication, and relationship management skills."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "9117c358b10e7c18cb6669a238b31ca4c67691749687349f0646cb8bf155f471",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:31.115418+00:00",
+    "response_id": "chatcmpl-ETyUjmxadh8DVENzrzYGF5pr4Tefl",
+    "usage": {
+      "prompt_tokens": 2166,
+      "completion_tokens": 994,
+      "total_tokens": 3160,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 920,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 35,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "country",
+      "reason": "Relocation to the office is offered, so a hire from anywhere in the country is realistic."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Understanding of API ecosystems, SaaS business models, and how developers adopt infrastructure.",
+        "source_quote": "Strong understanding of API ecosystems, SaaS business models, and how developers adopt infrastructure",
+        "verification": "profile",
+        "reason": "Ecosystem understanding is unstated beyond the kept developer-company experience."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to demo an API, read documentation, and discuss integration architecture with engineers.",
+        "source_quote": "Technically conversational - you can demo an API, read docs, and talk integration architecture with engineers",
+        "verification": "profile",
+        "reason": "Technical demo ability is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience building programs that generate measurable revenue or adoption.",
+        "source_quote": "Proven ability to build programs that generate measurable revenue or adoption",
+        "verification": "profile",
+        "reason": "Measurable revenue/adoption outcomes are performance claims rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience working cross-functionally with product, engineering, and sales.",
+        "source_quote": "Comfortable working cross-functionally with product, engineering, and sales",
+        "verification": "profile",
+        "reason": "Cross-functional collaboration is unstated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "At least 4 years in partnerships/BD/sales at a developer-focused company or VC (investing, platform, or portfolio ops)",
+      "effective_requirement": "At least 4 years in partnerships, BD, or sales at a developer-focused company or VC (investing, platform, or portfolio ops).",
+      "kind": "mandatory"
+    }
+  ]
+}

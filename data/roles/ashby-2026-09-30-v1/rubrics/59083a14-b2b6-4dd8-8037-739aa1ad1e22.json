@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "role_id": "59083a14-b2b6-4dd8-8037-739aa1ad1e22",
+  "snapshot_sha256": "137fc5b9b2453294ec1e2f691f8744674af7b15699c2a0b4ad488502df32c27c",
+  "input_sha256": "26165daed205eb45ab5d8c583245ab0309ba33fa2f187268bb339268fe989bf7",
+  "rubric_sha256": "ab355e3411ddfd825b92fb1d709894653fc8c34094c541e820adc0e7b9e0cb40",
+  "rubric": {
+    "role_summary": "Senior marketing data analyst building measurement for paid and product-led growth channels, including attribution, incrementality experiments, media mix modeling, and analysis of pipeline and revenue impact.",
+    "search_query": "Find candidates for this role:\nSenior marketing data analyst building measurement for paid and product-led growth channels, including attribution, incrementality experiments, media mix modeling, and analysis of pipeline and revenue impact.\nMandatory professional qualifications:\n- 6+ years in marketing analytics, data science, or a related role, focused on performance marketing and/or PLG growth.\n- Advanced SQL and at least one of Python or R for experiment analysis and modeling.\n- Hands-on experience running marketing experiments.\n- Experience building or working closely with MMM and/or advanced attribution models.\nPreferred, not mandatory:\n- MMM or advanced attribution model experience in a consumption or BaaS environment.\n- Experience in BaaS, DevRel, or open-source developer-tool companies connecting marketing spend to pipeline and revenue.\n- Experience with applied econometrics, time-series modeling, or Bayesian methods for MMM and experimentation.\n- Familiarity with common marketing and analytics tools.\n- Deep understanding of marketing attribution, incrementality testing, and media mix modeling, including how they complement one another.\n- Hands-on experience designing, running, and interpreting experiments across digital marketing channels.\n- Fluency in growth metrics including CAC, LTV, payback period, conversion rates, and funnel performance.\nWork location and geographic eligibility:\nNo geographic filter: the role explicitly allows global remote work.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "6+ years in marketing analytics, data science, or a related role, focused on performance marketing and/or PLG growth.",
+        "source_quote": "Have 6+ years in marketing analytics, data science, or a related role, with a focus on performance marketing and/or PLG growth",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Advanced SQL and at least one of Python or R for experiment analysis and modeling.",
+        "source_quote": "Are advanced in SQL and at least one statistical programming language (Python or R) for experiment analysis and modeling",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Hands-on experience running marketing experiments.",
+        "source_quote": "Have hands-on experience designing, running, and interpreting experiments across digital marketing channels: search, social, display, email, in-product",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience building or working closely with MMM and/or advanced attribution models.",
+        "source_quote": "Have built or worked closely with MMM and/or advanced attribution models",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "MMM or advanced attribution model experience in a consumption or BaaS environment.",
+        "source_quote": "ideally in a consumption or BaaS environment",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience in BaaS, DevRel, or open-source developer-tool companies connecting marketing spend to pipeline and revenue.",
+        "source_quote": "Experience in BaaS, DevRel or open source dev tool companies, connecting marketing spend to pipeline and revenue outcomes",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with applied econometrics, time-series modeling, or Bayesian methods for MMM and experimentation.",
+        "source_quote": "Experience with applied econometrics, time-series modeling, or Bayesian methods for MMM and experimentation",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with common marketing and analytics tools.",
+        "source_quote": "Familiarity with common marketing and analytics tools (Google Ads, Meta, LinkedIn, web analytics, CDPs, BI/visualization tools)",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Deep understanding of marketing attribution, incrementality testing, and media mix modeling, including how they complement one another.",
+        "source_quote": "Deeply understand marketing attribution, incrementality testing, and media mix modeling, and how they complement each other rather than compete",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Hands-on experience designing, running, and interpreting experiments across digital marketing channels.",
+        "source_quote": "Have hands-on experience designing, running, and interpreting experiments across digital marketing channels: search, social, display, email, in-product",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Fluency in growth metrics including CAC, LTV, payback period, conversion rates, and funnel performance.",
+        "source_quote": "fluency in growth metrics: CAC, LTV, payback period, conversion rates, funnel performance",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": false,
+      "requirement_text": "No geographic filter: the role explicitly allows global remote work.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "Global"
+      ],
+      "remote_scope": "No geographic filter",
+      "relocation": "unspecified",
+      "current_residence_required": false,
+      "source_quotes": [
+        "Remote, Global",
+        "Fully Remote",
+        "We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices"
+      ]
+    },
+    "soft_requirements": [
+      "Business acumen in applying growth metrics.",
+      "Self-service and scale mindset: builds tools and frameworks that enable marketing teams to work independently.",
+      "Ability to connect technical modeling details with strategic budget decisions.",
+      "AI-forward working style and a point of view on using LLMs and AI tools in analysis.",
+      "Clear communication of causal nuance to non-technical stakeholders.",
+      "Comfort with async, autonomous work and building a measurement function from the ground up."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "137fc5b9b2453294ec1e2f691f8744674af7b15699c2a0b4ad488502df32c27c",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:16.035340+00:00",
+    "response_id": "chatcmpl-ETyQciXQWoylh7RHC6S79fgM9uWVI",
+    "usage": {
+      "prompt_tokens": 2814,
+      "completion_tokens": 1181,
+      "total_tokens": 3995,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1568,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 69,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "no_filter",
+      "reason": "No geographic filter; unchanged."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on experience designing, running, and interpreting experiments across digital marketing channels.",
+        "effective_requirement": "Hands-on experience running marketing experiments.",
+        "reason": "Marketing experimentation is observable; design-and-interpretation across channels detail is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Deep understanding of marketing attribution, incrementality testing, and media mix modeling, including how they complement one another.",
+        "source_quote": "Deeply understand marketing attribution, incrementality testing, and media mix modeling, and how they complement each other rather than compete",
+        "verification": "profile",
+        "reason": "Deep understanding of how attribution, incrementality, and MMM complement each other is not observable."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Fluency in growth metrics including CAC, LTV, payback period, conversion rates, and funnel performance.",
+        "source_quote": "fluency in growth metrics: CAC, LTV, payback period, conversion rates, funnel performance",
+        "verification": "profile",
+        "reason": "Fluency in growth metrics is rarely stated explicitly."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Have 6+ years in marketing analytics, data science, or a related role, with a focus on performance marketing and/or PLG growth",
+      "effective_requirement": "6+ years in marketing analytics, data science, or a related role, focused on performance marketing and/or PLG growth.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "role_id": "32fc2a1c-775b-4118-94bb-0700dc034f01",
+  "snapshot_sha256": "e6e00fdd1d29a16433f1c91fcdd3a4ad953a490ab28e1cd92265779ca034aed3",
+  "input_sha256": "a8391b89437f6d4b64473756552b75176698b00645b06527b9a6ec899d2fe16f",
+  "rubric_sha256": "9d3a50f54bc463c38b03890e27aad0e258b6ae51cc1c6780bf3f68b0510b9b4c",
+  "rubric": {
+    "role_summary": "Scientific proposal writer for an applied AI research organization, collaborating with researchers on grant proposals, project specifications, and technical communications for varied audiences. Full-time or part-time employment is accepted.",
+    "search_query": "Find candidates for this role:\nScientific proposal writer for an applied AI research organization, collaborating with researchers on grant proposals, project specifications, and technical communications for varied audiences. Full-time or part-time employment is accepted.\nMandatory professional qualifications:\n- At least three years of grant writing and editing experience.\n- PhD or equivalent experience in a technical area.\nPreferred, not mandatory:\n- Experience writing successful scientific grants, particularly for NSF, DARPA, and/or NIH.\n- A solid foundation in technical or mathematical concepts.\n- Ability to synthesize complex information for various audiences and adapt writing style to different modes.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least three years of grant writing and editing experience.",
+        "source_quote": "Grant writing and editing experience of at least three years.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "PhD or equivalent experience in a technical area.",
+        "source_quote": "PhD (or equivalent experience) in a technical area, including statistics, programming languages, machine learning, computational neuroscience, cognitive science, physics, or mathematics.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience writing successful scientific grants, particularly for NSF, DARPA, and/or NIH.",
+        "source_quote": "Experience in writing successful scientific grants is highly valued, particularly for the NSF, DARPA, and/or NIH.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "A solid foundation in technical or mathematical concepts.",
+        "source_quote": "A solid foundation in technical or mathematical concepts",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Ability to synthesize complex information for various audiences and adapt writing style to different modes.",
+        "source_quote": "Skilled in synthesizing complex information for various audiences. Able to adapt writing style to suit different modes – from rapid, urgent communication to methodical, long-term projects.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York Office",
+        "Cambridge Office",
+        "This role is ideally in-person in either New York City or Boston, but we will consider hybrid/remote candidates."
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional ability to produce clear, concise, compelling writing.",
+      "Interest in and capacity to understand the organization's core technical research.",
+      "Comfort collaborating closely with research teams and translating their work into writing.",
+      "Ideally, genuine interest in AI, its societal implications, and the organization's mission."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "e6e00fdd1d29a16433f1c91fcdd3a4ad953a490ab28e1cd92265779ca034aed3",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:41.600277+00:00",
+    "response_id": "chatcmpl-ETyUva9nGbJZUOtnVNXc9hVcCaz4X",
+    "usage": {
+      "prompt_tokens": 2322,
+      "completion_tokens": 893,
+      "total_tokens": 3215,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1076,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office. Remote is only considered, not offered."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Availability during certain set times each week for meetings and willingness to attend multi-day in-person events.",
+        "source_quote": "Expect to be available during certain set times each week for meetings, and be prepared to attend multi-day Basis-wide in-person events.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "A solid foundation in technical or mathematical concepts.",
+        "source_quote": "A solid foundation in technical or mathematical concepts",
+        "verification": "profile",
+        "reason": "Vague foundation qualifier largely covered by M2."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to synthesize complex information for various audiences and adapt writing style to different modes.",
+        "source_quote": "Skilled in synthesizing complex information for various audiences. Able to adapt writing style to suit different modes – from rapid, urgent communication to methodical, long-term projects.",
+        "verification": "profile",
+        "reason": "Writing adaptability is a soft skill rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Grant writing and editing experience of at least three years.",
+      "effective_requirement": "At least three years of grant writing and editing experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

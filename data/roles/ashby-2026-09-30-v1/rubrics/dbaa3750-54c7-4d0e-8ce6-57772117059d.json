@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "role_id": "dbaa3750-54c7-4d0e-8ce6-57772117059d",
+  "snapshot_sha256": "5a8f1ae454681aafbe9983d024272e9c806584920f7c5a2d863543d3b7ebb824",
+  "input_sha256": "bdd5cfea94c596e9b44b7f732dda46aa7fb395b0157316e8ef8b47d84452b982",
+  "rubric_sha256": "edc5b1c64c6e7fce769e516bbea05635ac6d84d852986d8a1c91b6c419376aaf",
+  "rubric": {
+    "role_summary": "Product designer for a tenant-screening and applicant-verification product, owning web and mobile design work from user flows and prototypes through implementation with engineers.",
+    "search_query": "Find candidates for this role:\nProduct designer for a tenant-screening and applicant-verification product, owning web and mobile design work from user flows and prototypes through implementation with engineers.\nMandatory professional qualifications:\n- 2+ years of experience in product/UX design.\n- Strong proficiency with Figma.\n- Grounding in user flows, wireframing, prototyping, and usability feedback.\n- Experience working directly with engineers to take designs from concept to shipped product.\n- Understanding of design systems and how to design within and extend a component library.\nPreferred, not mandatory:\n- Experience on digital products with both web and mobile surfaces.\n- Experience at an early-stage startup.\n- Experience designing for fintech, proptech, or other regulated products.\n- Basic technical fluency discussing APIs and frontend/backend constraints with engineers.\n- Experience contributing to or maintaining a design system.\n- Familiarity with tools like Jira and PostHog.\nWork location and geographic eligibility:\nLocation: Greater Austin, Texas area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of experience in product/UX design.",
+        "source_quote": "2+ years of experience in product/UX design, ideally on digital products with both web and mobile surfaces",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Strong proficiency with Figma.",
+        "source_quote": "Strong proficiency with Figma",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Grounding in user flows, wireframing, prototyping, and usability feedback.",
+        "source_quote": "Solid grounding in user flows, wireframing, prototyping, and usability feedback",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience working directly with engineers to take designs from concept to shipped product.",
+        "source_quote": "Experience working directly with engineers to take designs from concept to shipped product",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Understanding of design systems and how to design within and extend a component library.",
+        "source_quote": "Understanding of design systems and how to design within (and extend) a component library",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience on digital products with both web and mobile surfaces.",
+        "source_quote": "ideally on digital products with both web and mobile surfaces",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience at an early-stage startup.",
+        "source_quote": "Experience at an early-stage startup",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience designing for fintech, proptech, or other regulated products.",
+        "source_quote": "Experience designing for fintech, proptech, or other regulated products",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Basic technical fluency discussing APIs and frontend/backend constraints with engineers.",
+        "source_quote": "Basic technical fluency - comfortable discussing APIs and frontend/backend constraints with engineers",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience contributing to or maintaining a design system.",
+        "source_quote": "Experience contributing to or maintaining a design system",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Familiarity with tools like Jira and PostHog.",
+        "source_quote": "Familiarity with tools like Jira and PostHog",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Austin, Texas area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Austin, Texas area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Austin Texas",
+        "OnSite",
+        "This role is based in Austin alongside our product, design, and engineering team."
+      ]
+    },
+    "soft_requirements": [
+      "Strong communication skills, including explaining design decisions and taking feedback from stakeholders.",
+      "Self-directed and comfortable with ambiguity in a fast-moving startup environment.",
+      "Prefers collaborating with engineering and following designs through implementation rather than working in isolation, focusing mainly on research, or handing off concepts without follow-through."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "5a8f1ae454681aafbe9983d024272e9c806584920f7c5a2d863543d3b7ebb824",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:11.641288+00:00",
+    "response_id": "chatcmpl-ETyTTVaj52gUjGfomlRV0MVMKCeeD",
+    "usage": {
+      "prompt_tokens": 2446,
+      "completion_tokens": 1015,
+      "total_tokens": 3461,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1200,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2+ years of experience in product/UX design, ideally on digital products with both web and mobile surfaces",
+      "effective_requirement": "2+ years of experience in product/UX design.",
+      "kind": "mandatory"
+    }
+  ]
+}

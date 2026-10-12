@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "role_id": "936348f7-d45d-4c34-a597-e312c88ccd91",
+  "snapshot_sha256": "766254ddd718a901eec8a71883de4b38cf95e8af7e7952a7bcd482a112b38238",
+  "input_sha256": "5eb12a4893c0700f257dcb74b9ebbf3b7ed0909a8a7cda635660e0dea809c9be",
+  "rubric_sha256": "e80b407e72235853daa9c93c887efc331f24b3568dc64c1fda4a75be921e027b",
+  "rubric": {
+    "role_summary": "Business Analyst with 2+ years of experience supporting digital transformation projects for banking and insurance clients, including requirements, process analysis, stakeholder coordination, and delivery support.",
+    "search_query": "Find candidates for this role:\nBusiness Analyst with 2+ years of experience supporting digital transformation projects for banking and insurance clients, including requirements, process analysis, stakeholder coordination, and delivery support.\nMandatory professional qualifications:\n- 2+ years of experience in business analysis.\n- Capability in requirements gathering, process mapping, and gap analysis.\n- Understanding of core banking or insurance operational processes and digital tools.\nPreferred, not mandatory:\n- Business analysis experience in Financial Services, Banking, or Insurance, or consulting for these industries.\n- Familiarity with AI and automation technologies.\n- Proficiency in English, French, and Dutch.\n- Experience working with Agile/Scrum methodologies.\nWork location and geographic eligibility:\nLocation: Greater Brussels area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2+ years of experience in business analysis.",
+        "source_quote": "2–5 years of experience as a Business Analyst",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Capability in requirements gathering, process mapping, and gap analysis.",
+        "source_quote": "Strong capability in requirements gathering, process mapping, and gap analysis.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Understanding of core banking or insurance operational processes and digital tools.",
+        "source_quote": "Solid understanding of core banking or insurance operational processes and digital tools.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Business analysis experience in Financial Services, Banking, or Insurance, or consulting for these industries.",
+        "source_quote": "preferably within the Financial Services, Banking, or Insurance sector (or consulting for these industries).",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with AI and automation technologies.",
+        "source_quote": "Familiarity with or curiosity about AI and automation technologies (e.g., chatbots, speech-to-text, digital assistants, predictive analytics) is a strong plus.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Proficiency in English, French, and Dutch.",
+        "source_quote": "proficiency in all three is an asset",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience working with Agile/Scrum methodologies.",
+        "source_quote": "Experience working with Agile/Scrum methodologies is a big plus.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Brussels area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Brussels area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Brussels",
+        "Hybrid",
+        "We are looking for a Business Analyst with 2–5 years of experience to join our growing team in Brussels."
+      ]
+    },
+    "soft_requirements": [
+      "Excellent communication and stakeholder management skills.",
+      "Curiosity about AI and automation technologies.",
+      "Proactive problem-solving, analytical and critical thinking abilities.",
+      "Ability to work independently and autonomously in high-impact environments.",
+      "Passion for continuous learning, growth, and digital and tech trends."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "766254ddd718a901eec8a71883de4b38cf95e8af7e7952a7bcd482a112b38238",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:23.446958+00:00",
+    "response_id": "chatcmpl-ETyUeJZE0isM49cfBtv1NBTvzQenf",
+    "usage": {
+      "prompt_tokens": 2241,
+      "completion_tokens": 677,
+      "total_tokens": 2918,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 995,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 45,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluency in English and either French or Dutch.",
+        "source_quote": "Fluency in English AND either French or Dutch",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "2–5 years of experience as a Business Analyst",
+      "effective_requirement": "2+ years of experience in business analysis.",
+      "kind": "mandatory"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "role_id": "725e5bd7-bf33-481c-8ee2-ec03aa09b1ac",
+  "snapshot_sha256": "e508f1f2a9e10050ab7bd35bf764f3113a87863c3e90b0a6aa6a7963b5904978",
+  "input_sha256": "15c12a17b8088ce3f9129c7873f5e6ba573257d2de9d1ef2b65b9d2b1948ecb0",
+  "rubric_sha256": "b704b87594317de2a1927d78d44e64096b2fdc2b8b29ce55745fd4db223f9233",
+  "rubric": {
+    "role_summary": "Hands-on AI engineering role building and deploying agents and automation for B2B SaaS sales, customer success, renewals, and retention across portfolio companies.",
+    "search_query": "Find candidates for this role:\nHands-on AI engineering role building and deploying agents and automation for B2B SaaS sales, customer success, renewals, and retention across portfolio companies.\nMandatory professional qualifications:\n- Hands-on experience building AI agents, LLM-powered workflows, or intelligent automation systems in production.\n- Hands-on experience building and shipping production systems.\n- Familiarity with the B2B SaaS revenue tech stack, such as Salesforce or an equivalent CRM.\nPreferred, not mandatory:\n- Prefers individual-contributor work.\n- Personally build and ship production systems rather than direct others to do the work.\n- Real-world application of AI to improve revenue in a commercial business and extensive knowledge of primary AI platforms.\n- Deep familiarity with the B2B SaaS revenue tech stack: Salesforce or an equivalent CRM, revenue intelligence tools, CPQ, and customer success platforms.\n- Experience building pipeline dashboards, renewal forecasts, and retention analytics.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Hands-on experience building AI agents, LLM-powered workflows, or intelligent automation systems in production.",
+        "source_quote": "Hands-on experience building AI agents, LLM-powered workflows, or intelligent automation systems in a production environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience building and shipping production systems.",
+        "source_quote": "You are accountable for building and shipping the work yourself rather than directing others who do — this role is measured in systems running in production, not specifications handed off.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Familiarity with the B2B SaaS revenue tech stack, such as Salesforce or an equivalent CRM.",
+        "source_quote": "Deep familiarity with the B2B SaaS revenue tech stack: CRM platforms (Salesforce or equivalent), revenue intelligence tools, CPQ, and customer success platforms.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Prefers individual-contributor work.",
+        "source_quote": "Individual contributor by preference.",
+        "verification": "candidate_confirmation"
+      },
+      {
+        "id": "P2",
+        "requirement": "Personally build and ship production systems rather than direct others to do the work.",
+        "source_quote": "You are accountable for building and shipping the work yourself rather than directing others who do — this role is measured in systems running in production, not specifications handed off.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Real-world application of AI to improve revenue in a commercial business and extensive knowledge of primary AI platforms.",
+        "source_quote": "Real-world application of AI to improve revenue in a commercial business & extensive knowledge of primary AI platforms",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Deep familiarity with the B2B SaaS revenue tech stack: Salesforce or an equivalent CRM, revenue intelligence tools, CPQ, and customer success platforms.",
+        "source_quote": "Deep familiarity with the B2B SaaS revenue tech stack: CRM platforms (Salesforce or equivalent), revenue intelligence tools, CPQ, and customer success platforms.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience building pipeline dashboards, renewal forecasts, and retention analytics.",
+        "source_quote": "Data-driven mindset with experience building pipeline dashboards, renewal forecasts, and retention analytics.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Francisco, CA",
+        "Hybrid",
+        "San Francisco, hybrid work model",
+        "Work from home Monday & Friday"
+      ]
+    },
+    "soft_requirements": [
+      "Structured thinking and ability to break complex revenue processes into components, root causes, and dependencies.",
+      "Communicate technical concepts to non-technical stakeholders and collaborate with sales and customer success leaders.",
+      "Hands-on, execution-oriented, and accountable for results.",
+      "Curiosity and willingness to experiment with new approaches and technologies.",
+      "Data-driven mindset."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "e508f1f2a9e10050ab7bd35bf764f3113a87863c3e90b0a6aa6a7963b5904978",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:37.606204+00:00",
+    "response_id": "chatcmpl-ETySuNwIluxuKbKQ68kQgant1RjQj",
+    "usage": {
+      "prompt_tokens": 2675,
+      "completion_tokens": 858,
+      "total_tokens": 3533,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1429,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Personally build and ship production systems rather than direct others to do the work.",
+        "effective_requirement": "Hands-on experience building and shipping production systems.",
+        "reason": "IC engineering roles are observable; the personal work-style framing is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Deep familiarity with the B2B SaaS revenue tech stack: Salesforce or an equivalent CRM, revenue intelligence tools, CPQ, and customer success platforms.",
+        "effective_requirement": "Familiarity with the B2B SaaS revenue tech stack, such as Salesforce or an equivalent CRM.",
+        "reason": "CRM/RevOps tools are commonly listed; the full tool list is overly conjunctive."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Real-world application of AI to improve revenue in a commercial business and extensive knowledge of primary AI platforms.",
+        "source_quote": "Real-world application of AI to improve revenue in a commercial business & extensive knowledge of primary AI platforms",
+        "verification": "profile",
+        "reason": "Revenue impact from AI is a quantified outcome rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience building pipeline dashboards, renewal forecasts, and retention analytics.",
+        "source_quote": "Data-driven mindset with experience building pipeline dashboards, renewal forecasts, and retention analytics.",
+        "verification": "profile",
+        "reason": "Specific analytics deliverables are rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

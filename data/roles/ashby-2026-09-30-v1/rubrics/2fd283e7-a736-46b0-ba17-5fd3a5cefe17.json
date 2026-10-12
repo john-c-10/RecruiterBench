@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "role_id": "2fd283e7-a736-46b0-ba17-5fd3a5cefe17",
+  "snapshot_sha256": "5572893b113928956b60ec741688249e1ea2c471a5e535797f3137ef4c216872",
+  "input_sha256": "7f2103d5465dccb18eb996cace77a18e20f0316a542199acc0315d0f72db70ea",
+  "rubric_sha256": "47695dc72bf48c073f00bdf6daf223984cffe8b4211a17bbe8603e34b77948e8",
+  "rubric": {
+    "role_summary": "Staff-level product management role on a payments platform, leading projects across card-scheme coverage, payment processing and infrastructure, from ideation through launch.",
+    "search_query": "Find candidates for this role:\nStaff-level product management role on a payments platform, leading projects across card-scheme coverage, payment processing and infrastructure, from ideation through launch.\nMandatory professional qualifications:\n- 8+ years of professional experience.\n- Bachelor's degree or above.\nPreferred, not mandatory:\n- Exposure to a high-growth environment.\n- Engineering or computer science coursework.\n- Deep payment-processing expertise, including direct integrations with Visa and MasterCard; acquiring-side experience is preferred.\n- Technical understanding sufficient to engage in architectural discussions with engineering teams.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "8+ years of professional experience.",
+        "source_quote": "8+ years of professional experience, ideally with exposure to a high-growth environment",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Bachelor's degree or above.",
+        "source_quote": "Bachelor's degree or above with a competitive GPA, preferably with engineering or computer science coursework",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Exposure to a high-growth environment.",
+        "source_quote": "ideally with exposure to a high-growth environment",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Engineering or computer science coursework.",
+        "source_quote": "preferably with engineering or computer science coursework",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Deep payment-processing expertise, including direct integrations with Visa and MasterCard; acquiring-side experience is preferred.",
+        "source_quote": "Deep expertise in payment processing, working on direct integrations with Visa and MasterCard (preferably on acquiring side)",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Technical understanding sufficient to engage in architectural discussions with engineering teams.",
+        "source_quote": "Solid technical understanding and ability to engage in architectural discussions with engineering teams",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "US - San Francisco",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Competitive GPA; no objective threshold is stated.",
+      "Excellent communication and ability to convey product strategy to technical and non-technical audiences.",
+      "Close attention to detail, ability to structure complex problems, and data- and first-principles-informed judgment.",
+      "Drive, grit, persistence, ownership, and ability to move ideas to reality quickly.",
+      "Ability to thrive in cross-cultural and cross-functional teams."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "5572893b113928956b60ec741688249e1ea2c471a5e535797f3137ef4c216872",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:25.647669+00:00",
+    "response_id": "chatcmpl-ETySkA7D8J8rQRC3CG5Gw6XrVG3qL",
+    "usage": {
+      "prompt_tokens": 2374,
+      "completion_tokens": 706,
+      "total_tokens": 3080,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1128,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 32,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "8+ years of professional experience, ideally with exposure to a high-growth environment",
+      "effective_requirement": "8+ years of professional experience.",
+      "kind": "mandatory"
+    }
+  ]
+}

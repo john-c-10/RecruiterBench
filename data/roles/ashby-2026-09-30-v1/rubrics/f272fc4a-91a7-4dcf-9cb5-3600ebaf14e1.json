@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "role_id": "f272fc4a-91a7-4dcf-9cb5-3600ebaf14e1",
+  "snapshot_sha256": "866700990df12356b8ee0040687df4fc851ce74256aa9a2742370f46e3e39758",
+  "input_sha256": "53afc6a44f418e3e35038e5a68ae664919eccf490290035e665600fd6a8fa43f",
+  "rubric_sha256": "88ba2af0954d581ae37ac2a87a589ac6e0784cfa2f04351fc3f838daa54e23cf",
+  "rubric": {
+    "role_summary": "Senior analytics engineer working across Product and GTM to build data models, pipelines, metrics, analyses, reporting, and operational data workflows.",
+    "search_query": "Find candidates for this role:\nSenior analytics engineer working across Product and GTM to build data models, pipelines, metrics, analyses, reporting, and operational data workflows.\nMandatory professional qualifications:\n- 8+ years of experience in analytics engineering, data analytics, or data engineering.\n- Hands-on experience with SQL, dbt, and a cloud data warehouse.\n- Data modeling experience.\nPreferred, not mandatory:\n- Experience at a fast-moving software company.\n- Exceptional SQL and strong hands-on experience with dbt and a modern cloud data warehouse.\n- End-to-end ownership of data projects, from shaping an ambiguous problem to shipping a relied-on solution.\n- Data modeling expertise covering grain, reusable components, interfaces, dependencies, and maintainability, without requiring a particular methodology.\n- Experience partnering directly with both technical and non-technical teams.\nWork location and geographic eligibility:\nLocation: North America (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "8+ years of experience in analytics engineering, data analytics, or data engineering.",
+        "source_quote": "8+ years of experience in analytics engineering, data analytics, or data engineering",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on experience with SQL, dbt, and a cloud data warehouse.",
+        "source_quote": "Exceptional SQL and strong hands-on experience with dbt and a modern cloud data warehouse",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Data modeling experience.",
+        "source_quote": "Strong data modeling judgment: you think clearly about grain, reusable components, interfaces, dependencies, and maintainability without relying on a single prescribed methodology",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience at a fast-moving software company.",
+        "source_quote": "ideally at a fast-moving software company",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Exceptional SQL and strong hands-on experience with dbt and a modern cloud data warehouse.",
+        "source_quote": "Exceptional SQL and strong hands-on experience with dbt and a modern cloud data warehouse",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "End-to-end ownership of data projects, from shaping an ambiguous problem to shipping a relied-on solution.",
+        "source_quote": "Track record of owning data projects end-to-end, from shaping an ambiguous problem to shipping something people rely on",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Data modeling expertise covering grain, reusable components, interfaces, dependencies, and maintainability, without requiring a particular methodology.",
+        "source_quote": "Strong data modeling judgment: you think clearly about grain, reusable components, interfaces, dependencies, and maintainability without relying on a single prescribed methodology",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience partnering directly with both technical and non-technical teams.",
+        "source_quote": "experience partnering directly with both technical and non-technical teams",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: North America (remote). This is the role's single location rule: candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "North America"
+      ],
+      "remote_scope": "North America",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "North America",
+        "Remote",
+        "Linear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in North America. You can work from anywhere within this region."
+      ]
+    },
+    "soft_requirements": [
+      "Analytical judgment about when to answer quickly, investigate deeply, and make clear recommendations.",
+      "Ability to move between technical implementation and business context.",
+      "Self-directed, pragmatic ownership and willingness to challenge requests or approaches.",
+      "Strong communication skills.",
+      "Ability to learn quickly and work across the full data lifecycle."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "866700990df12356b8ee0040687df4fc851ce74256aa9a2742370f46e3e39758",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:11.068606+00:00",
+    "response_id": "chatcmpl-ETyQZw4GdMAIpUBRplZGsHCtlC95b",
+    "usage": {
+      "prompt_tokens": 2504,
+      "completion_tokens": 777,
+      "total_tokens": 3281,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1258,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 107,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Comfort using LLMs and coding agents as part of day-to-day development workflows.",
+        "source_quote": "Comfortable using LLMs and coding agents as part of your day-to-day development workflow",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Exceptional SQL and strong hands-on experience with dbt and a modern cloud data warehouse.",
+        "effective_requirement": "Hands-on experience with SQL, dbt, and a cloud data warehouse.",
+        "reason": "SQL/dbt/warehouse tools are commonly listed; the \"exceptional\" qualifier is not observable."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Data modeling expertise covering grain, reusable components, interfaces, dependencies, and maintainability, without requiring a particular methodology.",
+        "effective_requirement": "Data modeling experience.",
+        "reason": "Data modeling is implied by analytics engineering; the listed sub-dimensions are never stated (0.94 strict fail)."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "End-to-end ownership of data projects, from shaping an ambiguous problem to shipping a relied-on solution.",
+        "source_quote": "Track record of owning data projects end-to-end, from shaping an ambiguous problem to shipping something people rely on",
+        "verification": "profile",
+        "reason": "End-to-end ownership from ambiguous problem to relied-on solution is a practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience partnering directly with both technical and non-technical teams.",
+        "source_quote": "experience partnering directly with both technical and non-technical teams",
+        "verification": "profile",
+        "reason": "Cross-functional partnering is a soft collaboration trait rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "8+ years of experience in analytics engineering, data analytics, or data engineering",
+      "effective_requirement": "8+ years of experience in analytics engineering, data analytics, or data engineering.",
+      "kind": "mandatory"
+    }
+  ]
+}

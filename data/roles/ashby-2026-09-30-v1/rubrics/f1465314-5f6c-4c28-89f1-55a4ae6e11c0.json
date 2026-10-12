@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "role_id": "f1465314-5f6c-4c28-89f1-55a4ae6e11c0",
+  "snapshot_sha256": "c2eb1498c81137602c58be70ba54df71d326af0d14e51580fef0bf6404f3aeba",
+  "input_sha256": "8fff2a5629a2e81620d3fdfc1350c5545e309f7fc707e4a60dc92c2c79c78878",
+  "rubric_sha256": "b6c838be5d0bb142e60e2637316115860da53284caf20d1280c2eb73b2d0be2f",
+  "rubric": {
+    "role_summary": "Lead GPU and CPU capacity planning and procurement for an AI infrastructure provider, including supplier sourcing, supply evaluation, and contract negotiation.",
+    "search_query": "Find candidates for this role:\nLead GPU and CPU capacity planning and procurement for an AI infrastructure provider, including supplier sourcing, supply evaluation, and contract negotiation.\nMandatory professional qualifications:\n- Experience in the AI infrastructure landscape, such as hyperscalers, neoclouds, or the GPU supply market.\n- Experience structuring and closing deals.\nPreferred, not mandatory:\n- Fluency in the AI infrastructure landscape, including hyperscalers, neoclouds, and the broader GPU supply market.\n- Technical understanding of GPU architectures, networking, and SLA structures; the named hardware and networking technologies are examples, not separate requirements.\n- Ability to find deal leverage, structure deals, and close them.\n- Ability to work cross-functionally with finance and engineering teams on commercial terms and technical requirements.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience in the AI infrastructure landscape, such as hyperscalers, neoclouds, or the GPU supply market.",
+        "source_quote": "Fluency in the AI infrastructure landscape: hyperscalers, neoclouds, and the broader GPU supply market",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience structuring and closing deals.",
+        "source_quote": "You know how to find leverage, structure a deal, and close it",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Fluency in the AI infrastructure landscape, including hyperscalers, neoclouds, and the broader GPU supply market.",
+        "source_quote": "Fluency in the AI infrastructure landscape: hyperscalers, neoclouds, and the broader GPU supply market",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Technical understanding of GPU architectures, networking, and SLA structures; the named hardware and networking technologies are examples, not separate requirements.",
+        "source_quote": "Technical understanding of what you're buying: GPU architectures (NVIDIA H100/H200/B200, etc.), networking (InfiniBand vs. RoCE, fabric topology), and SLA structures",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Ability to find deal leverage, structure deals, and close them.",
+        "source_quote": "You know how to find leverage, structure a deal, and close it",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Ability to work cross-functionally with finance and engineering teams on commercial terms and technical requirements.",
+        "source_quote": "Ability to work cross-functionally with finance and engineering teams on commercial terms and technical requirements",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "unspecified",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York"
+      ]
+    },
+    "soft_requirements": [
+      "Strong commercial instincts."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "c2eb1498c81137602c58be70ba54df71d326af0d14e51580fef0bf6404f3aeba",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-10-01T00:00:19.528018+00:00",
+    "response_id": "chatcmpl-ETyVZjFQDFVEnvie20oIDDVaLRisE",
+    "usage": {
+      "prompt_tokens": 1947,
+      "completion_tokens": 586,
+      "total_tokens": 2533,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 701,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Fluency in the AI infrastructure landscape, including hyperscalers, neoclouds, and the broader GPU supply market.",
+        "effective_requirement": "Experience in the AI infrastructure landscape, such as hyperscalers, neoclouds, or the GPU supply market.",
+        "reason": "AI infra market experience is observable from employers; fluency is not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Ability to find deal leverage, structure deals, and close them.",
+        "effective_requirement": "Experience structuring and closing deals.",
+        "reason": "Deal-making is implied by procurement/BD titles; finding leverage is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Technical understanding of GPU architectures, networking, and SLA structures; the named hardware and networking technologies are examples, not separate requirements.",
+        "source_quote": "Technical understanding of what you're buying: GPU architectures (NVIDIA H100/H200/B200, etc.), networking (InfiniBand vs. RoCE, fabric topology), and SLA structures",
+        "verification": "profile",
+        "reason": "Technical GPU/SLA understanding is rarely stated by commercial candidates."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to work cross-functionally with finance and engineering teams on commercial terms and technical requirements.",
+        "source_quote": "Ability to work cross-functionally with finance and engineering teams on commercial terms and technical requirements",
+        "verification": "profile",
+        "reason": "Cross-functional collaboration is a soft skill."
+      }
+    ]
+  },
+  "experience_context": []
+}

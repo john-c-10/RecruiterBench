@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "role_id": "2951e57f-d0c1-4cdc-b0b7-ed62075aaf9a",
+  "snapshot_sha256": "914218e834cd968398d2aed53e7f7daae40e3f6e81cd95d3a572f12a6c758d79",
+  "input_sha256": "2220182803ab6d3252ff3411c930f678e070a1fa088195a7078fd60bfd280dd2",
+  "rubric_sha256": "0da9ed893a3169f97433232030558d98fc30a68411cec01bee42878293eee6ff",
+  "rubric": {
+    "role_summary": "Senior security incident response role leading complex investigations in cloud-native or SaaS environments and engineering automation and workflows to improve response.",
+    "search_query": "Find candidates for this role:\nSenior security incident response role leading complex investigations in cloud-native or SaaS environments and engineering automation and workflows to improve response.\nMandatory professional qualifications:\n- 5+ years of experience in security incident response roles.\n- Incident response experience in cloud-native or SaaS environments.\n- Experience building automation or internal tooling to improve security operations.\n- Proficiency in scripting or programming and working with APIs or orchestration platforms; Python, Go, and Bash are examples, not a required set.\n- Understanding of modern attacker techniques and incident response methodologies.\nPreferred, not mandatory:\n- 5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.\n- Experience leading complex security incidents in cloud-native or SaaS environments.\n- Familiarity with applying AI/ML-assisted workflows to operational security use cases.\n- Project management skills to own complex projects.\nWork location and geographic eligibility:\nLocation: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "5+ years of experience in security incident response roles.",
+        "source_quote": "5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Incident response experience in cloud-native or SaaS environments.",
+        "source_quote": "Proven experience leading complex security incidents  in cloud-native or SaaS environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience building automation or internal tooling to improve security operations.",
+        "source_quote": "Experience building automation or internal tooling to improve security operations.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Proficiency in scripting or programming and working with APIs or orchestration platforms; Python, Go, and Bash are examples, not a required set.",
+        "source_quote": "Proficiency in scripting or programming (e.g., Python, Go, Bash) and working with APIs or orchestration platforms.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Understanding of modern attacker techniques and incident response methodologies.",
+        "source_quote": "Strong understanding of modern attacker techniques and incident response methodologies.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.",
+        "source_quote": "5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience leading complex security incidents in cloud-native or SaaS environments.",
+        "source_quote": "Proven experience leading complex security incidents  in cloud-native or SaaS environments.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Familiarity with applying AI/ML-assisted workflows to operational security use cases.",
+        "source_quote": "Familiarity with applying AI/ML-assisted workflows to operational security use cases.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Project management skills to own complex projects.",
+        "source_quote": "Structured and organized, with strong project management skills to own complex projects",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: United States or Canada (remote). This is the role's single location rule: candidates must currently be located in one of these places. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "remote",
+      "allowed_locations": [
+        "United States",
+        "Canada"
+      ],
+      "remote_scope": "United States OR Canada",
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Remote (United States | Canada)",
+        "This is a remote opportunity within Canada and the US.",
+        "remote work at 1Password does mean working from your home country."
+      ]
+    },
+    "soft_requirements": [
+      "Calm, decisive judgment under pressure and in ambiguous or high-severity situations.",
+      "Structured, organized approach and collaborative, blameless learning.",
+      "Clear written and verbal communication, including translating technical findings for technical and non-technical audiences and preparing executive-facing summaries.",
+      "Interest in improving systems and workflows, seeking feedback, adapting to change, and learning AI best practices."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "914218e834cd968398d2aed53e7f7daae40e3f6e81cd95d3a572f12a6c758d79",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:21.771111+00:00",
+    "response_id": "chatcmpl-ETyQi7NsTIYeXk368g1T0e57FH6tQ",
+    "usage": {
+      "prompt_tokens": 3588,
+      "completion_tokens": 1047,
+      "total_tokens": 4635,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 2342,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 95,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "region",
+      "reason": "Remote within the United States and Canada."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Ready and willing to travel for in-person engagement; frequency depends on the role and responsibilities.",
+        "source_quote": "travel for in-person engagement is a part of almost all roles, and we require our employees to be ready and willing to take part. Frequency will depend on role and responsibilities",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.",
+        "effective_requirement": "5+ years of experience in security incident response roles.",
+        "reason": "IR years are observable; the 3+ year engineering/automation split is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience leading complex security incidents in cloud-native or SaaS environments.",
+        "effective_requirement": "Incident response experience in cloud-native or SaaS environments.",
+        "reason": "IR in SaaS/cloud is implied by employer; leading complex incidents is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with applying AI/ML-assisted workflows to operational security use cases.",
+        "source_quote": "Familiarity with applying AI/ML-assisted workflows to operational security use cases.",
+        "verification": "profile",
+        "reason": "AI/ML-assisted security workflows are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Project management skills to own complex projects.",
+        "source_quote": "Structured and organized, with strong project management skills to own complex projects",
+        "verification": "profile",
+        "reason": "Project management skill is a soft skill rarely stated for security engineers."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.",
+      "effective_requirement": "5+ years of experience in security incident response roles.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P1",
+      "source_quote": "5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.",
+      "effective_requirement": "5+ years of experience in security incident response roles, with 3+ years focused on security engineering and automation.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

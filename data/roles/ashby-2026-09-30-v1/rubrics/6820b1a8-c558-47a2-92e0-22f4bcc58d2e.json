@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "role_id": "6820b1a8-c558-47a2-92e0-22f4bcc58d2e",
+  "snapshot_sha256": "cde5a941b3679d275864449882dd98f71e212466e4795c3545e9a2ed8f86fc42",
+  "input_sha256": "db668a41a32b047b5cf6fea96f4814b2924c8111b5e07b86392e64da4468a841",
+  "rubric_sha256": "4e55760393c58fd385d659867b2f13c300bb0b3659dab6a9a850572c4a4bb4f9",
+  "rubric": {
+    "role_summary": "Mid-to-senior robotics application engineer designing and prototyping tooling and integration hardware, developing robot-learning and data-collection strategies, and delivering customer robot deployments.",
+    "search_query": "Find candidates for this role:\nMid-to-senior robotics application engineer designing and prototyping tooling and integration hardware, developing robot-learning and data-collection strategies, and delivering customer robot deployments.\nMandatory professional qualifications:\n- Bachelor's degree in Mechanical Engineering, Electrical Engineering, Robotics, Mechatronics, or a related field\n- 3+ years of experience in mechanical design for robotics, automation, manufacturing, or industrial systems\n- CAD proficiency in SolidWorks, OnShape, or equivalent\n- Experience designing grippers, tooling, fixtures, or electromechanical assemblies\n- Hands-on prototyping experience involving 3D printing, machining, fabrication, or assembly\n- Experience debugging robotic systems\nPreferred, not mandatory:\n- Experience working with robotic arms or humanoid systems\n- Hands-on experience with robot policy training, fine-tuning, or deployment\n- Experience integrating conveyors, AMRs, actuators, sensors, and other electromechanical devices\n- Experience supporting real-world deployments or field installations\n- Experience coordinating external contractors or vendors for fabrication or integration\n- Familiarity with AI/ML concepts as applied to robotics\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor's degree in Mechanical Engineering, Electrical Engineering, Robotics, Mechatronics, or a related field",
+        "source_quote": "Bachelor's degree in Mechanical Engineering, Electrical Engineering, Robotics, Mechatronics, or a related field",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "3+ years of experience in mechanical design for robotics, automation, manufacturing, or industrial systems",
+        "source_quote": "3–6 years of experience in mechanical design for robotics, automation, manufacturing, or industrial systems",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "CAD proficiency in SolidWorks, OnShape, or equivalent",
+        "source_quote": "Strong CAD proficiency (SolidWorks, OnShape, or equivalent)",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience designing grippers, tooling, fixtures, or electromechanical assemblies",
+        "source_quote": "Experience designing grippers, tooling, fixtures, or electromechanical assemblies",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Hands-on prototyping experience involving 3D printing, machining, fabrication, or assembly",
+        "source_quote": "Hands-on prototyping experience (3D printing, machining, fabrication & assembly)",
+        "verification": "profile"
+      },
+      {
+        "id": "M6",
+        "requirement": "Experience debugging robotic systems",
+        "source_quote": "Experience debugging robotic systems",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience working with robotic arms or humanoid systems",
+        "source_quote": "Experience working with robotic arms or humanoid systems",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Hands-on experience with robot policy training, fine-tuning, or deployment",
+        "source_quote": "Hands-on experience with robot policy training, fine-tuning, or deployment",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience integrating conveyors, AMRs, actuators, sensors, and other electromechanical devices",
+        "source_quote": "Experience integrating conveyors, AMRs, actuators, sensors, and other electromechanical devices",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Experience supporting real-world deployments or field installations",
+        "source_quote": "Experience supporting real-world deployments or field installations — scoping timelines, managing deliverables, and coordinating across teams",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Experience coordinating external contractors or vendors for fabrication or integration",
+        "source_quote": "Experience coordinating external contractors or vendors for fabrication or integration",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Familiarity with AI/ML concepts as applied to robotics",
+        "source_quote": "Familiarity with AI/ML concepts as applied to robotics (e.g., machine vision, imitation learning, reinforcement learning, or policy training)",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "unspecified",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Mountain View"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to collaborate cross-functionally in a fast-paced environment"
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "cde5a941b3679d275864449882dd98f71e212466e4795c3545e9a2ed8f86fc42",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:45.624671+00:00",
+    "response_id": "chatcmpl-ETyR7CQe73zW8ryQYC2uK6KXteUxS",
+    "usage": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 1097,
+      "total_tokens": 3109,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 766,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 46,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Familiarity with AI/ML concepts as applied to robotics",
+        "source_quote": "Familiarity with AI/ML concepts as applied to robotics (e.g., machine vision, imitation learning, reinforcement learning, or policy training)",
+        "verification": "profile",
+        "reason": "Familiarity with AI/ML concepts is rarely stated by mechanical/robotics engineers."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "3–6 years of experience in mechanical design for robotics, automation, manufacturing, or industrial systems",
+      "effective_requirement": "3+ years of experience in mechanical design for robotics, automation, manufacturing, or industrial systems",
+      "kind": "mandatory"
+    }
+  ]
+}

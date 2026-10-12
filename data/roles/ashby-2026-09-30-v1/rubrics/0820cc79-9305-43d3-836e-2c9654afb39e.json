@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "role_id": "0820cc79-9305-43d3-836e-2c9654afb39e",
+  "snapshot_sha256": "62b6ba1b9d35641121354d3aa2d11f461c64b6742100e6f59d46a4e166255c8d",
+  "input_sha256": "766e82146829137fac3c34c5020404a39719f313a04ed1b5533ea730341438a2",
+  "rubric_sha256": "e1f6e53c2edb9b84ed2416dbfbd9bf5d64e10157b1a872958f3e4d8ec75e2a42",
+  "rubric": {
+    "role_summary": "Hands-on mechatronics hardware engineering for industrial robot autonomy and learning. Integrate and improve commercially available robots, develop reproducible retrofit kits, and troubleshoot and document physical systems.",
+    "search_query": "Find candidates for this role:\nHands-on mechatronics hardware engineering for industrial robot autonomy and learning. Integrate and improve commercially available robots, develop reproducible retrofit kits, and troubleshoot and document physical systems.\nMandatory professional qualifications:\n- Hands-on experience designing and building mechatronic or robotic hardware.\n- Hands-on mechanical design experience using CAD.\n- Hands-on experience with electrical wiring, harnesses, or electrical troubleshooting.\nPreferred, not mandatory:\n- Experience integrating industrial arms, mobile manipulators, force and torque sensors, grippers, or dexterous hands.\n- Experience with robot-cell safeguarding, safety-rated components, or machinery risk assessment.\n- Experience designing teleoperation devices, camera calibration fixtures, or data collection hardware.\n- Familiarity with Python, ROS 2, or CAD-to-URDF workflows for working with software teammates.\n- Designed, assembled, and deployed mechatronic or robotic hardware that operated reliably beyond a CAD model or bench test.\n- Strong CAD skills and hands-on experience with rapid prototyping, machining or fabrication vendors, mechanical assembly, and design iteration.\n- Practical understanding of loads, stiffness, tolerances, fasteners, cable routing, and mounting tradeoffs for sensors and actuators.\n- Experience with low-voltage power, connectors, harnesses, and electrical troubleshooting using a multimeter and oscilloscope.\n- Experience writing test procedures, bills of materials, assembly instructions, and maintenance documentation for physical systems.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Hands-on experience designing and building mechatronic or robotic hardware.",
+        "source_quote": "Designed, assembled, and deployed mechatronic or robotic hardware that has operated reliably outside a CAD model or a bench test.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on mechanical design experience using CAD.",
+        "source_quote": "Strong CAD skills and hands-on experience with rapid prototyping, machining or fabrication vendors, mechanical assembly, and design iteration.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Hands-on experience with electrical wiring, harnesses, or electrical troubleshooting.",
+        "source_quote": "Experience with low-voltage power, connectors, harnesses, and electrical troubleshooting with a multimeter and oscilloscope.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience integrating industrial arms, mobile manipulators, force and torque sensors, grippers, or dexterous hands.",
+        "source_quote": "Experience integrating industrial arms, mobile manipulators, force and torque sensors, grippers, or dexterous hands.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience with robot-cell safeguarding, safety-rated components, or machinery risk assessment.",
+        "source_quote": "Experience with robot-cell safeguarding, safety-rated components, or machinery risk assessment.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience designing teleoperation devices, camera calibration fixtures, or data collection hardware.",
+        "source_quote": "Experience designing teleoperation devices, camera calibration fixtures, or data collection hardware.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Familiarity with Python, ROS 2, or CAD-to-URDF workflows for working with software teammates.",
+        "source_quote": "Familiarity with Python, ROS 2, or CAD-to-URDF workflows for working effectively with software teammates.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Designed, assembled, and deployed mechatronic or robotic hardware that operated reliably beyond a CAD model or bench test.",
+        "source_quote": "Designed, assembled, and deployed mechatronic or robotic hardware that has operated reliably outside a CAD model or a bench test.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Strong CAD skills and hands-on experience with rapid prototyping, machining or fabrication vendors, mechanical assembly, and design iteration.",
+        "source_quote": "Strong CAD skills and hands-on experience with rapid prototyping, machining or fabrication vendors, mechanical assembly, and design iteration.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Practical understanding of loads, stiffness, tolerances, fasteners, cable routing, and mounting tradeoffs for sensors and actuators.",
+        "source_quote": "Practical understanding of loads, stiffness, tolerances, fasteners, cable routing, and the tradeoffs in mounting sensors and actuators.",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience with low-voltage power, connectors, harnesses, and electrical troubleshooting using a multimeter and oscilloscope.",
+        "source_quote": "Experience with low-voltage power, connectors, harnesses, and electrical troubleshooting with a multimeter and oscilloscope.",
+        "verification": "profile"
+      },
+      {
+        "id": "P9",
+        "requirement": "Experience writing test procedures, bills of materials, assembly instructions, and maintenance documentation for physical systems.",
+        "source_quote": "Experience writing test procedures, bills of materials, assembly instructions, and maintenance documentation for physical systems.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Sunnyvale",
+        "OnSite",
+        "We are an in-office company, and our expectation is that full-time employees primarily work from their Applied Intuition office 5 days a week. However, we also recognize the importance of flexibility and trust our employees to manage their schedules responsibly. This may include occasional remote work, starting the day with morning meetings from home before heading to the office, or leaving earlier when needed to accommodate family commitments."
+      ]
+    },
+    "soft_requirements": [
+      "Careful judgment around robot hazards and comfort working across mechanical, electrical, controls, and software boundaries."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "62b6ba1b9d35641121354d3aa2d11f461c64b6742100e6f59d46a4e166255c8d",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:49.056952+00:00",
+    "response_id": "chatcmpl-ETyR9UlVrZV5B0PtLDmSXwJQl2o6X",
+    "usage": {
+      "prompt_tokens": 2829,
+      "completion_tokens": 1128,
+      "total_tokens": 3957,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1583,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 44,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Designed, assembled, and deployed mechatronic or robotic hardware that operated reliably beyond a CAD model or bench test.",
+        "effective_requirement": "Hands-on experience designing and building mechatronic or robotic hardware.",
+        "reason": "Core hardware-building identity is observable; reliability-beyond-bench qualifier is unstated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Strong CAD skills and hands-on experience with rapid prototyping, machining or fabrication vendors, mechanical assembly, and design iteration.",
+        "effective_requirement": "Hands-on mechanical design experience using CAD.",
+        "reason": "CAD/mechanical design is observable; vendor management and iteration specifics are rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Experience with low-voltage power, connectors, harnesses, and electrical troubleshooting using a multimeter and oscilloscope.",
+        "effective_requirement": "Hands-on experience with electrical wiring, harnesses, or electrical troubleshooting.",
+        "reason": "Basic electrical hands-on work can be implied; specific instruments and conjunctive list are unstated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Practical understanding of loads, stiffness, tolerances, fasteners, cable routing, and mounting tradeoffs for sensors and actuators.",
+        "source_quote": "Practical understanding of loads, stiffness, tolerances, fasteners, cable routing, and the tradeoffs in mounting sensors and actuators.",
+        "verification": "profile",
+        "reason": "Specific mechanical design know-how list rarely appears on profiles."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience writing test procedures, bills of materials, assembly instructions, and maintenance documentation for physical systems.",
+        "source_quote": "Experience writing test procedures, bills of materials, assembly instructions, and maintenance documentation for physical systems.",
+        "verification": "profile",
+        "reason": "Documentation practices are rarely stated on profiles."
+      }
+    ]
+  },
+  "experience_context": []
+}

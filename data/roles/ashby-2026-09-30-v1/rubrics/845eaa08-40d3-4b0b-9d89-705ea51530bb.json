@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "role_id": "845eaa08-40d3-4b0b-9d89-705ea51530bb",
+  "snapshot_sha256": "c1ad7d6015bca9abc4f99b3ced99f71b92f1e36b0105512a35b14dc4928dd213",
+  "input_sha256": "4bc1074b4e1bf61456da9e19be5bb21dee950e264fb43ef8933dbcc9d4ec9842",
+  "rubric_sha256": "c183e43be552f0e9fb6177b9376741a8558e15d253c16b59a9f6c92331cd577f",
+  "rubric": {
+    "role_summary": "Director-level guest experience role at a romantic luxury retreat, designing and operating the end-to-end guest journey and service standards across guest-facing teams.",
+    "search_query": "Find candidates for this role:\nDirector-level guest experience role at a romantic luxury retreat, designing and operating the end-to-end guest journey and service standards across guest-facing teams.\nMandatory professional qualifications:\n- Experience leading a team.\nPreferred, not mandatory:\n- Has designed a service system, rather than only operated one, and can identify what it replaced and what measurably improved.\n- Has maintained a standard across a team without personally supervising every shift.\nWork location and geographic eligibility:\nLocation: Greater Whitwell, TN area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Experience leading a team.",
+        "source_quote": "You have held a standard across a team you did not personally supervise every shift. Passing looks like: a specific example where quality held while you were off property.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Has designed a service system, rather than only operated one, and can identify what it replaced and what measurably improved.",
+        "source_quote": "You have designed a service system, not just run one. Passing looks like: you can walk us through a workflow, SOP set, or communication sequence you built from scratch, show what it replaced, and tell us what got measurably better.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Has maintained a standard across a team without personally supervising every shift.",
+        "source_quote": "You have held a standard across a team you did not personally supervise every shift. Passing looks like: a specific example where quality held while you were off property.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Whitwell, TN area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Whitwell, TN area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Bolt Farm - Whitwell, TN",
+        "Onsite Guest Operations"
+      ]
+    },
+    "soft_requirements": [
+      "Ability to identify the most meaningful moments in a guest stay and prioritize them.",
+      "Willingness to test an imperfect first version with guests and revise it quickly."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "c1ad7d6015bca9abc4f99b3ced99f71b92f1e36b0105512a35b14dc4928dd213",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:45.667907+00:00",
+    "response_id": "chatcmpl-ETyV0GKX7ml1EWnMqkdY7l0YvEeqw",
+    "usage": {
+      "prompt_tokens": 2330,
+      "completion_tokens": 637,
+      "total_tokens": 2967,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1084,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 70,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Uses AI daily and can give a concrete example of something it helped them build, including the tool and result.",
+        "source_quote": "You use AI daily, unprompted, and you can show us something real it helped you build. Passing looks like: you name the thing, the tool, and the result.",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Has maintained a standard across a team without personally supervising every shift.",
+        "effective_requirement": "Experience leading a team.",
+        "reason": "Team leadership is observable from titles; maintaining standards without supervision is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Has designed a service system, rather than only operated one, and can identify what it replaced and what measurably improved.",
+        "source_quote": "You have designed a service system, not just run one. Passing looks like: you can walk us through a workflow, SOP set, or communication sequence you built from scratch, show what it replaced, and tell us what got measurably better.",
+        "verification": "profile",
+        "reason": "Designing a service system with measured improvement is an outcome rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

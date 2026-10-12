@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "role_id": "8048b78f-596e-42c9-a60c-e30f2ac29d87",
+  "snapshot_sha256": "84cc871f383d96c49e48d37407a2fc7d100c9d799253023cad6e80d3e371fc12",
+  "input_sha256": "a78db2f82ffb7941047ed39e2700130c105528ddfca435e7f59e82875eca05f0",
+  "rubric_sha256": "1d13bd9c12550c605f403e3cbc2b92ddefb6ecf6f9ec6cabc3308ee795da14f2",
+  "rubric": {
+    "role_summary": "On-site Berlin CFO role leading financial architecture, capital structure, financing, M&A, controls, modeling, and the finance organization for a growing industrial-materials trading and distribution business.",
+    "search_query": "Find candidates for this role:\nOn-site Berlin CFO role leading financial architecture, capital structure, financing, M&A, controls, modeling, and the finance organization for a growing industrial-materials trading and distribution business.\nMandatory professional qualifications:\n- Strong background in accounting firms, investment banking, or private equity.\n- Hands-on company-building or scale-up experience.\n- Experience with equity, debt, or M&A transactions.\n- Accounting and financial controls expertise.\n- Financial modeling skills.\n- Professional background from Germany, France, or the UK.\nPreferred, not mandatory:\n- Transaction services background within accounting firms.\n- Private equity background in growth equity, infrastructure, or industrials.\n- Experience in working-capital-intensive or transaction-heavy businesses.\n- Hands-on company-building or scale-up experience with exposure to acquisitions.\n- Proven track record across equity, debt, and M&A transactions.\n- Ability to design and evolve capital structures.\n- Deep understanding of accounting, controls, and risk frameworks.\nWork location and geographic eligibility:\nLocation: Greater Berlin area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Strong background in accounting firms, investment banking, or private equity.",
+        "source_quote": "Strong background in accounting firms (transaction services preferred), investment banking, or private equity (growth equity, infrastructure, industrials preferred).",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Hands-on company-building or scale-up experience.",
+        "source_quote": "Hands-on experience in company building or scale-ups with exposure to acquisitions.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with equity, debt, or M&A transactions.",
+        "source_quote": "Proven track record across equity, debt, and M&A transactions.",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Accounting and financial controls expertise.",
+        "source_quote": "Deep understanding of accounting, controls, and risk frameworks.",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Financial modeling skills.",
+        "source_quote": "Excellent financial modeling skills.",
+        "verification": "profile"
+      },
+      {
+        "id": "M6",
+        "requirement": "Professional background from Germany, France, or the UK.",
+        "source_quote": "Background from Germany, France, or the UK.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Transaction services background within accounting firms.",
+        "source_quote": "transaction services preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Private equity background in growth equity, infrastructure, or industrials.",
+        "source_quote": "growth equity, infrastructure, industrials preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience in working-capital-intensive or transaction-heavy businesses.",
+        "source_quote": "Experience in working-capital-intensive or transaction-heavy businesses is a strong plus.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Hands-on company-building or scale-up experience with exposure to acquisitions.",
+        "source_quote": "Hands-on experience in company building or scale-ups with exposure to acquisitions.",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Proven track record across equity, debt, and M&A transactions.",
+        "source_quote": "Proven track record across equity, debt, and M&A transactions.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Ability to design and evolve capital structures.",
+        "source_quote": "Demonstrated ability to design and evolve capital structures.",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Deep understanding of accounting, controls, and risk frameworks.",
+        "source_quote": "Deep understanding of accounting, controls, and risk frameworks.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Berlin area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater Berlin area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Berlin",
+        "The position is on-site in Berlin."
+      ]
+    },
+    "soft_requirements": [
+      "Comfortable operating across cultures and jurisdictions.",
+      "Systems-oriented, operational working style and comfort with ambiguity.",
+      "Strong conviction combined with intellectual honesty.",
+      "Interest in using M&A strategically, developing and scaling a team, and a long-term commitment."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "84cc871f383d96c49e48d37407a2fc7d100c9d799253023cad6e80d3e371fc12",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-10-01T00:00:03.188608+00:00",
+    "response_id": "chatcmpl-ETyVFnXzPGPlvTzMxESDFAjadG4aO",
+    "usage": {
+      "prompt_tokens": 2485,
+      "completion_tokens": 1047,
+      "total_tokens": 3532,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1239,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 59,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Fluent in English.",
+        "source_quote": "Fluent in English.",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Fluent in German or French at native or near-native level.",
+        "source_quote": "Fluent in German or French at native or near-native level.",
+        "verification": "profile",
+        "reason": "Spoken/written language ability; languages are not among the judged profile fields."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on company-building or scale-up experience with exposure to acquisitions.",
+        "effective_requirement": "Hands-on company-building or scale-up experience.",
+        "reason": "Scale-up experience is observable; acquisition exposure is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Proven track record across equity, debt, and M&A transactions.",
+        "effective_requirement": "Experience with equity, debt, or M&A transactions.",
+        "reason": "Transaction experience is implied by IB/PE/CFO roles; all three types are not."
+      },
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Deep understanding of accounting, controls, and risk frameworks.",
+        "effective_requirement": "Accounting and financial controls expertise.",
+        "reason": "Accounting/controls is implied by finance roles; risk frameworks depth is not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Ability to design and evolve capital structures.",
+        "source_quote": "Demonstrated ability to design and evolve capital structures.",
+        "verification": "profile",
+        "reason": "Capital structure design ability is rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

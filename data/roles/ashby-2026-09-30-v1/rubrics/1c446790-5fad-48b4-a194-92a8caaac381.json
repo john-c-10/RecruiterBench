@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "role_id": "1c446790-5fad-48b4-a194-92a8caaac381",
+  "snapshot_sha256": "15867b0f9122d80a319909bbe5b3befd0f1cd01221bf85fc46e76f227c471d41",
+  "input_sha256": "fff3d63d06b2b9175574c710d37c4221a90bdb70e732a0b57c69fa0ecf490e51",
+  "rubric_sha256": "924c4d07b9826e561844d437492d50d38f7c60364a67d0e2e2a3b1fe9d54f839",
+  "rubric": {
+    "role_summary": "Senior game designer for a new project in Shanghai, designing and implementing gameplay features, combat encounters, enemies, and level content in Unreal Engine.",
+    "search_query": "Find candidates for this role:\nSenior game designer for a new project in Shanghai, designing and implementing gameplay features, combat encounters, enemies, and level content in Unreal Engine.\nMandatory professional qualifications:\n- 7+ years of professional experience as a gameplay or game designer.\nPreferred, not mandatory:\n- Demonstrable experience crafting second-to-second action gameplay, such as level mechanics, layout design, or enemy/AI behavior.\n- Familiarity with level design tools and concepts and a proven track record of building level blockouts.\n- Experience with combat AI and familiarity with Unreal Behavior Trees.\n- Extensive knowledge of Unreal's GAS, from Gameplay Effects to Ability Modifiers.\n- At least 7 years of professional experience as a Gameplay Designer, including combat gameplay and/or level content created in Unreal Engine and Blueprint.\n- Proven ability to implement enemies, NPCs, and combat mechanics into encounters.\n- Ability to independently design new features and systems and support their implementation.\n- Experience using AI in day-to-day work.\nWork location and geographic eligibility:\nNo geographic filter: the role is onsite in Shanghai, China, and relocation is provided for hires from any location.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "7+ years of professional experience as a gameplay or game designer.",
+        "source_quote": "At least 7 years of professional experience as a Gameplay Designer with a portfolio demonstrating combat gameplay and/or level content created by yourself using Unreal Engine & Blueprint.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Demonstrable experience crafting second-to-second action gameplay, such as level mechanics, layout design, or enemy/AI behavior.",
+        "source_quote": "the ideal candidate will have demonstrable experience in crafting second-to-second action gameplay, including, but not limited to level mechanics, layout design and enemy/AI behavior.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Familiarity with level design tools and concepts and a proven track record of building level blockouts.",
+        "source_quote": "Familiarity with level design tools and concepts. Proven track record of building level blockout.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with combat AI and familiarity with Unreal Behavior Trees.",
+        "source_quote": "Experience with combat AI and familiarity with Unreal Behavior Trees.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Extensive knowledge of Unreal's GAS, from Gameplay Effects to Ability Modifiers.",
+        "source_quote": "Extensive knowledge of Unreal's GAS - from Gameplay Effects to Ability Modifiers",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "At least 7 years of professional experience as a Gameplay Designer, including combat gameplay and/or level content created in Unreal Engine and Blueprint.",
+        "source_quote": "At least 7 years of professional experience as a Gameplay Designer with a portfolio demonstrating combat gameplay and/or level content created by yourself using Unreal Engine & Blueprint.",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Proven ability to implement enemies, NPCs, and combat mechanics into encounters.",
+        "source_quote": "Proven ability to implement enemies, NPCs and combat mechanics into interesting encounters",
+        "verification": "profile"
+      },
+      {
+        "id": "P7",
+        "requirement": "Ability to independently design new features and systems and support their implementation.",
+        "source_quote": "You should be able to independently design new features and systems, and support their implementation",
+        "verification": "profile"
+      },
+      {
+        "id": "P8",
+        "requirement": "Experience using AI in day-to-day work.",
+        "source_quote": "You've found ways to use it in your day-to-day work",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": false,
+      "requirement_text": "No geographic filter: the role is onsite in Shanghai, China, and relocation is provided for hires from any location.",
+      "workplace_type": "onsite",
+      "allowed_locations": [],
+      "remote_scope": null,
+      "relocation": "offered",
+      "current_residence_required": false,
+      "source_quotes": [
+        "Shanghai",
+        "OnSite",
+        "This role is based in our Shanghai office. If you are not local, our relocation team would be excited to help you with your move to Shanghai,China."
+      ]
+    },
+    "soft_requirements": [
+      "Passion for game design.",
+      "Proactive ownership and pride in independently performed work.",
+      "Strong cross-discipline communication and teamwork.",
+      "Self-starter approach to experimenting with AI and tackling new challenges."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "15867b0f9122d80a319909bbe5b3befd0f1cd01221bf85fc46e76f227c471d41",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:59.933801+00:00",
+    "response_id": "chatcmpl-ETyUFNBImQQjhHc9dhHfs8TbnDbk8",
+    "usage": {
+      "prompt_tokens": 3095,
+      "completion_tokens": 965,
+      "total_tokens": 4060,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1849,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "global",
+      "reason": "Relocation is offered to international hires, so the role realistically hires from any location."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "At least 7 years of professional experience as a Gameplay Designer, with a portfolio demonstrating combat gameplay and/or level content personally created using Unreal Engine and Blueprint.",
+        "effective_requirement": "7+ years of professional experience as a gameplay or game designer.",
+        "reason": "Requires a portfolio, which is not among the judged profile fields. Game design years are observable; combat/Unreal/Blueprint specifics are often unstated (0.98 strict fail)."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Proven ability to implement enemies, NPCs, and combat mechanics into encounters.",
+        "source_quote": "Proven ability to implement enemies, NPCs and combat mechanics into interesting encounters",
+        "verification": "profile",
+        "reason": "Specific implementation work is rarely stated (0.97 strict fail)."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to independently design new features and systems and support their implementation.",
+        "source_quote": "You should be able to independently design new features and systems, and support their implementation",
+        "verification": "profile",
+        "reason": "Independent design ability is unstated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience using AI in day-to-day work.",
+        "source_quote": "You've found ways to use it in your day-to-day work",
+        "verification": "profile",
+        "reason": "Day-to-day AI use is rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "At least 7 years of professional experience as a Gameplay Designer with a portfolio demonstrating combat gameplay and/or level content created by yourself using Unreal Engine & Blueprint.",
+      "effective_requirement": "7+ years of professional experience as a gameplay or game designer.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P5",
+      "source_quote": "At least 7 years of professional experience as a Gameplay Designer with a portfolio demonstrating combat gameplay and/or level content created by yourself using Unreal Engine & Blueprint.",
+      "effective_requirement": "At least 7 years of professional experience as a Gameplay Designer, including combat gameplay and/or level content created in Unreal Engine and Blueprint.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

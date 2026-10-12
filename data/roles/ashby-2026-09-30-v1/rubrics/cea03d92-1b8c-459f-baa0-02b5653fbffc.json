@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "role_id": "cea03d92-1b8c-459f-baa0-02b5653fbffc",
+  "snapshot_sha256": "311270f7ba1258bb9c6a137b4d86f0a712b1ee682caec30417e889344c61f504",
+  "input_sha256": "45317daa3ccefbc37b38f69735a0b15867ec4cf6d6f32641352d80beb4778201",
+  "rubric_sha256": "087321d48821a922133bd69750ae88a037e3c88cfb528df086487e315eeb8b71",
+  "rubric": {
+    "role_summary": "Lead risk management for a retail electricity business, including power-market exposure, hedging, pricing risk, and use of distributed capacity.",
+    "search_query": "Find candidates for this role:\nLead risk management for a retail electricity business, including power-market exposure, hedging, pricing risk, and use of distributed capacity.\nMandatory professional qualifications:\n- 8+ years of experience in retail energy, energy trading, or energy risk management.\n- Working knowledge of energy markets, such as NYISO, ERCOT, PJM, or ISO-NE\n- Data analytics skills\nPreferred, not mandatory:\n- Bachelor’s degree in a quantitative field\n- Proficiency in SQL\n- 8+ years of work experience in retail energy, energy trading, and energy risk management\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "8+ years of experience in retail energy, energy trading, or energy risk management.",
+        "source_quote": "8+ years of work experience in retail energy, energy trading, and energy risk management",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Working knowledge of energy markets, such as NYISO, ERCOT, PJM, or ISO-NE",
+        "source_quote": "Strong working knowledge of energy markets (e.g., NYISO, ERCOT, PJM, ISO-NE)",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Data analytics skills",
+        "source_quote": "Strong data analytics skills",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Bachelor’s degree in a quantitative field",
+        "source_quote": "Bachelor’s degree in a quantitative field (e.g., physics, mathematics, economics)",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Proficiency in SQL",
+        "source_quote": "Proficiency in SQL",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "8+ years of work experience in retail energy, energy trading, and energy risk management",
+        "source_quote": "8+ years of work experience in retail energy, energy trading, and energy risk management",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York City",
+        "Hybrid office culture, with team members remote and working from our office in New York City"
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional ability to communicate clearly and precisely",
+      "Mindset for automation and attention to detail",
+      "Ability to deliver in a fast-paced, early-stage startup environment"
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "311270f7ba1258bb9c6a137b4d86f0a712b1ee682caec30417e889344c61f504",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:56:34.595365+00:00",
+    "response_id": "chatcmpl-ETyRv8CD9kvAKhGCAe23eTMXAkpUQ",
+    "usage": {
+      "prompt_tokens": 1940,
+      "completion_tokens": 684,
+      "total_tokens": 2624,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 694,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 63,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Remote team members exist, but the role is not offered as remote."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "8+ years of work experience in retail energy, energy trading, and energy risk management",
+        "effective_requirement": "8+ years of experience in retail energy, energy trading, or energy risk management.",
+        "reason": "Energy industry years are observable; requiring all three areas is unrealistic."
+      }
+    ],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "8+ years of work experience in retail energy, energy trading, and energy risk management",
+      "effective_requirement": "8+ years of experience in retail energy, energy trading, or energy risk management.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P3",
+      "source_quote": "8+ years of work experience in retail energy, energy trading, and energy risk management",
+      "effective_requirement": "8+ years of work experience in retail energy, energy trading, and energy risk management",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

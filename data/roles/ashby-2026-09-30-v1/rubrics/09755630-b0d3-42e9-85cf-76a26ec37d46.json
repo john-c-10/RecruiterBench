@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "role_id": "09755630-b0d3-42e9-85cf-76a26ec37d46",
+  "snapshot_sha256": "5e6aa882077fa8b2a5034fa5ace0ecb4ce515690e2abd80a60f436c31378cc3a",
+  "input_sha256": "555f479e3ab471ec3e8efa23057a603607acdf0f7ee1a8d1f0be230243372317",
+  "rubric_sha256": "f1ef56c5bf0fe0822a59d54207285a5ef45ddfa815cdf88a3645f26bb0138f31",
+  "rubric": {
+    "role_summary": "Wealth Advisor responsible for client relationships, comprehensive financial planning, investment management, and converting warm inbound leads at a registered investment advisor.",
+    "search_query": "Find candidates for this role:\nWealth Advisor responsible for client relationships, comprehensive financial planning, investment management, and converting warm inbound leads at a registered investment advisor.\nMandatory professional qualifications:\n- At least 5 years of experience in financial services.\n- Experience managing client relationships and delivering financial planning.\n- Knowledge of investment allocation, portfolio construction, and fiduciary responsibilities.\nPreferred, not mandatory:\n- Experience in wealth management or advisory.\n- CFP, CFA, CPA, or another advanced financial designation.\n- Demonstrated ability to independently manage multiple client relationships, deliver comprehensive financial planning, and convert warm leads in a fast-paced environment.\n- Proficiency in Google Workspace.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "At least 5 years of experience in financial services.",
+        "source_quote": "Minimum of 5 years of experience in financial services",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience managing client relationships and delivering financial planning.",
+        "source_quote": "Demonstrated ability to independently manage multiple client relationships, deliver comprehensive financial planning, and convert warm leads in a fast-paced environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Knowledge of investment allocation, portfolio construction, and fiduciary responsibilities.",
+        "source_quote": "Strong knowledge of investment allocation, portfolio construction, and fiduciary responsibilities.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience in wealth management or advisory.",
+        "source_quote": "preferably in wealth management or advisory",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "CFP, CFA, CPA, or another advanced financial designation.",
+        "source_quote": "CFP®, CFA®, CPA, or other advanced financial designation preferred.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Demonstrated ability to independently manage multiple client relationships, deliver comprehensive financial planning, and convert warm leads in a fast-paced environment.",
+        "source_quote": "Demonstrated ability to independently manage multiple client relationships, deliver comprehensive financial planning, and convert warm leads in a fast-paced environment.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Proficiency in Google Workspace.",
+        "source_quote": "Proficiency in Google Workspace",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York City",
+        "New York, NY (In Office)",
+        "Location: The first two years are mandatory full-time in-office in NYC. Remote eligibility thereafter based on performance and business needs."
+      ]
+    },
+    "soft_requirements": [
+      "Exceptional verbal and written communication across multiple mediums.",
+      "High integrity and commitment to ethical and fiduciary standards.",
+      "Organizational ability, prioritization, and responsiveness.",
+      "Comfort learning new financial technology platforms.",
+      "Openness to feedback, coaching, and course correction.",
+      "Ability to build collaborative, inclusive, respectful, trust-based team relationships."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "5e6aa882077fa8b2a5034fa5ace0ecb4ce515690e2abd80a60f436c31378cc3a",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:49.973818+00:00",
+    "response_id": "chatcmpl-ETyT7b66gs10VXTwrrBLUnLNQExB1",
+    "usage": {
+      "prompt_tokens": 2616,
+      "completion_tokens": 913,
+      "total_tokens": 3529,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1370,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 48,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [
+      {
+        "field": "must_haves",
+        "requirement": "Willingness to obtain Series 65 within one month of hire, unless already held or satisfied through a qualifying designation.",
+        "source_quote": "Willingness to obtain the required Series 65 within one month of hire (if not already held or satisfied through qualifying designation).",
+        "verification": "candidate_confirmation",
+        "reason": "Requires candidate confirmation (authorization, citizenship, clearance, travel, schedule, or similar); not observable in a profile."
+      }
+    ],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Demonstrated ability to independently manage multiple client relationships, deliver comprehensive financial planning, and convert warm leads in a fast-paced environment.",
+        "effective_requirement": "Experience managing client relationships and delivering financial planning.",
+        "reason": "Advisor/planner titles imply client management and planning; independence, lead conversion and pace are unstated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Proficiency in Google Workspace.",
+        "source_quote": "Proficiency in Google Workspace",
+        "verification": "profile",
+        "reason": "Generic office-tool proficiency is rarely listed."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "Minimum of 5 years of experience in financial services",
+      "effective_requirement": "At least 5 years of experience in financial services.",
+      "kind": "mandatory"
+    }
+  ]
+}

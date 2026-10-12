@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "role_id": "7d066e64-82be-4faf-9dc1-180d1a290ef5",
+  "snapshot_sha256": "c05e74530f32b78def3c65d3c34de878af2989e25756ea6cb7c0ab2607fa7af3",
+  "input_sha256": "771f87d1e657dd0695d301e50c4ca6676243f40c0d39d27b0d3f7d908d7ddd22",
+  "rubric_sha256": "960cfebceac7658fd9c2e49ee82e71e512b31ed64668d2aa5cb25bf1397044c1",
+  "rubric": {
+    "role_summary": "Senior finance analyst focused on FP&A and treasury strategy for a banking infrastructure platform, including bank balance sheet modeling, capital allocation, regulatory ratios, forecasting, and financial reporting.",
+    "search_query": "Find candidates for this role:\nSenior finance analyst focused on FP&A and treasury strategy for a banking infrastructure platform, including bank balance sheet modeling, capital allocation, regulatory ratios, forecasting, and financial reporting.\nMandatory professional qualifications:\n- 4+ years of experience in FP&A, Corporate Treasury, or Asset-Liability Management (ALM).\n- Experience with bank balance sheet modeling, such as interest rate risk or capital planning.\n- Bachelor’s degree in Finance, Accounting, or a related field.\n- Experience building and maintaining financial models.\n- Proficient in Microsoft Excel.\nPreferred, not mandatory:\n- Experience within a Corporate Treasury division at a major financial institution or a high-growth Fintech.\n- Skills in FP&A software like Vena and use of AI software.\n- Deep proficiency in balance sheet modeling, including interest rate risk (IRRBB), capital planning, and bank regulatory frameworks.\n- Skilled at analyzing financial data to identify trends, patterns, and key insights.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "4+ years of experience in FP&A, Corporate Treasury, or Asset-Liability Management (ALM).",
+        "source_quote": "4-6+ years of experience in FP&A, Corporate Treasury, or Asset-Liability Management (ALM)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Experience with bank balance sheet modeling, such as interest rate risk or capital planning.",
+        "source_quote": "Deep proficiency in balance sheet modeling, including interest rate risk (IRRBB), capital planning, and bank regulatory frameworks.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Bachelor’s degree in Finance, Accounting, or a related field.",
+        "source_quote": "Bachelor’s degree in Finance, Accounting, or a related field",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Experience building and maintaining financial models.",
+        "source_quote": "Experience building and maintaining financial models",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Proficient in Microsoft Excel.",
+        "source_quote": "Proficient in Microsoft Excel",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience within a Corporate Treasury division at a major financial institution or a high-growth Fintech.",
+        "source_quote": "ideally within a Corporate Treasury division at a major financial institution or a high-growth Fintech preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Skills in FP&A software like Vena and use of AI software.",
+        "source_quote": "additional skills in FP&A software like Vena and use of AI software preferred",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Deep proficiency in balance sheet modeling, including interest rate risk (IRRBB), capital planning, and bank regulatory frameworks.",
+        "source_quote": "Deep proficiency in balance sheet modeling, including interest rate risk (IRRBB), capital planning, and bank regulatory frameworks.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Skilled at analyzing financial data to identify trends, patterns, and key insights.",
+        "source_quote": "Skilled at analyzing financial data to identify trends, patterns, and key insights",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York, NY (Hybrid)",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [
+      "Intellectually curious",
+      "Strong attention to detail and judgment",
+      "Ability to work independently and collaboratively in a fast-paced environment"
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "c05e74530f32b78def3c65d3c34de878af2989e25756ea6cb7c0ab2607fa7af3",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:57:22.391918+00:00",
+    "response_id": "chatcmpl-ETyShp4tjuzSQa0i93GibUU7mD8LC",
+    "usage": {
+      "prompt_tokens": 2421,
+      "completion_tokens": 684,
+      "total_tokens": 3105,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1175,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 43,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Deep proficiency in balance sheet modeling, including interest rate risk (IRRBB), capital planning, and bank regulatory frameworks.",
+        "effective_requirement": "Experience with bank balance sheet modeling, such as interest rate risk or capital planning.",
+        "reason": "Bank ALM/treasury modeling is implied by titles; the full deep conjunctive list is rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Skilled at analyzing financial data to identify trends, patterns, and key insights.",
+        "source_quote": "Skilled at analyzing financial data to identify trends, patterns, and key insights",
+        "verification": "profile",
+        "reason": "Generic analytical skill is a quality qualifier rarely stated."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "4-6+ years of experience in FP&A, Corporate Treasury, or Asset-Liability Management (ALM)",
+      "effective_requirement": "4+ years of experience in FP&A, Corporate Treasury, or Asset-Liability Management (ALM).",
+      "kind": "mandatory"
+    }
+  ]
+}

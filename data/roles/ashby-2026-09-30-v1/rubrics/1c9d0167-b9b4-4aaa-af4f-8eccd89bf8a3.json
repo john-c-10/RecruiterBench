@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "role_id": "1c9d0167-b9b4-4aaa-af4f-8eccd89bf8a3",
+  "snapshot_sha256": "1c12ee26b0ed96bb34367d6c65b6948c0c4ca78761283549aba1841cf1fa2ece",
+  "input_sha256": "664ba2f5896faeefb5f62e29dced21fc31ac97c6444377593b9cfdbb56f14b85",
+  "rubric_sha256": "77584badd60593d9c5adf88926ba6fd25624bdc452797b50ecfa704cdb1fdde4",
+  "rubric": {
+    "role_summary": "New graduate software engineer building games and game-engine features for a London-based multiplayer gaming platform.",
+    "search_query": "Find candidates for this role:\nNew graduate software engineer building games and game-engine features for a London-based multiplayer gaming platform.\nMandatory professional qualifications:\n- 2026 or 2027 new graduate.\n- Degree in computer science, engineering, mathematics, or a related subject, OR equivalent practical experience.\n- Some professional software engineering experience through internships OR scaled side projects.\nPreferred, not mandatory:\n- Experience developing games, game engines, or mods through side projects.\nWork location and geographic eligibility:\nLocation: Greater London, United Kingdom area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "2026 or 2027 new graduate.",
+        "source_quote": "NEW GRAD SOFTWARE ENGINEER (2026 OR 2027)",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Degree in computer science, engineering, mathematics, or a related subject, OR equivalent practical experience.",
+        "source_quote": "A degree in computer science, engineering, mathematics, or a related subject, or equivalent practical experience.",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Some professional software engineering experience through internships OR scaled side projects.",
+        "source_quote": "Some professional experience in software engineering, either through internships, or scaled side projects.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Experience developing games, game engines, or mods through side projects.",
+        "source_quote": "Experience developing games, game engines or modding through side projects.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater London, United Kingdom area. Onsite work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "onsite",
+      "allowed_locations": [
+        "Greater London, United Kingdom area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "United Kingdom",
+        "OnSite",
+        "We’re a profitable video game start-up in London with 15 million monthly players and we’re hiring New Grad Software Engineers (2026 or 2027)  to join our 11-person founding team.",
+        "A permanent desk in our King’s Cross office"
+      ]
+    },
+    "soft_requirements": [
+      "Passion for gaming and interest in building games for large player communities.",
+      "Strong engineering fundamentals and product sense; willingness to work across game design, UI/UX, and community management and learn from player feedback.",
+      "Interest in difficult engineering problems and voxel, sandbox, and multiplayer games.",
+      "Willingness to learn TypeScript, React, WebGL, and Node if not already familiar with them."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "1c12ee26b0ed96bb34367d6c65b6948c0c4ca78761283549aba1841cf1fa2ece",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:58:58.182565+00:00",
+    "response_id": "chatcmpl-ETyUGxYGGf8tukf159zMap5hRE9Lf",
+    "usage": {
+      "prompt_tokens": 1847,
+      "completion_tokens": 608,
+      "total_tokens": 2455,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 601,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 71,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience developing games, game engines, or mods through side projects.",
+        "source_quote": "Experience developing games, game engines or modding through side projects.",
+        "verification": "profile",
+        "reason": "Side projects are rarely captured in profile fields."
+      }
+    ]
+  },
+  "experience_context": []
+}

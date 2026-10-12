@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "role_id": "325daa36-efe4-4f79-a398-7d50cc38626d",
+  "snapshot_sha256": "7ba86ec60e240d2d93e1f9cdd2461842cb36e958464f3e6f729a6e7e141013ea",
+  "input_sha256": "724f8ee701811ed067b488525152a05f2e7c287d7c2b6eed11a7b52f495b1c0b",
+  "rubric_sha256": "c88e46e784059865b2c0ec806af67fb6c689953bc04f2201a17a0ece3c9326c2",
+  "rubric": {
+    "role_summary": "Founding product designer for software used by local governments. The role is initially hands-on, shaping complex workflows, AI experiences, and the design system before building a design function.",
+    "search_query": "Find candidates for this role:\nFounding product designer for software used by local governments. The role is initially hands-on, shaping complex workflows, AI experiences, and the design system before building a design function.\nMandatory professional qualifications:\n- Hands-on product design experience.\nPreferred, not mandatory:\n- Track record of designing products for complex use cases.\n- Hands-on product design experience taking ambiguous problems through to polished experiences.\n- Ability to establish a design system for product teams.\nWork location and geographic eligibility:\nLocation: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Hands-on product design experience.",
+        "source_quote": "You’re an exceptional hands-on product designer who can take an ambiguous problem through to a polished experience",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Track record of designing products for complex use cases.",
+        "source_quote": "You have a track record of designing intuitive, beautiful products for complex use cases.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Hands-on product design experience taking ambiguous problems through to polished experiences.",
+        "source_quote": "You’re an exceptional hands-on product designer who can take an ambiguous problem through to a polished experience",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Ability to establish a design system for product teams.",
+        "source_quote": "You can establish a design system that helps teams move faster without letting the system become more important than the product.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: New York metropolitan area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "New York metropolitan area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "New York, NY",
+        "Hybrid",
+        "We have a hybrid work culture that combines regular in-person collaboration at our New York City office (3+ days per week) with flexibility to work remotely."
+      ]
+    },
+    "soft_requirements": [
+      "Product judgment, including challenging assumptions and simplifying workflows.",
+      "Active use of AI and thoughtful opinions about AI software experiences.",
+      "Clear communication with founders, product managers, engineers, and customers.",
+      "Interest in starting as a hands-on individual contributor and eventually building and leading a design team.",
+      "Ability to understand government staff and residents without prior govtech experience.",
+      "Alignment with the employer’s core values."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "7ba86ec60e240d2d93e1f9cdd2461842cb36e958464f3e6f729a6e7e141013ea",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:59:55.777249+00:00",
+    "response_id": "chatcmpl-ETyVAmPA5B4dd8EI9tQKZ47kZq4cI",
+    "usage": {
+      "prompt_tokens": 2992,
+      "completion_tokens": 645,
+      "total_tokens": 3637,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1746,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 55,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "Hands-on product design experience taking ambiguous problems through to polished experiences.",
+        "effective_requirement": "Hands-on product design experience.",
+        "reason": "Product design work is observable; polish/ambiguity qualifiers are not."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Track record of designing products for complex use cases.",
+        "source_quote": "You have a track record of designing intuitive, beautiful products for complex use cases.",
+        "verification": "profile",
+        "reason": "Complexity qualifier on design work is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to establish a design system for product teams.",
+        "source_quote": "You can establish a design system that helps teams move faster without letting the system become more important than the product.",
+        "verification": "profile",
+        "reason": "Establishing a design system is a practice rarely stated."
+      }
+    ]
+  },
+  "experience_context": []
+}

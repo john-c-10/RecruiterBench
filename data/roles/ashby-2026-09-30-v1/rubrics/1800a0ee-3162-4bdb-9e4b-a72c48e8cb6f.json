@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "role_id": "1800a0ee-3162-4bdb-9e4b-a72c48e8cb6f",
+  "snapshot_sha256": "ae673520eff48da47dc0ec684d492270dcee0b66434942170dbd462aba1a566b",
+  "input_sha256": "7ce37f2a7664a6c1d70655e8b83fd2c4a13f1d30966313015ea2c59acd5694e2",
+  "rubric_sha256": "2c14bd488420811088e3903941c36ba48750f9d341bf7a0508b314c3fa6e4b77",
+  "rubric": {
+    "role_summary": "Enterprise expansion account manager responsible for growth and retention across a portfolio of large customers, working with customer success on renewals, upsells, and cross-sells.",
+    "search_query": "Find candidates for this role:\nEnterprise expansion account manager responsible for growth and retention across a portfolio of large customers, working with customer success on renewals, upsells, and cross-sells.\nMandatory professional qualifications:\n- 3+ years managing and selling into mid-market SaaS accounts.\n- Proficiency with CRM and reporting tools.\nPreferred, not mandatory:\n- 3+ years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.\n- Experience engaging and influencing C-level executives.\n- Experience reviewing and interpreting data trends to identify opportunities, mitigate risks, and present solutions to clients.\n- Ability to diagnose customer pain points and develop tailored solutions.\nWork location and geographic eligibility:\nLocation: Greater Toronto area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "3+ years managing and selling into mid-market SaaS accounts.",
+        "source_quote": "3-4 years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "Proficiency with CRM and reporting tools.",
+        "source_quote": "Proficient with CRM and reporting tools, with a strong aptitude for learning and leveraging new technologies.",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "3+ years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.",
+        "source_quote": "3-4 years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience engaging and influencing C-level executives.",
+        "source_quote": "Skilled at engaging and influencing C-level executives, fostering trust and long-term partnerships.",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience reviewing and interpreting data trends to identify opportunities, mitigate risks, and present solutions to clients.",
+        "source_quote": "Experienced in reviewing and interpreting data trends, using insights to identify opportunities, mitigate risks, and present actionable solutions to clients.",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Ability to diagnose customer pain points and develop tailored solutions.",
+        "source_quote": "Able to diagnose customer pain points and develop tailored solutions that drive meaningful outcomes.",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: Greater Toronto area. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "Greater Toronto area"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "Toronto",
+        "Hybrid",
+        "🌏 6 weeks full remote/year"
+      ]
+    },
+    "soft_requirements": [
+      "Fosters trust and long-term partnerships.",
+      "Translates technical concepts into business value with strong verbal and written communication.",
+      "Focuses on growth and retention goals and manages multiple priorities.",
+      "Learns and leverages new technologies.",
+      "Adapts to a startup-like setting and navigates challenges with tact and composure."
+    ],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "ae673520eff48da47dc0ec684d492270dcee0b66434942170dbd462aba1a566b",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:28.097844+00:00",
+    "response_id": "chatcmpl-ETyQrTzwCTV6id6CmRLTRcsCf7Tch",
+    "usage": {
+      "prompt_tokens": 2739,
+      "completion_tokens": 769,
+      "total_tokens": 3508,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 1493,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 46,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Already one location rule; requirement text restated in the single-location form."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [
+      {
+        "field": "must_haves",
+        "extracted_requirement": "3+ years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.",
+        "effective_requirement": "3+ years managing and selling into mid-market SaaS accounts.",
+        "reason": "Account management years are observable; GMV/ARR portfolio and growth track record are quantified claims rarely stated."
+      }
+    ],
+    "demoted_to_preferences": [
+      {
+        "field": "must_haves",
+        "requirement": "Experience engaging and influencing C-level executives.",
+        "source_quote": "Skilled at engaging and influencing C-level executives, fostering trust and long-term partnerships.",
+        "verification": "profile",
+        "reason": "Influencing C-level executives is rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Experience reviewing and interpreting data trends to identify opportunities, mitigate risks, and present solutions to clients.",
+        "source_quote": "Experienced in reviewing and interpreting data trends, using insights to identify opportunities, mitigate risks, and present actionable solutions to clients.",
+        "verification": "profile",
+        "reason": "Data-trend interpretation for clients is a practice rarely stated."
+      },
+      {
+        "field": "must_haves",
+        "requirement": "Ability to diagnose customer pain points and develop tailored solutions.",
+        "source_quote": "Able to diagnose customer pain points and develop tailored solutions that drive meaningful outcomes.",
+        "verification": "profile",
+        "reason": "Diagnosing pain points is a soft skill not observable."
+      }
+    ]
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M1",
+      "source_quote": "3-4 years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.",
+      "effective_requirement": "3+ years managing and selling into mid-market SaaS accounts.",
+      "kind": "mandatory"
+    },
+    {
+      "criterion_id": "P1",
+      "source_quote": "3-4 years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.",
+      "effective_requirement": "3+ years managing and selling into mid-market SaaS accounts ($5M+ in GMV), with a proven track record of driving growth through expansion across portfolios exceeding $1M ARR.",
+      "kind": "preferred_not_a_gate"
+    }
+  ]
+}

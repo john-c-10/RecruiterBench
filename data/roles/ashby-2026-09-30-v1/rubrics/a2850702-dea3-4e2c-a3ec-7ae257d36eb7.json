@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "role_id": "a2850702-dea3-4e2c-a3ec-7ae257d36eb7",
+  "snapshot_sha256": "f34a9396bc50eb8ebdd893986a7c71729200e71bffa826bac26ee7c40707d72a",
+  "input_sha256": "ab46835d2450fe7c2274f29f445122e97dcf6b605d1b4c4b8f54d3cfb7eac694",
+  "rubric_sha256": "160f7e21a45d729905c93dff829cd36f3357dec5af242710f06f36c81599da72",
+  "rubric": {
+    "role_summary": "Engineering role designing and optimizing distributed infrastructure and pipelines for large-scale LLM and multimodal model training, including multi-GPU performance and training reliability.",
+    "search_query": "Find candidates for this role:\nEngineering role designing and optimizing distributed infrastructure and pipelines for large-scale LLM and multimodal model training, including multi-GPU performance and training reliability.\nMandatory professional qualifications:\n- Bachelor's degree in Computer Science, Computer Engineering, or a related field, or equivalent practical experience.\n- 3+ years of experience with distributed systems and ML infrastructure.\n- Experience with PyTorch.\n- Proficiency in cloud platforms; AWS, GCP, and Azure are listed examples, not a requirement to know all three.\n- Experience with containerization and orchestration; Kubernetes and Docker are listed examples.\n- Knowledge of distributed training techniques; data parallelism, model parallelism, and FSDP are listed examples.\nPreferred, not mandatory:\n- Master's or PhD in Computer Science or a related field.\n- Experience training large language models or multimodal AI systems.\n- Experience with ML workflow orchestration tools.\n- Background in optimizing high-performance distributed computing systems.\n- Familiarity with ML DevOps practices.\n- Contributions to open-source ML infrastructure or related projects.\nWork location and geographic eligibility:\nLocation: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+    "must_haves": [
+      {
+        "id": "M1",
+        "requirement": "Bachelor's degree in Computer Science, Computer Engineering, or a related field, or equivalent practical experience.",
+        "source_quote": "Bachelor's degree in Computer Science, Computer Engineering, or related field, or equivalent practical experience",
+        "verification": "profile"
+      },
+      {
+        "id": "M2",
+        "requirement": "3+ years of experience with distributed systems and ML infrastructure.",
+        "source_quote": "3+ years of experience with distributed systems and ML infrastructure",
+        "verification": "profile"
+      },
+      {
+        "id": "M3",
+        "requirement": "Experience with PyTorch.",
+        "source_quote": "Experience with PyTorch",
+        "verification": "profile"
+      },
+      {
+        "id": "M4",
+        "requirement": "Proficiency in cloud platforms; AWS, GCP, and Azure are listed examples, not a requirement to know all three.",
+        "source_quote": "Proficiency in cloud platforms (AWS, GCP, Azure)",
+        "verification": "profile"
+      },
+      {
+        "id": "M5",
+        "requirement": "Experience with containerization and orchestration; Kubernetes and Docker are listed examples.",
+        "source_quote": "Experience with containerization, orchestration (Kubernetes, Docker)",
+        "verification": "profile"
+      },
+      {
+        "id": "M6",
+        "requirement": "Knowledge of distributed training techniques; data parallelism, model parallelism, and FSDP are listed examples.",
+        "source_quote": "Knowledge of distributed training techniques (data parallelism, model parallelism, FSDP)",
+        "verification": "profile"
+      }
+    ],
+    "red_flags": [],
+    "preferences": [
+      {
+        "id": "P1",
+        "requirement": "Master's or PhD in Computer Science or a related field.",
+        "source_quote": "Master's or PhD in Computer Science or related field",
+        "verification": "profile"
+      },
+      {
+        "id": "P2",
+        "requirement": "Experience training large language models or multimodal AI systems.",
+        "source_quote": "Experience training large language models or multimodal AI systems",
+        "verification": "profile"
+      },
+      {
+        "id": "P3",
+        "requirement": "Experience with ML workflow orchestration tools.",
+        "source_quote": "Experience with ML workflow orchestration tools",
+        "verification": "profile"
+      },
+      {
+        "id": "P4",
+        "requirement": "Background in optimizing high-performance distributed computing systems.",
+        "source_quote": "Background in optimizing high-performance distributed computing systems",
+        "verification": "profile"
+      },
+      {
+        "id": "P5",
+        "requirement": "Familiarity with ML DevOps practices.",
+        "source_quote": "Familiarity with ML DevOps practices",
+        "verification": "profile"
+      },
+      {
+        "id": "P6",
+        "requirement": "Contributions to open-source ML infrastructure or related projects.",
+        "source_quote": "Contributions to open-source ML infrastructure or related projects",
+        "verification": "profile"
+      }
+    ],
+    "location": {
+      "required": true,
+      "requirement_text": "Location: San Francisco Bay Area, California. Hybrid work is based in this area, and candidates must currently be located in it. Specific cities and metropolitan areas also include any location within about 100 miles (160 km) of them; states, countries, and regions require a location inside them.",
+      "workplace_type": "hybrid",
+      "allowed_locations": [
+        "San Francisco Bay Area, California"
+      ],
+      "remote_scope": null,
+      "relocation": "unspecified",
+      "current_residence_required": true,
+      "source_quotes": [
+        "San Mateo",
+        "New York",
+        "Hybrid"
+      ]
+    },
+    "soft_requirements": [],
+    "ambiguities": []
+  },
+  "extraction": {
+    "snapshot_sha256": "f34a9396bc50eb8ebdd893986a7c71729200e71bffa826bac26ee7c40707d72a",
+    "prompt_sha256": "91c5654c8d96414ee1d024ee349cada40c8a529052f32735a71dae746c7840fe",
+    "schema_sha256": "7b003ecd27aa48be67d03f9df66520f86b40cd42c02c8d9cc820262ed6f5f1c6",
+    "model": "gpt-6-sol",
+    "reasoning_effort": "low",
+    "returned_model": "gpt-6-sol",
+    "generated_at": "2026-09-30T23:55:05.897734+00:00",
+    "response_id": "chatcmpl-ETyQUJAA9K8PqDal275acLDM6LirZ",
+    "usage": {
+      "prompt_tokens": 2044,
+      "completion_tokens": 1007,
+      "total_tokens": 3051,
+      "prompt_tokens_details": {
+        "cached_tokens": 1243,
+        "cache_write_tokens": 798,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 33,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempt_count": 1,
+    "review_status": "machine_extracted_source_quotes_validated"
+  },
+  "interpretation": {
+    "policy": {
+      "version": "role-interpretation-v1",
+      "single_location": "one_primary_office_area_or_one_remote_eligibility_region",
+      "relocation_offered": "widened_to_the_country_or_no_filter_when_hiring_from_anywhere_is_realistic",
+      "specific_cities": "within_100_miles_of_city_or_metropolitan_area",
+      "remote_with_named_geography": "candidate_must_be_in_named_geography",
+      "source_precedence": "role_text_before_metadata",
+      "experience_ranges": "lower_bound_only_no_hard_upper_bound",
+      "remaining_ambiguity": "less_restrictive_source_supported_interpretation",
+      "unknown_candidate_evidence": "stated_or_reasonably_implied_passes_otherwise_fail_hard_gate",
+      "obvious_overqualification": "fail_final_experience_fit",
+      "candidate_confirmation_criteria": "removed",
+      "criteria_outside_judged_profile_fields": "removed_or_reduced_to_observable_part",
+      "red_flags": "fail_only_when_stated_or_reasonably_implied",
+      "experience_fit_evidence": "stated_or_reasonably_implied",
+      "largely_unstated_must_haves": "demoted_to_preferences_or_reduced_to_observable_core"
+    },
+    "location": {
+      "decision": "metro",
+      "reason": "Multiple office alternatives; kept the posting's primary office."
+    },
+    "removed_criteria": [],
+    "reduced_criteria": [],
+    "demoted_to_preferences": []
+  },
+  "experience_context": [
+    {
+      "criterion_id": "M2",
+      "source_quote": "3+ years of experience with distributed systems and ML infrastructure",
+      "effective_requirement": "3+ years of experience with distributed systems and ML infrastructure.",
+      "kind": "mandatory"
+    }
+  ]
+}
