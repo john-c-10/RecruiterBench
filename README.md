@@ -8,6 +8,7 @@ Most people-search benchmarks score only the top 10 results, but a real recruiti
 - **RecruiterBench Hard v1** (`recruiterbench-hard-v1`): all 290 roles, five per category.
 
 ## Results
+<img width="1402" height="1402" alt="image" src="https://github.com/user-attachments/assets/dbffeff3-2289-4df0-a812-d520bc3f2711" />
 
 ### Hard v1
 
