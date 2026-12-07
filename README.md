@@ -31,7 +31,7 @@ Most people-search benchmarks score only the top 10 results, but a real recruiti
 | Metaview (source)       |           0.681 | 0.684 | 0.626 |             0.529 |             0.461 |               141.1 |      134.5s |
 | Juicebox (computer use) |           0.595 | 0.575 | 0.509 |             0.454 |             0.392 |               163.9 |         N/A |
 | Exa (auto)              |           0.457 | 0.437 | 0.402 |             0.344 | Cannot return 200 |               100.0 |        3.0s |
-| Treg (parallel)         |           0.216 | 0.232 | 0.178 | Cannot return 100 | Cannot return 200 |                51.7 |        5.5s |
+| Parallel                |           0.216 | 0.232 | 0.178 | Cannot return 100 | Cannot return 200 |                51.7 |        5.5s |
 
 ### Provider notes
 
