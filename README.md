@@ -20,7 +20,7 @@ Most people-search benchmarks score only the top 10 results, but a real recruiti
 | Juicebox (194/290)      |           0.686 | 0.650 | 0.572 |             0.523 |             0.457 |               168.9 |         N/A |
 | Metaview (source)       |           0.667 | 0.680 | 0.617 |             0.517 |             0.462 |               140.1 |      117.3s |
 | Exa (auto)              |           0.433 | 0.388 | 0.359 |             0.311 | Cannot return 200 |               100.0 |        3.2s |
-| Treg (parallel)         |           0.259 | 0.231 | 0.160 | Cannot return 100 | Cannot return 200 |                50.2 |        4.6s |
+| Parallel                |           0.259 | 0.231 | 0.160 | Cannot return 100 | Cannot return 200 |                50.2 |        4.6s |
 
 ### Lite v1
 
