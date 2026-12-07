@@ -35,12 +35,12 @@ Most people-search benchmarks score only the top 10 results, but a real recruiti
 
 ### Provider notes
 
-A `Cannot return K` cell means the provider cannot return K results per search, either because its API caps or rejects the request (Exa at 200, Treg at 200) or because it rarely fills it (Treg at 100), so that p@K is not reported rather than zero-padded to K. Every other cell keeps the standard zero-padding: a search that returns fewer results than K still scores zero for the missing slots.
+A `Cannot return K` cell means the provider cannot return K results per search, either because its API caps or rejects the request (Exa at 200, Parallel at 200) or because it rarely fills it (Parallel at 100), so that p@K is not reported rather than zero-padded to K. Every other cell keeps the standard zero-padding: a search that returns fewer results than K still scores zero for the missing slots.
 
 - **Wrangle** (deep, turbo) and **Exa** (auto) ran through this harness's API adapters. Each Lite score reuses the 58-role subset of that provider's Hard searches and judgments.
 - **Exa** returns at most 100 results and no listed skills, so its p@200 is not reported (not zero-padded).
 - **Metaview (source)** ran through its MCP endpoint on October 15, 2026, at no more than three new searches per minute. Of 290 Hard searches, 289 succeeded. The one provider failure, which persisted after a retrieval retry, is scored zero and kept in every quality denominator; candidate counts and latency average successful searches only. Lite reuses the Hard subset and has no failures. Reports: `data/runs/hard-v1-metaview-source-20261015/`.
-- **Treg (parallel)** ran through its `parallel.people.search` endpoint on October 15, 2026, requesting 100 results with 10 concurrent searches. The 58 Lite queries ran first, and Lite reuses them. Treg rejected requests for 200 results, and only 6 of 290 searches filled 100 (50.2 returned on average), so p@100 and p@200 are not reported (not zero-padded). Profile descriptions are capped at 1,000 characters (12,459 of 14,556 profiles, 85.6%, hit the cap) and no enrichment was added, so thin profiles can lower scores. Work experience listed under both `Experience` and `Position` is included, verified against raw responses for ten roles. Reports: `data/runs/hard-v1-treg-parallel-20261015/`.
+- **Parallel** ran through its `parallel.people.search` endpoint on October 15, 2026, requesting 100 results with 10 concurrent searches. The 58 Lite queries ran first, and Lite reuses them. Parallel rejected requests for 200 results, and only 6 of 290 searches filled 100 (50.2 returned on average), so p@100 and p@200 are not reported (not zero-padded). Profile descriptions are capped at 1,000 characters (12,459 of 14,556 profiles, 85.6%, hit the cap) and no enrichment was added, so thin profiles can lower scores. Work experience listed under both `Experience` and `Position` is included, verified against raw responses for ten roles. Reports: `data/runs/hard-v1-treg-parallel-20261015/`.
 - **Juicebox (computer use)** was run through its Sourcing UI. LinkedIn URLs were collected from result cards and enriched through Wrangle before judging. Each search continued until 200 profiles were enriched or results ran out; 43 of 58 Lite roles reached 200. Duplicates keep their rank and score zero. Some saved searches reordered when resumed; already-captured prefixes were kept and the changes logged in the run artifacts. Latency is not reported because collection included interruptions and rate-limit cooldowns. Hard numbers are preliminary averages over the 194 completed and evaluated roles out of 290, including zero-padded exhausted searches; the remaining 96 roles are excluded. This partial subset is not directly comparable to full-suite results. Collection is paused; when resumed, hourly runs work until the first rate limit, with at least five minutes between new searches. Reports and resume checkpoints: `data/runs/juicebox-computer-use-hard-v1/`.
 
 ## Scoring
@@ -109,7 +109,7 @@ Each table uses the 58 frozen recruiting categories as its industry rows, in dat
 
 `r@1` is top-1 relevance (precision at rank 1, not recall). All accuracy values are on the 0–1 scale and are unweighted means of per-role scores, rounded to three decimals. `p@10`, `p@50`, `p@100`, and `p@200` keep the scoring and zero-padding rules above. `Roles scored` shows the quality denominator out of five; `Candidates returned` is the average per successful search.
 
-Juicebox is preliminary: only 194/290 completed and fully evaluated roles are included, with three or four roles per category. Its unfinished roles are excluded, not scored zero. Its rows therefore cover different role subsets from the other platforms and should not be compared directly without matching role IDs. Metaview includes its one failed search as zero in Drones & autonomous systems (5/5 roles scored, four successful searches). Exa p@200 and Treg p@100/p@200 retain the existing `Cannot return K` reporting exclusions. Five roles per category, and fewer for Juicebox, support descriptive comparisons rather than claims of statistical significance.
+Juicebox is preliminary: only 194/290 completed and fully evaluated roles are included, with three or four roles per category. Its unfinished roles are excluded, not scored zero. Its rows therefore cover different role subsets from the other platforms and should not be compared directly without matching role IDs. Metaview includes its one failed search as zero in Drones & autonomous systems (5/5 roles scored, four successful searches). Exa p@200 and Parallel p@100/p@200 retain the existing `Cannot return K` reporting exclusions. Five roles per category, and fewer for Juicebox, support descriptive comparisons rather than claims of statistical significance.
 
 ### Wrangle (deep)
 
@@ -436,7 +436,7 @@ Source: `data/runs/hard-v1-exa/summary.json`.
 | Sales, marketing & customer success      |          5/5 | 0.700 | 0.640 | 0.592 | 0.540 | Cannot return 200 |               100.0 |
 | Operations, strategy & chiefs of staff   |          5/5 | 0.300 | 0.470 | 0.410 | 0.353 | Cannot return 200 |               100.0 |
 
-### Treg (parallel)
+### Parallel
 
 Source: `data/runs/hard-v1-treg-parallel-20261015/summary-hard.json`.
 
